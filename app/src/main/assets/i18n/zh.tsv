@@ -1,0 +1,1427 @@
+# TinyKit translation: Spanish (Latin America). Format: English<TAB>Spanish. \n = new line, \t = tab.
+# Text around a fragment (spaces, newlines) is kept exactly. Untranslated lines stay in English.
+# Fix a translation by editing the right-hand side; keep the left-hand side exactly as it is.
+\n\nAndroid only lets the system pin a file-type default, so to set one, open a 	\n\nAndroid solo permite que el sistema fije un valor predeterminado por tipo de archivo; para establecerlo, abre un 
+\n\nCopied to Download/TinyKit/Recovered. The original stays in the bin.	\n\nCopiado en Download/TinyKit/Recovered. El original sigue en la papelera.
+\n\nRemoving it deletes the app and its data. TinyKit keeps no copy of the file, so an older version can't be put back.	\n\nQuitarla elimina la app y sus datos. TinyKit no guarda una copia del archivo, así que no se podrá volver a una versión anterior.
+\n\nSome of these are marked Expert: other apps or features may depend on them.	\n\nAlgunas están marcadas como Expertos: otras apps o funciones pueden depender de ellas.
+\n\nThese are declared inside 	\n\nEstos se declaran dentro de 
+\nLast crash:\n	\nÚltimo fallo:\n
+\nRecent log:\n	\nRegistro reciente:\n
+\nThe internet block wasn't applied: 	\nNo se aplicó el bloqueo de internet: 
+\nThey come back as they were.	\nVuelven a como estaban.
+\nVersion 	\nVersión 
+  ·  Not on this phone	  ·  No está en este teléfono
+ (other profile)	 (otro perfil)
+ Checked apps have it.	 Las apps marcadas lo tienen.
+ Couldn't turn off: 	 No se pudo desactivar: 
+ Game data copied.	 Datos del juego copiados.
+ Game data couldn't be copied: 	 No se pudieron copiar los datos del juego: 
+ and others	 y otras
+ and others).	 y otras).
+ and others.	 y otras.
+ app is	 app está
+ app.	 app.
+ app?	 app?
+ apps are	 apps están
+ apps are still blocked; reset again.	 apps siguen bloqueadas; vuelve a restablecer.
+ apps.	 apps.
+ apps?	 apps?
+ back.	 atrás.
+ blocked.	 bloqueadas.
+ cached app	 app en caché
+ choices to Download/TinyKit.	 opciones en Download/TinyKit.
+ choices.	 opciones.
+ couldn't be brought back.	 no se pudieron recuperar.
+ couldn't be kept Fake and 	 no se pudieron mantener como Falsos y 
+ couldn't be reset, so the saved list was kept to try again.	 no se pudieron restablecer, por lo que se conservó la lista guardada para intentarlo de nuevo.
+ file and choose "Always". TinyKit shows the current default above.	 y elige "Siempre". TinyKit muestra arriba el valor predeterminado actual.
+ for you only and can be restored from Removed.	 solo para ti y se puede restaurar desde Eliminadas.
+ free of 	 libres de 
+ has no app inside.	 no tiene ninguna app dentro.
+ in total	 en total
+ in your browser.	 en tu navegador.
+ is available.	 está disponible.
+ is blocked from the internet.	 tiene el acceso a internet bloqueado.
+ isn't an app file.	 no es un archivo de app.
+ memory free now	 de memoria libre ahora
+ of cache	 de caché
+ or cut it off the internet.	 o cortarle el acceso a internet.
+ permission choice	 opción de permiso
+ setting.	 ajuste.
+ settings to Download/TinyKit.	 ajustes en Download/TinyKit.
+ settings.	 ajustes.
+ switched Off.	 pasaron a Apagado.
+ system app (	 app del sistema (
+ system apps (	 apps del sistema (
+ used of 	 usados de 
+" into your tiles.\n\n	" en tus mosaicos.\n\n\n\n
+", or:\n\n1. Pull down the quick panel.\n2. Tap the edit (pencil) button.\n3. Drag "	", o bien:\n\n1. Desliza hacia abajo el panel rápido.\n2. Toca el botón de editar (lápiz).\n3. Arrastra "
+"Blocked" stops the service; turn it back on here any time. TinyKit never touches your Huawei ID sign-in.	"Bloqueado" detiene el servicio; vuelve a activarlo aquí cuando quieras. TinyKit nunca toca tu inicio de sesión de Huawei ID.
+(no output)	(sin salida)
+, which you didn't pick. Everything was put back.	, que tú no elegiste. Todo se dejó como estaba.
+. Changing it would change them too, so TinyKit won't.	. Cambiarla también cambiaría a esas apps, así que TinyKit no lo hará.
+. It can't be removed.	. No se puede quitar.
+. TinyKit can't switch them off one by one (Android doesn't allow it from the shell).	. TinyKit no puede apagarlos uno por uno (Android no lo permite desde el shell).
+. TinyKit put 	. TinyKit los dejó como estaban. 
+0.5× (faster)	0.5× (más rápido)
+2× (slower)	2× (más lento)
+; TinyKit will try again.	; TinyKit lo intentará de nuevo.
+A language for each app needs Android 13 or newer.	Un idioma para cada app requiere Android 13 o posterior.
+A newer version is already installed. Android won't install an older one over it. Turn on "Allow downgrade" in Install options, or uninstall the new one first (this deletes its data).	Ya hay una versión más nueva instalada. Android no instala una anterior encima. Activa "Permitir versión anterior" en las opciones de instalación, o desinstala primero la nueva (esto borra sus datos).
+A system app not in TinyKit's list	Una app del sistema que no está en la lista de TinyKit
+AC charger	Cargador de CA
+About	Acerca de
+Accept	Aceptar
+Access:	Acceso:
+Ad and analytics libraries found inside your apps, most first. This is what each app declares, not proof it uses them. Tap an app to see them	Bibliotecas de anuncios y análisis encontradas dentro de tus apps, las más frecuentes primero. Es lo que declara cada app, no prueba de que las use. Toca una app para verlas
+Ad-block DNS	DNS bloqueador de anuncios
+Ad-blocking DNS	DNS bloqueador de anuncios
+Add	Agregar
+Add  ·  	Agregar  ·  
+Add a home screen widget that does the same speed-up in one tap, without opening TinyKit.	Agrega un widget a la pantalla de inicio que hace el mismo impulso con un toque, sin abrir TinyKit.
+Add any of TinyKit's own Quick Settings tiles.	Agrega cualquiera de los mosaicos de Ajustes rápidos de TinyKit.
+Add the 	Agregar el 
+Add the widget	Agregar el widget
+Addresses	Direcciones
+Advanced	Avanzado
+Advanced reboot	Reinicio avanzado
+Airplane mode	Modo avión
+Alarm	Alarma
+All	Todo
+All files access	Acceso a todos los archivos
+All sensors off	Todos los sensores apagados
+Allow	Permitir
+Allow TinyKit in Shizuku first, or set the auth token.	Permite primero a TinyKit en Shizuku, o define el token de autenticación.
+Allow downgrade	Permitir versión anterior
+Allow downgrade (install an older version over a newer one)	Permitir versión anterior (instalar una versión más antigua sobre una más nueva)
+Allow list mode	Modo de lista permitida
+Allow test-only apps	Permitir apps de prueba
+Allowed apps	Apps permitidas
+Also 	También 
+Also show apps I installed	Mostrar también las apps que instalé
+An app you installed	Una app que instalaste
+Analytics & telemetry	Análisis y telemetría
+Android	Android
+Android 14+	Android 14 o posterior
+Android ID	ID de Android
+Android ID, serial, MAC and build fingerprint.	ID de Android, número de serie, MAC y huella de la compilación.
+Android had reset 	Android había restablecido 
+Android needs this app. Removing it can stop the phone from starting.	Android necesita esta app. Quitarla puede impedir que el teléfono arranque.
+Android refused	Android lo rechazó
+Animation speed	Velocidad de animación
+App language	Idioma de la app
+App log	Registro de apps
+App not installed	App no instalada
+App permissions	Permisos de apps
+Approximate location	Ubicación aproximada
+Apps	Apps
+Apps installed with TinyKit's installer, newest first. Tap one to open or remove it. This list is read from Android's own records, so TinyKit stores nothing.	Apps instaladas con el instalador de TinyKit, las más nuevas primero. Toca una para abrirla o quitarla. Esta lista se lee de los propios registros de Android, así que TinyKit no guarda nada.
+Apps that can change brightness, ringtones and other settings.	Apps que pueden cambiar el brillo, los tonos y otros ajustes.
+Apps that can install other apps. Allow only your browser, file manager or app store.	Apps que pueden instalar otras apps. Permite solo tu navegador, administrador de archivos o tienda de apps.
+Apps that can open 	Apps que pueden abrir 
+Apps that can read and change every file on your phone.	Apps que pueden leer y cambiar todos los archivos de tu teléfono.
+Apps that can see which apps you use and for how long.	Apps que pueden ver qué apps usas y por cuánto tiempo.
+Apps that can show things on top of other apps. Scammers abuse this, so keep it short.	Apps que pueden mostrar cosas sobre otras apps. Los estafadores abusan de esto, así que déjalo por poco tiempo.
+Apps the installer put on, newest first, with a remove button.	Apps que puso el instalador, las más nuevas primero, con un botón para quitarlas.
+Apps use 	Las apps usan 
+Apps you haven't opened in a long time	Apps que no abres desde hace mucho tiempo
+Apps you haven't opened in a long time.	Apps que no abres desde hace mucho tiempo.
+Apps: Shizuku isn't running, so nothing was changed.	Apps: Shizuku no está en ejecución, así que no se cambió nada.
+Apps: brought back 	Apps: se recuperaron 
+Apps: nothing was hidden or removed.	Apps: no había nada oculto ni eliminado.
+Ask every time	Preguntar cada vez
+Ask me right away next time	Pregúntame de inmediato la próxima vez
+Asks apps not to use the Google advertising ID for targeting.	Pide a las apps que no usen el ID de publicidad de Google para segmentar anuncios.
+Assistant	Asistente
+Audio	Audio
+Auth token	Token de autenticación
+Auto-rotate	Giro automático
+Back up TinyKit setup	Respaldar la configuración de TinyKit
+Back up app as APK	Respaldar una app como APK
+Back up settings now	Respaldar ajustes ahora
+Background limits, clipboard guard and kept-alive apps (these are Android's own settings, so this also clears limits you set in Settings)	Límites en segundo plano, protección del portapapeles y apps que se mantienen activas (son ajustes propios de Android, así que esto también borra los límites que pusiste en Ajustes)
+Backs up global, secure and system settings to Download/TinyKit. Restoring puts them back; some keys are read-only and are skipped.	Respalda los ajustes globales, seguros y del sistema en Download/TinyKit. Al restaurar se vuelven a poner; algunas claves son de solo lectura y se omiten.
+Baseband	Banda base
+Battery	Batería
+Battery & logs	Batería y registros
+Battery Saver	Ahorro de batería
+Battery usage	Uso de batería
+Battery, memory, storage and system details.	Batería, memoria, almacenamiento y detalles del sistema.
+Block ads with Private DNS	Bloquear anuncios con DNS privado
+Block ads with Private DNS.	Bloquea anuncios con DNS privado.
+Block every sensor (motion, mic, camera).	Bloquea todos los sensores (movimiento, micrófono, cámara).
+Block everything except allowed apps?	¿Bloquear todo excepto las apps permitidas?
+Block internet	Bloquear internet
+Block internet per app	Bloquear internet por app
+Block new apps at once	Bloquear apps nuevas al instante
+Block the mic and camera for every app.	Bloquea el micrófono y la cámara para todas las apps.
+Blocked	Bloqueado
+Blocked apps	Apps bloqueadas
+Blocking	Bloqueando
+Blocking an app's internet needs Android 14 or newer.	Bloquear el internet de una app requiere Android 14 o posterior.
+Blocks ads and trackers in every app and browser (AdGuard Private DNS).	Bloquea anuncios y rastreadores en todas las apps y navegadores (DNS privado de AdGuard).
+Blocks every sensor for all apps — motion, microphone and camera — like the hidden developer "Sensors off" tile. Resets on reboot.	Bloquea todos los sensores para todas las apps (movimiento, micrófono y cámara), como el mosaico oculto "Sensores apagados" de desarrollador. Se restablece al reiniciar.
+Bluetooth	Bluetooth
+Body sensors	Sensores corporales
+Bootloader	Cargador de arranque
+Brand / model	Marca / modelo
+Browser	Navegador
+Build	Compilación
+Built in	Integrado
+Caffeine	Cafeína
+Calendar	Calendario
+Call log	Registro de llamadas
+Camera	Cámara
+Camera access	Acceso a la cámara
+Can't connect to the camera	No se puede conectar a la cámara
+Cancel	Cancelar
+Capacity	Capacidad
+Cast	Transmitir
+Charge	Carga
+Charge cycles	Ciclos de carga
+Charging	Cargando
+Charging info	Información de carga
+Check for updates	Buscar actualizaciones
+Check for updates on start	Buscar actualizaciones al iniciar
+Check for updates?	¿Buscar actualizaciones?
+Checked apps are disabled: they leave the launcher and stop running. Uncheck to bring one back. On this phone only disabling works to hide an app.	Las apps marcadas se desactivan: salen del launcher y dejan de ejecutarse. Desmarca para recuperar una. En este teléfono solo desactivar sirve para ocultar una app.
+Checked apps are exempt from battery optimization and background limits, so Android doesn't kill them or delay their notifications.	Las apps marcadas quedan exentas de la optimización de batería y de los límites en segundo plano, así que Android no las cierra ni retrasa sus notificaciones.
+Checked apps are restricted like Settings > Battery > Restricted: no background work, alarms or wake-locks until you open them. Their notifications may arrive late, so leave messengers unchecked.	Las apps marcadas se restringen como en Ajustes > Batería > Restringido: sin trabajo en segundo plano, alarmas ni wake-locks hasta que las abras. Sus notificaciones pueden llegar tarde, así que no marques las de mensajería.
+Checked apps can't read what you copy, even when they're open. Android already stops apps from reading it in the background. Don't check your keyboard, or pasting suggestions stop working.	Las apps marcadas no pueden leer lo que copias, ni siquiera cuando están abiertas. Android ya impide que las apps lo lean en segundo plano. No marques tu teclado, o dejarán de funcionar las sugerencias de pegado.
+Checked apps can't use Wi-Fi or mobile data. It takes effect at once.	Las apps marcadas no pueden usar Wi-Fi ni datos móviles. Surte efecto al instante.
+Checked apps may use Wi-Fi and mobile data. Every other app is blocked.	Las apps marcadas pueden usar Wi-Fi y datos móviles. Todas las demás se bloquean.
+Checking…	Comprobando…
+Choose apps	Elegir apps
+Choose apps to block in TinyKit first.	Primero elige en TinyKit las apps que quieres bloquear.
+Clean & speed	Limpieza y velocidad
+Clear	Borrar
+Clear all app caches	Borrar la caché de todas las apps
+Clear caches	Borrar cachés
+Clipboard	Portapapeles
+Clipboard guard	Protección del portapapeles
+Close	Cerrar
+Close app	Cerrar app
+Close the app on screen.	Cierra la app que está en pantalla.
+Closed 	Se cerró 
+Cold	Fría
+Color correction	Corrección de color
+Color inversion	Inversión de color
+Compiles apps so they open faster. Runs in the background for about 10 minutes.	Compila las apps para que abran más rápido. Se ejecuta en segundo plano durante unos 10 minutos.
+Computed drain	Consumo calculado
+Connection	Conexión
+Contacts	Contactos
+Copy it from Shizuku: Settings, where the start/stop intent parameters are listed.	Cópialo desde Shizuku: Ajustes, donde se listan los parámetros del intent de inicio/detención.
+Copy password	Copiar contraseña
+Copying game data…	Copiando datos del juego…
+Could not copy the APK.	No se pudo copiar el APK.
+Couldn't	No se pudo
+Couldn't change Shizuku.	No se pudo cambiar Shizuku.
+Couldn't change notification channels: 	No se pudieron cambiar los canales de notificaciones: 
+Couldn't change the quick panel.	No se pudo cambiar el panel rápido.
+Couldn't change this. 	No se pudo cambiar esto. 
+Couldn't do that. 	No se pudo hacer eso. 
+Couldn't do that. Check that Shizuku is running and allowed.	No se pudo hacer eso. Comprueba que Shizuku esté en ejecución y permitido.
+Couldn't find 	No se encontró 
+Couldn't fix 	No se pudo arreglar 
+Couldn't fully fix: 	No se pudo arreglar del todo: 
+Couldn't measure storage. Start Shizuku so TinyKit can turn usage access on.	No se pudo medir el almacenamiento. Inicia Shizuku para que TinyKit active el acceso al uso.
+Couldn't open app settings.	No se pudieron abrir los ajustes de la app.
+Couldn't reach GitHub. Check your internet and try again.	No se pudo contactar con GitHub. Revisa tu internet y vuelve a intentarlo.
+Couldn't reach the internet	No se pudo acceder a internet
+Couldn't read 	No se pudo leer 
+Couldn't read battery stats on this phone.	No se pudieron leer las estadísticas de batería en este teléfono.
+Couldn't read the size of 	No se pudo leer el tamaño de 
+Couldn't read them: 	No se pudieron leer: 
+Couldn't read usage. Start Shizuku so TinyKit can turn it on.	No se pudo leer el uso. Inicia Shizuku para que TinyKit lo active.
+Couldn't repair 	No se pudo reparar 
+Couldn't restore it.	No se pudo restaurar.
+Couldn't start recording. 	No se pudo iniciar la grabación. 
+Couldn't take a screenshot. 	No se pudo tomar la captura de pantalla. 
+Couldn't tell which app is in front.	No se pudo saber qué app está al frente.
+Couldn't toggle sensors. 	No se pudieron cambiar los sensores. 
+Couldn't turn off the camera/microphone privacy block. Open Settings > Privacy and turn Camera access and Microphone access on.	No se pudo desactivar el bloqueo de privacidad de cámara/micrófono. Abre Ajustes > Privacidad y activa el acceso a la cámara y al micrófono.
+Crash log	Registro de fallos
+Crash reports	Informes de fallos
+Crash: 	Fallo: 
+Current	Actual
+Cycle 30 s to never.	Cambia entre 30 s y nunca.
+Dark theme	Tema oscuro
+Dark-theme apps that have no dark mode	Tema oscuro para apps que no tienen modo oscuro
+Dark-theme apps that have no dark mode.	Tema oscuro para apps que no tienen modo oscuro.
+Dark-themes apps that have no dark mode (Android's force-dark). Takes effect as each app is re-opened. Android forgets it at a restart; TinyKit puts it back once Shizuku is running.	Aplica tema oscuro a las apps que no tienen modo oscuro (el modo oscuro forzado de Android). Surte efecto al volver a abrir cada app. Android lo olvida al reiniciar; TinyKit lo vuelve a poner cuando Shizuku se está ejecutando.
+Data Saver	Ahorro de datos
+Date	Fecha
+Dead	Muerta
+Debloater	Eliminar apps preinstaladas
+Default	Predeterminado
+Default apps	Apps predeterminadas
+Deletes every app's cache, closes cached apps, frees and compacts memory and trims storage. Apps you're using stay open.	Borra la caché de todas las apps, cierra las apps en caché, libera y compacta la memoria y optimiza el almacenamiento. Las apps que estás usando siguen abiertas.
+Developer options	Opciones de desarrollador
+Device	Dispositivo
+Device IDs	ID del dispositivo
+Device controls	Controles del dispositivo
+Diagnostics & telemetry	Diagnósticos y telemetría
+Dial *#06# to view	Marca *#06# para verlo
+Dim below the usual minimum.	Atenúa por debajo del mínimo habitual.
+Disable HW overlays	Desactivar superposiciones de HW
+Disables HiCloud sync services. Your Huawei ID sign-in stays.	Desactiva los servicios de sincronización de HiCloud. Tu inicio de sesión de Huawei ID se mantiene.
+Disables Huawei's background logging and reporting apps.	Desactiva las apps de registro e informes en segundo plano de Huawei.
+Discharging	Descargando
+Display	Pantalla
+Do Not Disturb	No molestar
+Do you want TinyKit to check for a new version each time you open it? It asks GitHub at most once an hour and shows a popup if there is one. Nothing else is sent. You can change this later in the Info tab.	¿Quieres que TinyKit busque una versión nueva cada vez que lo abras? Consulta GitHub como máximo una vez por hora y muestra un aviso si hay una. No se envía nada más. Puedes cambiarlo después en la pestaña Información.
+Do you want to send the details so it can be fixed? This opens a ready-made GitHub issue with TinyKit's version, your phone model, your Android version and the error. You can read and change it first, and nothing is sent until you post it.	¿Quieres enviar los detalles para que se pueda arreglar? Esto abre un issue de GitHub ya preparado con la versión de TinyKit, el modelo de tu teléfono, tu versión de Android y el error. Puedes leerlo y cambiarlo antes, y no se envía nada hasta que lo publiques.
+Don't keep mobile data running while connected to Wi-Fi. Saves battery.	No mantiene activos los datos móviles mientras estás conectado a Wi-Fi. Ahorra batería.
+Done.	Listo.
+Done: 	Listo: 
+Downlink	Descarga
+Download	Descargar
+Draw over other apps	Mostrar sobre otras apps
+Draws everything with the GPU instead of the display's overlay layers (the same as the developer option). Android forgets it at a restart; TinyKit puts it back once Shizuku is running.	Dibuja todo con la GPU en lugar de las capas de superposición de la pantalla (igual que la opción de desarrollador). Android lo olvida al reiniciar; TinyKit lo vuelve a poner cuando Shizuku se está ejecutando.
+Edit quick panel	Editar panel rápido
+Estimated drain since the last full charge, biggest first.	Consumo estimado desde la última carga completa, el mayor primero.
+Ethernet	Ethernet
+Every app can use the internet.	Todas las apps pueden usar internet.
+Every app that isn't on your allow list loses Wi-Fi and mobile data right away, including system apps like Google Play services. Pick the apps to allow next.	Toda app que no esté en tu lista de permitidas pierde el Wi-Fi y los datos móviles de inmediato, incluidas apps del sistema como los servicios de Google Play. Elige a continuación las apps que quieres permitir.
+Every thermal sensor	Todos los sensores térmicos
+Every thermal sensor the phone reports.	Todos los sensores térmicos que informa el teléfono.
+Every tile is already in your panel.	Todos los mosaicos ya están en tu panel.
+Excel sheet	Hoja de Excel
+Expert	Experto
+Extra dim	Atenuación extra
+Eye comfort	Confort visual
+Failed	Falló
+Failed.	Falló.
+Failed: 	Falló: 
+Failed: …	Falló: …
+Failure	Fallo
+Fake	Falso
+Fake and Off permissions become not allowed, so Android asks the app again. Real ones stay allowed. Anything Fake changed on apps you never picked, like the camera, is repaired. A backup is saved to Download/TinyKit first.	Los permisos Falsos y Apagados dejan de estar permitidos, así que Android vuelve a preguntarle a la app. Los Reales siguen permitidos. Todo lo que Falso haya cambiado en apps que nunca elegiste, como la cámara, se repara. Antes se guarda un respaldo en Download/TinyKit.
+File recycle bin	Papelera de archivos
+File types	Tipos de archivo
+Files found in every recycle bin and trash, with thumbnails. Tap one to restore it to Download/TinyKit/Recovered. Largest first.	Archivos encontrados en todas las papeleras, con miniaturas. Toca uno para restaurarlo en Download/TinyKit/Recovered. Los más grandes primero.
+Find files in every recycle bin, with thumbnails, and restore them.	Encuentra archivos en todas las papeleras, con miniaturas, y restáuralos.
+Fingerprint	Huella digital
+Finishing…	Terminando…
+Flashlight	Linterna
+Font size	Tamaño de fuente
+Force dark	Forzar modo oscuro
+Force dark on all apps	Forzar modo oscuro en todas las apps
+Foreground service	Servicio en primer plano
+Free RAM	RAM libre
+Free every app's cached space.	Libera el espacio de caché de todas las apps.
+Free hotspot	Punto de acceso gratis
+Freed 	Se liberaron 
+Frees the space used by every app's cache.	Libera el espacio que usa la caché de todas las apps.
+Frequency	Frecuencia
+Full	Completa
+Gallery recycle bin	Papelera de la galería
+Gateway	Puerta de enlace
+Get Shizuku	Obtener Shizuku
+GitHub	GitHub
+Give any app its own language (Android 13+).	Da a cualquier app su propio idioma (Android 13 o posterior).
+Good	Buena
+Google	Google
+Grant all permissions	Conceder todos los permisos
+Grant all permissions the app asks for	Conceder todos los permisos que pide la app
+Grayscale	Escala de grises
+Grey out the whole screen.	Pone en gris toda la pantalla.
+HW overlays	Superposiciones de HW
+HW overlays off	Superposiciones de HW desactivadas
+Health	Salud
+Hearing devices	Dispositivos auditivos
+Held 	Retenido 
+HiCloud	HiCloud
+Hidden app-ops	App-ops ocultas
+Hide apps	Ocultar apps
+Hide apps from the launcher	Oculta apps del launcher
+Hide apps from the launcher by disabling them.	Oculta apps del launcher desactivándolas.
+Hide dev options	Ocultar opciones de desarrollo
+Hide developer options	Ocultar las opciones de desarrollador
+Hide developer options from apps.	Oculta las opciones de desarrollador a las apps.
+Hold and drag a tile to move it, or tap two tiles to swap them. Changes show in the quick panel right away.	Mantén pulsado y arrastra un mosaico para moverlo, o toca dos mosaicos para intercambiarlos. Los cambios se ven al instante en el panel rápido.
+Hotspot	Punto de acceso
+Hotspot uses your normal data connection, so carriers that block it can't (works on many carriers).	El punto de acceso usa tu conexión de datos normal, así que los operadores que lo bloquean no pueden (funciona con muchos operadores).
+How long each app was on screen	Cuánto tiempo estuvo cada app en pantalla
+How long each app was on screen today, yesterday or in the last 7 days.	Cuánto tiempo estuvo cada app en pantalla hoy, ayer o en los últimos 7 días.
+How long each app was on your screen, and how often you opened it. Read from Android's usage history, so TinyKit measures nothing itself.	Cuánto tiempo estuvo cada app en tu pantalla y cuántas veces la abriste. Se lee del historial de uso de Android, así que TinyKit no mide nada por sí mismo.
+Huawei	Huawei
+Huawei Share	Huawei Share
+IP addresses, Wi-Fi, DNS	Direcciones IP, Wi-Fi, DNS
+IP addresses, Wi-Fi, DNS and connection type.	Direcciones IP, Wi-Fi, DNS y tipo de conexión.
+Identifiers	Identificadores
+If TinyKit crashes, offer to send the details next time. Nothing is sent unless you tap Send, and you post the issue yourself.	Si TinyKit se cierra por un fallo, ofrece enviar los detalles la próxima vez. No se envía nada a menos que toques Enviar, y tú publicas el issue.
+If the camera or microphone stopped working ("Can't connect to the camera", mic only works in calls) or an app you never changed broke, this fixes it.	Si la cámara o el micrófono dejaron de funcionar ("No se puede conectar a la cámara", el micrófono solo funciona en llamadas) o se dañó una app que nunca cambiaste, esto lo arregla.
+Images	Imágenes
+Info	Info
+Install	Instalar
+Install APK files	Instalar archivos APK
+Install Shizuku first.	Primero instala Shizuku.
+Install failed.	Falló la instalación.
+Install failed: 	Falló la instalación: 
+Install options	Opciones de instalación
+Install unknown apps	Instalar apps desconocidas
+Install unknown apps, draw over apps, all files access and more, per app.	Instalar apps desconocidas, mostrar sobre otras apps, acceso a todos los archivos y más, por app.
+Installed 	Instalada 
+Installed (	Instalada (
+Installed apps	Apps instaladas
+Installed with TinyKit	Instaladas con TinyKit
+Installed.	Instalada.
+Installing	Instalando
+Installing…	Instalando…
+Interface	Interfaz
+Internet	Internet
+Internet block	Bloqueo de internet
+Internet block: 	Bloqueo de internet: 
+Internet block: every app can use the internet again.	Bloqueo de internet: todas las apps pueden usar internet de nuevo.
+Internet block: nothing to reset on this Android.	Bloqueo de internet: no hay nada que restablecer en este Android.
+Internet block: nothing to reset.	Bloqueo de internet: no hay nada que restablecer.
+Internet block: the lists were cleared, but Shizuku isn't running so Android's rules stay until you start it and reset again.	Bloqueo de internet: se borraron las listas, pero Shizuku no está en ejecución, así que las reglas de Android siguen hasta que lo inicies y vuelvas a restablecer.
+It closes now and can start again when you open it or it's needed.	Se cierra ahora y puede volver a iniciarse cuando la abras o se necesite.
+Keep alive	Mantener activa
+Keep apps alive	Mantener apps activas
+Keep device awake	Mantener el dispositivo despierto
+Keep the screen on for a while.	Mantiene la pantalla encendida por un tiempo.
+Kernel	Kernel
+Last 7 days	Últimos 7 días
+Last opened 	Última vez abierta 
+Later	Más tarde
+Later  ›	Más tarde  ›
+Launcher	Launcher
+Least used	Menos usadas
+Let apps play audio together, or mute an app.	Permite que las apps reproduzcan audio a la vez, o silencia una app.
+Let apps play audio together, or mute an app. These are app-op changes; nothing runs in the background.	Permite que las apps reproduzcan audio a la vez, o silencia una app. Son cambios de app-ops; no se ejecuta nada en segundo plano.
+Let every app use the internet again and turn allow list mode off.	Permite que todas las apps usen internet de nuevo y desactiva el modo de lista permitida.
+Let every app use the internet for now and keep your lists. Also on the Internet block quick tile.	Permite que todas las apps usen internet por ahora y conserva tus listas. También está en el mosaico rápido de bloqueo de internet.
+Let it play with others	Dejar que suene con otras
+Limit ad personalisation	Limitar la personalización de anuncios
+Limits: Shizuku isn't running, so nothing was changed.	Límites: Shizuku no está en ejecución, así que no se cambió nada.
+Limits: cleared 	Límites: se borraron 
+Limits: nothing was set.	Límites: no había nada configurado.
+Link speed	Velocidad del enlace
+Loading apps…	Cargando apps…
+Loading…	Cargando…
+Location	Ubicación
+Longest-unused apps first. Tap one to open its settings.	Primero las apps sin usar desde hace más tiempo. Toca una para abrir sus ajustes.
+Made by Ali Alakbar	Hecho por Ali Alakbar
+Made by Ali Alakbar\n\nSmall Android tweaks powered by Shizuku. Free and open source (MIT).\n\n	Hecho por Ali Alakbar\n\nPequeños ajustes de Android con tecnología de Shizuku. Gratis y de código abierto (MIT).\n\n\n\n
+Manage	Administrar
+Markdown	Markdown
+Measuring…	Midiendo…
+Memory	Memoria
+Memory & storage	Memoria y almacenamiento
+Memory use of everything running. Stop any app.	Uso de memoria de todo lo que se ejecuta. Detén cualquier app.
+Memory: 	Memoria: 
+Mic & camera off	Micrófono y cámara apagados
+Mic and camera off	Micrófono y cámara apagados
+Microphone	Micrófono
+Microphone access	Acceso al micrófono
+Mixed audio	Audio mixto
+Mobile data	Datos móviles
+Mobile data off on Wi-Fi	Datos móviles apagados con Wi-Fi
+Model	Modelo
+Modify contacts	Modificar contactos
+Modify system settings	Modificar ajustes del sistema
+Most recent first, from the system's app-ops record.	Lo más reciente primero, del registro de app-ops del sistema.
+Mute audio	Silenciar audio
+Muted	Silenciada
+Muted  ·  plays with others	Silenciada  ·  suena con otras
+Name	Nombre
+Needs Android 14 or newer.	Requiere Android 14 o posterior.
+Network & battery	Red y batería
+Network info	Información de red
+Networks	Redes
+Never	Nunca
+Never opened	Nunca abierta
+Night Light	Luz nocturna
+No app is blocked.	Ninguna app está bloqueada.
+No app use recorded in this time.	No hay uso de apps registrado en este periodo.
+No app was found in the picked files.	No se encontró ninguna app en los archivos elegidos.
+No apps here.	No hay apps aquí.
+No backups yet. Back up first.	Aún no hay respaldos. Haz uno primero.
+No browser found to open GitHub.	No se encontró un navegador para abrir GitHub.
+No crashes recorded since the phone started.\n\nAndroid clears this log on restart.	No hay fallos registrados desde que se inició el teléfono.\n\nAndroid borra este registro al reiniciar.
+No file picker found on this phone.	No se encontró un selector de archivos en este teléfono.
+No installed app handles this type.	Ninguna app instalada maneja este tipo.
+No log output. The app may not be running, or this phone hides app logs.	Sin salida de registro. Puede que la app no esté en ejecución, o que este teléfono oculte los registros de las apps.
+No release notes for this version.	No hay notas de la versión para esta versión.
+No saved networks, or this phone doesn't allow reading them.	No hay redes guardadas, o este teléfono no permite leerlas.
+No setup backups yet. Back up first.	Aún no hay respaldos de configuración. Haz uno primero.
+No thanks	No, gracias
+No trackers found.	No se encontraron rastreadores.
+No vibrations recorded since the phone started.	No hay vibraciones registradas desde que se inició el teléfono.
+None set	Ninguno definido
+Normal (1×)	Normal (1×)
+Normal install. Tap to allow downgrades or grant permissions.	Instalación normal. Toca para permitir versiones anteriores o conceder permisos.
+Not applied: it also changed 	No se aplicó: también cambió 
+Not charging	Sin cargar
+Not enough free storage.	No hay suficiente almacenamiento libre.
+Not now	Ahora no
+Not plugged in	No está conectado
+Not reported by this phone	Este teléfono no lo informa
+Not set up	Sin configurar
+Not set. Tap to paste it from Shizuku's settings.	Sin definir. Toca para pegarlo desde los ajustes de Shizuku.
+Not supported on this Android version	No es compatible con esta versión de Android
+Nothing changed.	No cambió nada.
+Nothing found in any recycle bin or trash.	No se encontró nada en ninguna papelera.
+Nothing needed repair. Everything TinyKit checks is normal.	Nada necesitaba reparación. Todo lo que revisa TinyKit está normal.
+Nothing recorded since the last charge, or this phone hides it.	No hay nada registrado desde la última carga, o este teléfono lo oculta.
+Nothing to show.	No hay nada que mostrar.
+Nothing was picked.	No se eligió nada.
+Nothing was reset because the backup couldn't be saved. 	No se restableció nada porque no se pudo guardar el respaldo. 
+Nothing yet. Apps you install with TinyKit from now on show up here.	Aún nada. Las apps que instales con TinyKit a partir de ahora aparecerán aquí.
+Notification channels	Canales de notificaciones
+Notification channels need Android 8 or newer.	Los canales de notificaciones requieren Android 8 o posterior.
+Notifications	Notificaciones
+Now	Ahora
+Off	Apagado
+Off. TinyKit never runs by itself.	Desactivado. TinyKit nunca se ejecuta por sí solo.
+Offer to report crashes	Ofrecer reportar fallos
+Offline	Sin conexión
+One-handed mode	Modo de una mano
+Only apps with internet permission	Solo apps con permiso de internet
+Open	Abrir
+Open Shizuku	Abrir Shizuku
+Open System > Edit quick panel in TinyKit and add "	Abre Sistema > Editar panel rápido en TinyKit y agrega "
+Open network	Red abierta
+Open network — no password	Red abierta — sin contraseña
+Open router settings	Abrir los ajustes del router
+Opens 	Abre 
+Optimize apps	Optimizar apps
+Original Shizuku	Shizuku original
+Other	Otros
+Other things depend on it. Only remove it if you know what it does.	Otras cosas dependen de esto. Quítalo solo si sabes lo que hace.
+Over voltage	Sobrevoltaje
+Overheating	Sobrecalentamiento
+Package	Paquete
+Part of Android, not in TinyKit's list	Parte de Android, no está en la lista de TinyKit
+Parts of the app are missing. Pick every file of the app together.	Faltan partes de la app. Elige juntos todos los archivos de la app.
+Password copied	Contraseña copiada
+Password: 	Contraseña: 
+Pause and resume blocking apps' internet.	Pausa y reanuda el bloqueo de internet de las apps.
+Pause blocking	Pausar bloqueo
+Paused	En pausa
+Paused. No app is blocked until you resume.	En pausa. Ninguna app está bloqueada hasta que reanudes.
+Permission choices (Fake, Real, Off) and any damage they caused	Opciones de permisos (Falso, Real, Apagado) y cualquier daño que causaron
+Permissions	Permisos
+Permissions: 	Permisos: 
+Permissions: Shizuku isn't running, so nothing was changed.	Permisos: Shizuku no está en ejecución, así que no se cambió nada.
+Permissions: reset 	Permisos: se restablecieron 
+Phone	Teléfono
+Phone info	Información del teléfono
+Physical activity	Actividad física
+Pick a backup file and apply it.	Elige un archivo de respaldo y aplícalo.
+Pick a setup file and apply it.	Elige un archivo de configuración y aplícalo.
+Pick an app to change its permissions and app-ops.	Elige una app para cambiar sus permisos y app-ops.
+Pick an app to choose which kinds of notification it may show.	Elige una app para decidir qué tipos de notificación puede mostrar.
+Pick an app to give it its own language. It only takes effect for languages the app has.	Elige una app para darle su propio idioma. Solo surte efecto en los idiomas que la app tenga.
+Pick an app to see its recent log output.	Elige una app para ver su registro reciente.
+Pick apps that can't read what you copy, like passwords and codes.	Elige las apps que no pueden leer lo que copias, como contraseñas y códigos.
+Pick apps that can't run or wake the phone in the background.	Elige las apps que no pueden ejecutarse ni despertar el teléfono en segundo plano.
+Pick the app to use as the default 	Elige la app que será la predeterminada para 
+Pick the apps that may use the internet. Everything else is blocked.	Elige las apps que pueden usar internet. Todo lo demás se bloquea.
+Pick the apps to cut off.	Elige las apps a las que quieres cortar el acceso.
+Plain text	Texto sin formato
+Play normally (take focus)	Reproducir normalmente (tomar el foco)
+Plays with others	Suena con otras
+Power	Energía
+Power saving	Ahorro de energía
+Power source	Fuente de energía
+Power, current, voltage and battery health.	Energía, corriente, voltaje y salud de la batería.
+Precise location	Ubicación precisa
+Preparing the report…	Preparando el informe…
+Privacy	Privacidad
+Private DNS	DNS privado
+Problem: 	Problema: 
+Processor	Procesador
+Public IP	IP pública
+Put the camera/microphone permission back to normal on 	Se dejó como estaba el permiso de cámara/micrófono en 
+Put the tiles back the way they were before you used this.	Deja los mosaicos como estaban antes de que usaras esto.
+Puts what TinyKit changed back to Android's defaults. TinyKit can't know what a setting was before it changed it, so this is Android's default, not a custom value you had earlier. A backup is saved to Download/TinyKit first.\n\nNot touched: developer options, USB debugging, screen timeout, notification channels and special access.	Deja lo que TinyKit cambió con los valores predeterminados de Android. TinyKit no puede saber cómo estaba un ajuste antes de cambiarlo, así que esto es el valor predeterminado de Android, no un valor personalizado que tuvieras antes. Antes se guarda un respaldo en Download/TinyKit.\n\nNo se tocan: opciones de desarrollador, depuración USB, tiempo de espera de pantalla, canales de notificaciones ni acceso especial.
+QR scanner	Escáner QR
+Quick Settings	Ajustes rápidos
+Quick panel	Panel rápido
+Quick toggles	Interruptores rápidos
+Read app usage	Leer el uso de apps
+Read clipboard	Leer el portapapeles
+Read contacts	Leer contactos
+Read storage	Leer almacenamiento
+Reading apps…	Leyendo apps…
+Reading current state…	Leyendo el estado actual…
+Reading files…	Leyendo archivos…
+Reading permissions…	Leyendo permisos…
+Reading saved networks…	Leyendo redes guardadas…
+Reading usage…	Leyendo el uso…
+Reading…	Leyendo…
+Real	Real
+Reboot	Reiniciar
+Reboot to bootloader	Reiniciar en el bootloader
+Reboot to recovery	Reiniciar en recovery
+Reboot, recovery, bootloader or a soft (userspace) reboot.	Reiniciar, recovery, bootloader o un reinicio suave (de espacio de usuario).
+Recent access	Acceso reciente
+Recent vibrations	Vibraciones recientes
+Recent vibrations and what asked for them.	Vibraciones recientes y qué las pidió.
+Recent vibrations, most recent first.	Vibraciones recientes, las más recientes primero.
+Recommended	Recomendado
+Recommended versions that keep running in the background.	Versiones recomendadas que siguen ejecutándose en segundo plano.
+Record the screen to Movies.	Graba la pantalla en Movies.
+Recording saved to Movies	Grabación guardada en Movies
+Recording…	Grabando…
+Recover deleted files	Recuperar archivos eliminados
+Recover files	Recuperar archivos
+Recovered fragments	Fragmentos recuperados
+Refresh	Actualizar
+Remove	Quitar
+Remove 	Quitar 
+Remove apps your phone came with, for you only. Nothing is deleted from the system: bring any app back from Removed, and a factory reset restores all of them. Hold an app to read about it.	Quita las apps con las que vino tu teléfono, solo para ti. No se borra nada del sistema: recupera cualquier app desde Eliminadas, y un restablecimiento de fábrica las restaura todas. Mantén pulsada una app para leer sobre ella.
+Remove apps your phone came with, with a safety rating for each. Bring any of them back later.	Quita las apps con las que vino tu teléfono, con una calificación de seguridad para cada una. Puedes recuperarlas después.
+Removed 	Se quitó 
+Removed apps	Apps eliminadas
+Removed.	Quitada.
+Removing 	Quitando 
+Removing it can switch off a feature you may use. Read the description first.	Quitarla puede desactivar una función que quizás uses. Lee primero la descripción.
+Reorder, add and remove tiles	Reordenar, agregar y quitar mosaicos
+Reorder, add and remove tiles with one tap each.	Reordena, agrega y quita mosaicos con un toque cada uno.
+Repair permissions	Reparar permisos
+Repaired permissions that Fake had left changed on 	Se repararon los permisos que Falso había dejado cambiados en 
+Report a problem	Reportar un problema
+Reset	Restablecer
+Reset everything TinyKit changed	Restablecer todo lo que TinyKit cambió
+Reset everything TinyKit changed?	¿Restablecer todo lo que TinyKit cambió?
+Reset permission changes	Restablecer cambios de permisos
+Reset permission changes?	¿Restablecer los cambios de permisos?
+Restarts Android without a full reboot. Needs Android 11+; otherwise it reboots normally.	Reinicia Android sin un reinicio completo. Requiere Android 11 o posterior; si no, reinicia normalmente.
+Restore	Restaurar
+Restore 	Restaurar 
+Restore TinyKit setup	Restaurar la configuración de TinyKit
+Restore original layout	Restaurar el diseño original
+Restore settings	Restaurar ajustes
+Restore settings?	¿Restaurar los ajustes?
+Restore this file?	¿Restaurar este archivo?
+Restore which backup?	¿Restaurar qué respaldo?
+Restore which setup?	¿Restaurar qué configuración?
+Restored 	Se restauró 
+Restored to Download/TinyKit/Recovered	Restaurado en Download/TinyKit/Recovered
+Restoring 	Restaurando 
+Roles	Roles
+Router	Router
+Run	Ejecutar
+Run a command	Ejecutar un comando
+Run a shell command as the shell user through Shizuku.	Ejecuta un comando de shell como el usuario shell mediante Shizuku.
+Run in background	Ejecutar en segundo plano
+Run in the background	Ejecutar en segundo plano
+Running & background	En ejecución y segundo plano
+Running apps	Apps en ejecución
+Running…	Ejecutando…
+Runs as the shell (adb) user through Shizuku. Output and exit code show below.	Se ejecuta como el usuario shell (adb) mediante Shizuku. La salida y el código de salida aparecen abajo.
+Runs storage maintenance and TRIM to keep storage fast.	Ejecuta el mantenimiento del almacenamiento y TRIM para mantenerlo rápido.
+Safe to remove. Nothing else depends on it.	Se puede quitar sin riesgo. Nada más depende de esto.
+Safety	Seguridad
+Save	Guardar
+Save a screenshot.	Guarda una captura de pantalla.
+Save all settings to a file.	Guarda todos los ajustes en un archivo.
+Save all system settings to a file and put them back.	Guarda todos los ajustes del sistema en un archivo y vuelve a ponerlos.
+Save any app's APK	Guardar el APK de cualquier app
+Save any app's APK to Download/TinyKit.	Guarda el APK de cualquier app en Download/TinyKit.
+Save these choices to Download/TinyKit.	Guarda estas opciones en Download/TinyKit.
+Saved 	Se guardó 
+Saved Wi-Fi	Wi-Fi guardado
+Saved Wi-Fi networks	Redes Wi-Fi guardadas
+Saved to 	Guardado en 
+Saves your choices in TinyKit: blocked and allowed apps, the clipboard guard, stopped background apps, kept-alive and hidden apps, special access, removed system apps. Restoring puts all of it back, for example after a factory reset.	Guarda tus opciones de TinyKit: apps bloqueadas y permitidas, la protección del portapapeles, las apps de segundo plano detenidas, las apps que se mantienen activas y ocultas, el acceso especial y las apps del sistema eliminadas. Al restaurar se vuelve a poner todo, por ejemplo después de un restablecimiento de fábrica.
+Saving 	Guardando 
+Saving a backup, then resetting…	Guardando un respaldo y luego restableciendo…
+Scanning apps…	Analizando apps…
+Screen record	Grabar pantalla
+Screen recorder	Grabador de pantalla
+Screen time	Tiempo de pantalla
+Screen timeout	Tiempo de espera de pantalla
+Screenshot	Captura de pantalla
+Screenshot saved to Pictures/Screenshots	Captura guardada en Pictures/Screenshots
+Search all settings & tools	Buscar en todos los ajustes y herramientas
+Search apps	Buscar apps
+Search networks	Buscar redes
+Searching…	Buscando…
+Security patch	Parche de seguridad
+See an app's log output (Huawei hides most of it).	Mira el registro de una app (Huawei oculta la mayor parte).
+See which ad and analytics libraries each app carries.	Mira qué bibliotecas de anuncios y análisis lleva cada app.
+See why an app crashed or closed by itself.	Mira por qué una app falló o se cerró sola.
+Send	Enviar
+Sensors	Sensores
+Sensors off	Sensores apagados
+Serial	Número de serie
+Set 	Establecer 
+Set any app's permissions to Real, Fake (looks granted, gets nothing) or Off.	Establece los permisos de cualquier app como Real, Falso (parece concedido, pero no recibe nada) o Apagado.
+Set the default launcher, browser, phone and more.	Establece el launcher, el navegador, el teléfono y más predeterminados.
+Set. Start and Stop go straight to Shizuku.	Definido. Iniciar y Detener van directo a Shizuku.
+Settings backup & restore	Respaldo y restauración de ajustes
+Shizuku	Shizuku
+Shizuku (thedjchi's fork, recommended): its Watchdog restarts Shizuku if Android kills it	Shizuku (fork de thedjchi, recomendado): su Watchdog reinicia Shizuku si Android lo cierra
+Shizuku auth token	Token de autenticación de Shizuku
+Shizuku is not available.	Shizuku no está disponible.
+Shizuku is not installed	Shizuku no está instalado
+Shizuku is not running	Shizuku no está en ejecución
+Shizuku is running. Allow TinyKit to use it.	Shizuku está en ejecución. Permite que TinyKit lo use.
+Shizuku isn't ready yet. Open Shizuku, make sure it is running, then try again.	Shizuku aún no está listo. Abre Shizuku, asegúrate de que esté en ejecución y vuelve a intentarlo.
+Shizuku tile	Mosaico de Shizuku
+Shizuku, which TinyKit needs	Shizuku, que TinyKit necesita
+Show	Mostrar
+Show system apps	Mostrar apps del sistema
+Shows web pages inside apps	Muestra páginas web dentro de las apps
+Signal	Señal
+Silence one kind of notification from an app, not all of them (Android 8+).	Silencia un tipo de notificación de una app, no todas (Android 8 o posterior).
+Silent	Silencioso
+Silent, hidden	Silencioso, oculto
+Size	Tamaño
+Soft reboot	Reinicio suave
+Something not working? Opens a ready-made GitHub issue that you read and post yourself.	¿Algo no funciona? Abre un issue de GitHub ya preparado que tú lees y publicas.
+Sort	Ordenar
+Sound	Sonido
+Sound and pop-up	Sonido y ventana emergente
+Special access	Acceso especial
+Speed up phone	Acelerar el teléfono
+Speed-up widget	Widget de aceleración
+Speeding up…	Acelerando…
+Start	Iniciar
+Start Shizuku and allow TinyKit first.	Primero inicia Shizuku y permite a TinyKit.
+Start Shizuku first	Primero inicia Shizuku
+Start Shizuku first.	Primero inicia Shizuku.
+Start Shizuku once so TinyKit can change this.	Inicia Shizuku una vez para que TinyKit pueda cambiar esto.
+Started. Android finishes it in the background.	Iniciado. Android lo termina en segundo plano.
+Started. It keeps running if you close TinyKit.	Iniciado. Sigue en ejecución si cierras TinyKit.
+Starting…	Iniciando…
+Status	Estado
+Stop	Detener
+Stop 	Detener 
+Stop background activity	Detener la actividad en segundo plano
+Stop background apps.	Detiene las apps en segundo plano.
+Stop background scanning	Detener el escaneo en segundo plano
+Stopping…	Deteniendo…
+Stops Huawei usage analytics and app analytics.	Detiene el análisis de uso de Huawei y de sus apps.
+Storage	Almacenamiento
+Storage by app	Almacenamiento por app
+Storage by app needs Android 8 or newer.	El almacenamiento por app requiere Android 8 o posterior.
+Success	Éxito
+Switched the camera app back on: 	Se volvió a activar la app de cámara: 
+Switches: Shizuku isn't running; nothing to check.	Interruptores: Shizuku no está en ejecución; no hay nada que revisar.
+Switches: nothing was on.	Interruptores: no había nada activado.
+Switches: turned off 	Interruptores: se desactivaron 
+System	Sistema
+System default	Predeterminado del sistema
+Tap Real, Fake or Off for each permission. Fake shows the app the permission as granted while it actually gets nothing.	Toca Real, Falso o Apagado para cada permiso. Falso le muestra a la app el permiso como concedido, pero en realidad no recibe nada.
+Tap Start in Shizuku. TinyKit connects by itself once it's running.	Toca Iniciar en Shizuku. TinyKit se conecta solo cuando esté en ejecución.
+Tap a default to change it. Some phones only allow certain apps for a role.	Toca un valor predeterminado para cambiarlo. Algunos teléfonos solo permiten ciertas apps para un rol.
+Tap a network to see its password and a QR code to share it.	Toca una red para ver su contraseña y un código QR para compartirla.
+Tap a tile to add it to the end of your panel.	Toca un mosaico para agregarlo al final de tu panel.
+Tap a tile to add it to your quick panel. On Android 13+ that's one tap; on older phones TinyKit shows where to drag it.	Toca un mosaico para agregarlo a tu panel rápido. En Android 13 o posterior es un toque; en teléfonos más antiguos TinyKit te muestra dónde arrastrarlo.
+Tap an app to save its APK to Download/TinyKit.	Toca una app para guardar su APK en Download/TinyKit.
+Tap another tile to swap them, use the buttons below, or tap it again to let go.	Toca otro mosaico para intercambiarlos, usa los botones de abajo, o tócalo otra vez para soltarlo.
+Tap to send the crash details so it can be fixed.	Toca para enviar los detalles del fallo y que se pueda arreglar.
+Tap to speed up	Toca para acelerar
+Technology	Tecnología
+Temperature	Temperatura
+Temperatures	Temperaturas
+Test-only apps	Apps de solo prueba
+That file	Ese archivo
+That file has nothing TinyKit can restore.	Ese archivo no tiene nada que TinyKit pueda restaurar.
+That isn't a valid app file.	Ese no es un archivo de app válido.
+The Debloater needs Android 8 or newer, so removed apps can be restored.	El eliminador de apps preinstaladas requiere Android 8 o posterior, para poder restaurar las apps eliminadas.
+The app and its data are deleted.	Se borran la app y sus datos.
+The app that opens each kind of file. Tap to see every app that can open it (Android needs root to pin a file-type default directly).	La app que abre cada tipo de archivo. Toca para ver todas las apps que pueden abrirlo (Android necesita root para fijar directamente un valor predeterminado por tipo de archivo).
+The changes in version 	Los cambios de la versión 
+The installed version was signed with a different key, so this can't update it. Uninstall the installed one first (this deletes its data).	La versión instalada se firmó con otra clave, así que esto no puede actualizarla. Desinstala primero la instalada (esto borra sus datos).
+The phone will restart into that mode now.	El teléfono se reiniciará ahora en ese modo.
+The phone will restart now.	El teléfono se reiniciará ahora.
+These are the permissions Android hides on separate screens. Pick one to see only the apps that ask for it, and allow or take it away.	Estos son los permisos que Android esconde en pantallas separadas. Elige uno para ver solo las apps que lo piden, y permítelo o quítalo.
+This Android doesn't support blocking apps: 	Este Android no admite bloquear apps: 
+This app blocks screenshots. Android doesn't let any app get past that without root.	Esta app bloquea las capturas de pantalla. Android no permite que ninguna app lo evite sin root.
+This app hasn't created any notification channels yet.	Esta app aún no ha creado ningún canal de notificaciones.
+This app isn't built for this phone's processor.	Esta app no está hecha para el procesador de este teléfono.
+This app needs a newer version of Android.	Esta app necesita una versión más reciente de Android.
+This app requests no sensitive permissions.	Esta app no solicita permisos sensibles.
+This app shares its permissions with 	Esta app comparte sus permisos con 
+This is a system process and can't be stopped.	Este es un proceso del sistema y no se puede detener.
+This is only used by Block internet per app, which needs Android 14 or newer.	Esto solo lo usa Bloquear internet por app, que requiere Android 14 o posterior.
+This is part of Android itself, so it can't be blocked on its own.	Esto es parte de Android, así que no se puede bloquear por sí solo.
+This is part of Android itself. Changing its permissions can break the phone, so TinyKit won't.	Esto es parte de Android. Cambiar sus permisos puede dañar el teléfono, así que TinyKit no lo hará.
+This is your phone's camera app. Making its camera or microphone Fake or Off stops it from opening, so TinyKit won't.	Esta es la app de cámara de tu teléfono. Poner su cámara o micrófono en Falso o Apagado impide que se abra, así que TinyKit no lo hará.
+This phone didn't accept the change.	Este teléfono no aceptó el cambio.
+This phone doesn't expose thermal zones.	Este teléfono no expone zonas térmicas.
+This phone doesn't let apps change the quick panel.	Este teléfono no permite que las apps cambien el panel rápido.
+This phone doesn't record recent access, or nothing recent.	Este teléfono no registra el acceso reciente, o no hay nada reciente.
+This phone has no screenrecord command. Use its built-in screen recorder.	Este teléfono no tiene el comando screenrecord. Usa su grabador de pantalla integrado.
+This writes the saved settings back. Read-only keys are skipped. Some changes may need a restart.	Esto vuelve a escribir los ajustes guardados. Las claves de solo lectura se omiten. Algunos cambios pueden requerir reiniciar.
+Those files are for different apps. Pick one app's files at a time.	Esos archivos son de apps distintas. Elige los archivos de una sola app a la vez.
+Thread: 	Hilo: 
+Thumbnail cache	Caché de miniaturas
+Tick = the app may show this kind of notification. Untick to block just that kind. Some system channels can't be blocked.	Marcado = la app puede mostrar este tipo de notificación. Desmarca para bloquear solo ese tipo. Algunos canales del sistema no se pueden bloquear.
+Time:	Hora:
+TinyKit	TinyKit
+TinyKit 	TinyKit 
+TinyKit needs usage access. Start Shizuku once and reopen this page, or allow it in Settings > Apps > Special access.	TinyKit necesita acceso al uso. Inicia Shizuku una vez y vuelve a abrir esta página, o permítelo en Ajustes > Apps > Acceso especial.
+TinyKit setup	Configuración de TinyKit
+TinyKit stopped	TinyKit se detuvo
+TinyKit stopped last time	TinyKit se detuvo la última vez
+TinyKit tiles	Mosaicos de TinyKit
+TinyKit, the app you are using	TinyKit, la app que estás usando
+TinyKit: 	TinyKit: 
+Title: choice	Título: opción
+Today	Hoy
+Tools	Herramientas
+Total on screen: 	Total en pantalla: 
+Touch and hold an empty spot on your home screen, tap Widgets, then drag TinyKit's "Speed up" widget onto the screen.	Mantén pulsado un espacio vacío de tu pantalla de inicio, toca Widgets y arrastra el widget "Acelerar" de TinyKit a la pantalla.
+Trackers in apps	Rastreadores en apps
+Tracking	Rastreo
+Trash	Papelera
+Trim storage	Optimizar almacenamiento
+Turn Shizuku on and off from the quick panel with one tap.	Activa y desactiva Shizuku desde el panel rápido con un toque.
+Turn Shizuku on and off.	Activa y desactiva Shizuku.
+Turn USB debugging on or off.	Activa o desactiva la depuración USB.
+Turn developer options on or off.	Activa o desactiva las opciones de desarrollador.
+Turn off Huawei and Google analytics, ad tracking and HiCloud.	Desactiva el análisis de Huawei y Google, el rastreo de anuncios y HiCloud.
+Turn off hardware overlays (developer option).	Desactiva las superposiciones de hardware (opción de desarrollador).
+Turn on	Activar
+Turned off the sensor block that was cutting the camera and microphone for every app.	Se desactivó el bloqueo de sensores que cortaba la cámara y el micrófono para todas las apps.
+Type	Tipo
+USB debugging	Depuración USB
+Unavailable	No disponible
+Unblock all apps	Desbloquear todas las apps
+Undo TinyKit's changes and go back to Android's defaults. Saves a backup first.	Deshace los cambios de TinyKit y vuelve a los valores predeterminados de Android. Antes guarda un respaldo.
+Undo every Real, Fake and Off choice TinyKit made and fix any problems it caused.	Deshace todas las opciones Real, Falso y Apagado que hizo TinyKit y arregla los problemas que causó.
+Unknown	Desconocido
+Unknown command	Comando desconocido
+Unknown package	Paquete desconocido
+Unmute audio	Reactivar audio
+Unsafe	No seguro
+Unused apps	Apps sin usar
+Update available	Actualización disponible
+Updated 	Actualizado 
+Uplink	Subida
+Uptime	Tiempo encendido
+Usage access	Acceso al uso
+User Experience Programme	Programa de experiencia de usuario
+Vibrate	Vibrar
+Vibration	Vibración
+Vibration log	Registro de vibraciones
+Video	Video
+View	Ver
+Voltage	Voltaje
+Wake-ups	Activaciones
+Wallet	Cartera
+Web page (HTML)	Página web (HTML)
+What has held the phone awake since the last charge, longest first.	Lo que ha mantenido despierto el teléfono desde la última carga, lo más largo primero.
+What has kept the phone awake.	Lo que ha mantenido despierto el teléfono.
+What's new	Novedades
+What's new in 	Novedades de 
+When you open TinyKit, ask GitHub for a new version and show a popup if there is one.	Al abrir TinyKit, pide a GitHub una versión nueva y muestra un aviso si hay una.
+Which apps have drained the most since the last charge.	Qué apps han gastado más desde la última carga.
+Which apps take the most space	Qué apps ocupan más espacio
+Which apps take the most space.	Qué apps ocupan más espacio.
+Who used the camera, mic, location, contacts or clipboard lately.	Quién usó la cámara, el micrófono, la ubicación, los contactos o el portapapeles recientemente.
+Wi-Fi MAC	MAC del Wi-Fi
+Wi-Fi and Bluetooth stop scanning	El Wi-Fi y el Bluetooth dejan de buscar
+Wi-Fi and Bluetooth stop scanning for nearby devices while they're off.	El Wi-Fi y el Bluetooth dejan de buscar dispositivos cercanos mientras están apagados.
+Wi-Fi password	Contraseña del Wi-Fi
+Wireless	Inalámbrico
+Word document	Documento de Word
+Work apps	Apps de trabajo
+Working	Trabajando
+Working…	Trabajando…
+Write clipboard	Escribir en el portapapeles
+Write storage	Escribir almacenamiento
+Writing part 	Escribiendo parte 
+Yesterday	Ayer
+You have the latest version (	Tienes la última versión (
+You have version 	Tienes la versión 
+Your home screen	Tu pantalla de inicio
+Your keyboard	Tu teclado
+Your messages app	Tu app de mensajes
+Your panel  ·  	Tu panel  ·  
+Your phone app	Tu app de teléfono
+ZIP archive	Archivo ZIP
+allowed: 	permitidas: 
+blocked: 	bloqueadas: 
+couldn't write the file.	no se pudo escribir el archivo.
+send this?	¿enviar esto?
+AR Emoji stickers	Stickers de AR Emoji
+AR Zone	Zona AR
+Access to storage	Acceso al almacenamiento
+Ads in system apps	Anuncios en las apps del sistema
+Amazon app, installed by the maker	App de Amazon, instalada por el fabricante
+Android extras: suggestions and sharing	Extras de Android: sugerencias y compartir
+Android system	Sistema Android
+Augmented reality support	Compatibilidad con realidad aumentada
+Backs up your wallpaper	Respalda tu fondo de pantalla
+Backup	Respaldo
+Bixby Vision	Bixby Vision
+Bug reports	Informes de errores
+Calculator	Calculadora
+Call manager	Administrador de llamadas
+Caller ID and yellow pages	Identificador de llamadas y páginas amarillas
+Calls and mobile network	Llamadas y red móvil
+Carrier settings	Ajustes del operador
+Carrier setup	Configuración del operador
+Certificates and keys	Certificados y claves
+Cleaner	Limpiador
+Clock and alarms	Reloj y alarmas
+Customization Service	Servicio de personalización
+Device Health Services: battery tips	Servicios de salud del dispositivo: consejos de batería
+Device Personalization Services	Servicios de personalización del dispositivo
+Device care	Cuidado del dispositivo
+Digital Wellbeing	Bienestar digital
+Dynamic system updates	Actualizaciones dinámicas del sistema
+Email app	App de correo
+Emergency alerts	Alertas de emergencia
+Emergency information	Información de emergencia
+Exchange email accounts	Cuentas de correo Exchange
+Facebook, installed by the maker	Facebook, instalado por el fabricante
+File picker used by every app	Selector de archivos que usan todas las apps
+Files by Google	Files de Google
+Find My Mobile	Buscar mi móvil
+Finder search	Búsqueda del buscador
+First-time phone setup	Configuración inicial del teléfono
+Galaxy Themes	Temas de Galaxy
+Galaxy Watch setup	Configuración de Galaxy Watch
+Gallery	Galería
+Game Launcher	Game Launcher
+Game Tools	Herramientas de juegos
+Game services	Servicios de juegos
+GetApps store	Tienda GetApps
+Google Assistant	Asistente de Google
+Google Calendar	Google Calendar
+Google Docs, Sheets and Slides	Documentos, Hojas de cálculo y Presentaciones de Google
+Google News	Google Noticias
+Google Play Books	Google Play Libros
+Google Play Music	Google Play Música
+Google Play Store	Google Play Store
+Google Play services: sign-in, push notifications, maps, location	Servicios de Google Play: inicio de sesión, notificaciones push, mapas, ubicación
+Google Wallet and tap to pay	Google Wallet y pago con un toque
+Google app and Assistant	App de Google y Asistente
+Google services framework	Framework de servicios de Google
+Hidden Android game	Juego oculto de Android
+Home screen	Pantalla de inicio
+Installs and removes apps	Instala y quita apps
+Keyboards and input devices	Teclados y dispositivos de entrada
+Link to Windows	Vínculo con Windows
+Live wallpaper picker	Selector de fondos animados
+Mi Browser	Navegador Mi
+Mi Music	Mi Música
+Mi Video	Mi Video
+Microsoft Office	Microsoft Office
+Mobile network switching	Cambio de red móvil
+Modes and Routines	Modos y rutinas
+NFC tag reader	Lector de etiquetas NFC
+NFC, tap to pay and tags	NFC, pago con un toque y etiquetas
+Needed by Chrome and WebView	Lo necesitan Chrome y WebView
+Netflix setup	Configuración de Netflix
+Network connection checks	Comprobaciones de conexión de red
+Old browser bookmarks	Marcadores antiguos del navegador
+Old search box	Cuadro de búsqueda antiguo
+One-time setup after an update	Configuración única después de una actualización
+Opens saved web pages	Abre páginas web guardadas
+Pairing with watches and accessories	Emparejamiento con relojes y accesorios
+Permission screens	Pantallas de permisos
+Printing	Impresión
+Proxy auto-config	Configuración automática de proxy
+Proxy settings	Ajustes de proxy
+Quick apps	Apps rápidas
+SIM card menu from your carrier	Menú de la tarjeta SIM de tu operador
+SIM setup prompts	Avisos de configuración de la SIM
+Samsung Email	Samsung Email
+Samsung Kids	Samsung Kids
+Samsung Knox security	Seguridad Samsung Knox
+Samsung tips	Consejos de Samsung
+Screen savers	Protectores de pantalla
+Secure element, used for payments	Elemento seguro, usado para pagos
+Security app	App de seguridad
+Sending and receiving MMS	Envío y recepción de MMS
+Sends feedback to Google	Envía comentarios a Google
+Sends usage data	Envía datos de uso
+Services and feedback	Servicios y comentarios
+Setup for the maker's apps	Configuración de las apps del fabricante
+Sound effects	Efectos de sonido
+Speech for TalkBack and reading aloud	Voz para TalkBack y lectura en voz alta
+Status bar, quick panel and lock screen	Barra de estado, panel rápido y pantalla de bloqueo
+Storage clean-up	Limpieza de almacenamiento
+Stores contacts, media, settings and downloads	Guarda contactos, multimedia, ajustes y descargas
+Suggests print plug-ins	Sugiere complementos de impresión
+Syncs contacts and calendar	Sincroniza contactos y calendario
+System tracing for developers	Seguimiento del sistema para desarrolladores
+TalkBack screen reader	Lector de pantalla TalkBack
+The shell Shizuku and adb use	El shell que usan Shizuku y adb
+Tips	Consejos
+Transferring files to a computer	Transferencia de archivos a una computadora
+VPN permission prompt	Aviso de permiso de VPN
+Verifies app links	Verifica los enlaces de las apps
+WAP push messages	Mensajes push WAP
+Wallpaper carousel	Carrusel de fondos de pantalla
+Weather	Clima
+Wi-Fi hotspot sign-up	Registro en puntos de acceso Wi-Fi
+Wi-Fi sign-in pages	Páginas de inicio de sesión de Wi-Fi
+Work profiles and device setup	Perfiles de trabajo y configuración del dispositivo
+Work setup	Configuración de trabajo
+Xiaomi push services	Servicios push de Xiaomi
+ is out (you have 	 ya está disponible (tienes la versión 
+just now	justo ahora
+under a minute	menos de un minuto
+not installed	no instalada
+your device policy blocks this	la política de tu dispositivo lo bloquea
+this phone doesn't allow it	este teléfono no lo permite
+\nIt disappears	\nDesaparece
+\nThey disappear	\nDesaparecen
+. In use right now	. En uso ahora mismo
+‹  Earlier	‹  Anteriores
+eBook (EPUB)	Libro electrónico (EPUB)
+kept alive	mantenidas activas
+camera and microphone block	bloqueo de cámara y micrófono
+not allowed	no permitido
+# Shut Up
+Shut Up	Silenciar
+Some apps refuse to work, or nag you, when Developer options or USB or Wireless debugging are on. Choose those apps here. While one of them is on screen, TinyKit turns the three settings off, and it turns back on whatever was on the moment you leave the app. Android can't hide a setting from one app only, so every app sees it off during that time. An app that checks in its first moments, before TinyKit notices it, or that remembers an earlier check, can still see it.	Algunas apps no funcionan, o te molestan, cuando las opciones de desarrollador o la depuración USB o inalámbrica están activadas. Elige esas apps aquí. Mientras una de ellas está en pantalla, TinyKit apaga los tres ajustes, y vuelve a activar lo que estaba activado en cuanto sales de la app. Android no puede ocultar un ajuste solo a una app, así que todas las apps lo ven apagado durante ese tiempo. Una app que lo revisa en sus primeros instantes, antes de que TinyKit la detecte, o que recuerda una revisión anterior, todavía puede verlo.
+No app chosen yet.	Aún no has elegido ninguna app.
+ app chosen.	 app elegida.
+ apps chosen.	 apps elegidas.
+Running. Hidden right now, because a chosen app is open.	En ejecución. Oculto ahora mismo, porque hay una app elegida abierta.
+Running. Nothing is hidden until you open a chosen app.	En ejecución. No se oculta nada hasta que abras una app elegida.
+Off. TinyKit changes nothing and runs nothing.	Apagado. TinyKit no cambia nada ni ejecuta nada.
+Shut Up apps	Apps de Silenciar
+Checked apps see Developer options, USB debugging and Wireless debugging as off while they are open.	Las apps marcadas ven las opciones de desarrollador, la depuración USB y la depuración inalámbrica como apagadas mientras están abiertas.
+Stop Shizuku while they're open	Detener Shizuku mientras están abiertas
+Some apps notice Shizuku running. With this on, TinyKit stops Shizuku while a chosen app is open and starts it again about 15 seconds after you leave. Turning USB or Wireless debugging off can end Shizuku too, so TinyKit also starts it again after that. It only does this when it can start Shizuku by itself.	Algunas apps notan que Shizuku está en ejecución. Con esto activado, TinyKit detiene Shizuku mientras una app elegida está abierta y lo vuelve a iniciar unos 15 segundos después de que salgas. Apagar la depuración USB o inalámbrica también puede cerrar Shizuku, así que TinyKit lo vuelve a iniciar después de eso. Solo lo hace cuando puede iniciar Shizuku por sí mismo.
+TinyKit can start Shizuku again by itself.	TinyKit puede volver a iniciar Shizuku por sí mismo.
+TinyKit has no way to start Shizuku by itself yet. See the note below.	TinyKit aún no tiene forma de iniciar Shizuku por sí mismo. Mira la nota de abajo.
+# 1.15.0: one background service, reorganised tabs, search over every row
+New apps	Apps nuevas
+TinyKit is running in the background	TinyKit se está ejecutando en segundo plano
+Start Shizuku and allow TinyKit once, so Shut Up can change these settings and see which app is open without it.	Inicia Shizuku y permite TinyKit una vez, para que Silenciar pueda cambiar estos ajustes y ver qué app está abierta sin él.
+Paused, because Run in the background is off. Tap here to turn it back on.	En pausa, porque Ejecutar en segundo plano está desactivado. Toca aquí para volver a activarlo.
+On. Choose at least one app above.	Activado. Elige al menos una app arriba.
+Watches which app is open (a couple of times a second, only while the screen is on) with a quiet notification. It uses very little battery. Turning it on also turns on Run in the background (Info tab), which it needs.	Vigila qué app está abierta (un par de veces por segundo, solo con la pantalla encendida) con una notificación discreta. Usa muy poca batería. Al activarlo también se activa Ejecutar en segundo plano (pestaña Info), que necesita.
+Every app sees Developer options as off. adb and Shizuku keep working.	Todas las apps ven las Opciones de desarrollador desactivadas. adb y Shizuku siguen funcionando.
+Only the apps you choose see developer options, USB debugging and Wireless debugging as off.	Solo las apps que elijas ven desactivadas las opciones de desarrollador, la depuración USB y la depuración inalámbrica.
+Cut chosen apps off Wi-Fi and mobile data.	Corta el Wi-Fi y los datos móviles a las apps que elijas.
+Network	Red
+Install & remove	Instalar y quitar
+Undo	Deshacer
+Running now for: 	Ejecutándose ahora para: 
+new apps	apps nuevas
+On. Nothing needs it right now, so nothing is running.	Activado. Ahora nada lo necesita, así que no se ejecuta nada.
+Blocked apps can't use Wi-Fi or mobile data. Android itself enforces it, so TinyKit runs nothing in the background unless you turn on "Run in the background" below, and the block comes back by itself after a restart as soon as Shizuku is running again.	Las apps bloqueadas no pueden usar Wi-Fi ni datos móviles. Lo aplica el propio Android, así que TinyKit no ejecuta nada en segundo plano salvo que actives "Ejecutar en segundo plano" abajo, y el bloqueo vuelve solo tras reiniciar en cuanto Shizuku vuelve a funcionar.
+Block every app except the ones you allow. Apps you install later are blocked when you next open TinyKit, or at once with "Run in the background" below. Allow Google Play services if you want push notifications.	Bloquea todas las apps excepto las que permitas. Las apps que instales después se bloquean la próxima vez que abras TinyKit, o al instante con "Ejecutar en segundo plano" abajo. Permite los servicios de Google Play si quieres notificaciones push.
+Blocks a new app the moment you install it, with a quiet notification. This is the same switch as in the Info tab, shared with Shut Up. It uses almost no battery or memory.	Bloquea una app nueva en cuanto la instalas, con una notificación discreta. Es el mismo interruptor que en la pestaña Info, compartido con Silenciar. Casi no gasta batería ni memoria.
+Running. New apps are blocked the moment they are installed.	En marcha. Las apps nuevas se bloquean en cuanto se instalan.
+On. Nothing to watch until you block an app or turn on allow list mode.	Activado. No hay nada que vigilar hasta que bloquees una app o actives el modo lista de permitidas.
+Off. Apps you install are blocked the next time you open TinyKit.	Desactivado. Las apps que instales se bloquean la próxima vez que abras TinyKit.
+Nothing found.	No se encontró nada.
+This app isn't installed any more.	Esta app ya no está instalada.
+Choosing default apps here needs Android 10 or newer. Use Settings > Apps > Default apps instead.	Elegir apps predeterminadas aquí requiere Android 10 o posterior. Usa Ajustes > Aplicaciones > Aplicaciones predeterminadas.
+Restore this setup?	¿Restaurar esta configuración?
+Recording, for up to 3 minutes. Tap the tile again to stop.	Grabando, hasta 3 minutos. Toca el icono otra vez para detener.
+Couldn't start recording. This screen may be protected, or another recording is running.	No se pudo empezar a grabar. Puede que esta pantalla esté protegida o que haya otra grabación en curso.
+Internet block (allow list mode, blocked and allowed apps, pause)	Bloqueo de internet (modo lista de permitidas, apps bloqueadas y permitidas, pausa)
+Hidden apps and removed system apps (brought back, including apps you switched off in Settings)	Apps ocultas y apps del sistema quitadas (se recuperan, incluidas las que desactivaste en Ajustes)
+Force dark, HW overlays, sensors off, Shut Up, Run in the background, and the Quick toggles that are on	Forzar modo oscuro, superposiciones HW, sensores desactivados, Silenciar, Ejecutar en segundo plano y los interruptores rápidos activados
+ will be blocked from the internet when you resume blocking.	 se bloqueará de internet cuando reanudes el bloqueo.
+Shizuku is running	Shizuku está en ejecución
+Waiting: start Shizuku once so TinyKit can give itself the access Shut Up needs.	En espera: inicia Shizuku una vez para que TinyKit se dé el acceso que necesita Silenciar.
+Stopping Shizuku…	Deteniendo Shizuku…
+Starting Shizuku…	Iniciando Shizuku…
+Shizuku didn't start. Check the auth token matches the one in Shizuku's settings.	Shizuku no se inició. Comprueba que el token de autenticación coincide con el de los ajustes de Shizuku.
+Shizuku didn't stop. Check the auth token matches the one in Shizuku's settings.	Shizuku no se detuvo. Comprueba que el token de autenticación coincide con el de los ajustes de Shizuku.
+Shizuku didn't stop. Try again, or stop it in the Shizuku app.	Shizuku no se detuvo. Inténtalo de nuevo o detenlo en la app de Shizuku.
+Shizuku didn't start	Shizuku no se inició
+Shizuku didn't stop	Shizuku no se detuvo
+Work profile	Perfil de trabajo
+A separate space for apps, with their own data and accounts. Freeze them when you don't need them.	Un espacio aparte para apps, con sus propios datos y cuentas. Congélalas cuando no las necesites.
+Create work profile	Crear perfil de trabajo
+Takes a few seconds.	Tarda unos segundos.
+Creating…	Creando…
+This phone allows only one work profile, and it already has one.	Este teléfono permite un solo perfil de trabajo, y ya tiene uno.
+Add or remove apps	Agregar o quitar apps
+Choose which apps have a copy in the work profile.	Elige qué apps tienen una copia en el perfil de trabajo.
+Checked apps have a copy in the work profile. Check one to add it. Uncheck it to remove that copy and its data from the work profile.	Las apps marcadas tienen una copia en el perfil de trabajo. Marca una para agregarla. Desmárcala para quitar esa copia y sus datos del perfil de trabajo.
+Freeze	Congelar
+Freeze all	Congelar todo
+Turns every work app off: it can't run, wake the phone or show in the launcher, and keeps its data.	Apaga cada app de trabajo: no puede ejecutarse, despertar el teléfono ni aparecer en el launcher, y conserva sus datos.
+Unfreeze all	Descongelar todo
+Turns them all back on.	Las vuelve a encender todas.
+Profile	Perfil
+Remove work profile	Quitar perfil de trabajo
+Deletes the profile, every app in it and all their data.	Borra el perfil, cada app dentro y todos sus datos.
+Remove the work profile?	¿Quitar el perfil de trabajo?
+Every app in it and all their data are deleted for good. Your main profile is not touched.	Todas las apps y sus datos se borran para siempre. Tu perfil principal no se toca.
+Freezing…	Congelando…
+Unfreezing…	Descongelando…
+Nothing to change.	Nada que cambiar.
+Froze 	Se congelaron 
+Unfroze 	Se descongelaron 
+Frozen	Congelada
+No apps in the work profile yet.	Aún no hay apps en el perfil de trabajo.
+Unfreeze and open	Descongelar y abrir
+Unfreeze	Descongelar
+Remove from work profile	Quitar del perfil de trabajo
+Its copy in the work profile and that copy's data are deleted. The app on your main profile stays.	Su copia en el perfil de trabajo y los datos de esa copia se borran. La app de tu perfil principal se queda.
+Lets TinyKit keep a small service running, with a quiet notification, for the tools that need it: Shut Up, blocking a new app's internet the moment it is installed, and freezing work apps when the screen is off. It only runs while one of them is in use, and uses almost no battery or memory. Off: TinyKit never runs by itself.	Permite que TinyKit mantenga un pequeño servicio en marcha, con una notificación discreta, para las herramientas que lo necesitan: Silenciar, bloquear internet a una app nueva en cuanto se instala y congelar apps de trabajo cuando la pantalla está apagada. Solo se ejecuta mientras una de ellas está en uso y casi no gasta batería ni memoria. Desactivado: TinyKit nunca se ejecuta por sí solo.
+Running	En marcha
+app	app
+apps	apps
+frozen	congeladas
+Pause work profile	Pausar perfil de trabajo
+Open, freeze, add a launcher shortcut to, or remove the apps in the work profile.	Abre, congela, agrega un acceso directo a, o quita las apps del perfil de trabajo.
+Install APK in the work profile	Instalar APK en el perfil de trabajo
+Install .apk, .apks, .xapk and .apkm files into the work profile only.	Instala archivos .apk, .apks, .xapk y .apkm solo en el perfil de trabajo.
+Freeze when the screen is off	Congelar con la pantalla apagada
+No app chosen yet. Open Work apps, tap an app and choose Auto-freeze.	Aún no hay apps elegidas. Abre Apps de trabajo, toca una app y elige Congelar sola.
+. Tap to change the wait.	. Toca para cambiar la espera.
+Right away	De inmediato
+After 1 minute	Después de 1 minuto
+After 5 minutes	Después de 5 minutos
+After 15 minutes	Después de 15 minutos
+Freeze after the screen has been off	Congelar después de que la pantalla esté apagada
+Run in the background is on now. Auto-freeze and auto-lock need it.	Ejecutar en segundo plano está activado. Congelar sola y bloquear sola lo necesitan.
+Tap an app to open it, freeze it, set it to freeze by itself, or add a launcher shortcut. A frozen app is off and keeps its data.	Toca una app para abrirla, congelarla, hacer que se congele sola o agregar un acceso directo. Una app congelada está apagada y conserva sus datos.
+No match. Tick Show system apps to see more.	Sin resultados. Marca Mostrar apps del sistema para ver más.
+Auto-freeze	Congelar sola
+Stop auto-freezing	Dejar de congelar sola
+Auto-freeze when the screen is off	Congelar sola con la pantalla apagada
+Add launcher shortcut	Agregar acceso directo
+Clear data	Borrar datos
+Clear data of 	Borrar datos de 
+Everything the app saved in the work profile is deleted: accounts, files and settings. The app stays.	Se borra todo lo que la app guardó en el perfil de trabajo: cuentas, archivos y ajustes. La app se queda.
+work	trabajo
+work profile	perfil de trabajo
+This phone doesn't let TinyKit pause the work profile.	Este teléfono no deja que TinyKit pause el perfil de trabajo.
+There is no work profile.	No hay perfil de trabajo.
+That app isn't in the work profile any more.	Esa app ya no está en el perfil de trabajo.
+Needs Android 8 or newer.	Requiere Android 8 o superior.
+Your launcher can't add shortcuts.	Tu launcher no puede agregar accesos directos.
+Your launcher didn't add it.	Tu launcher no lo agregó.
+Create the work profile in TinyKit first (Apps tab).	Primero crea el perfil de trabajo en TinyKit (pestaña Apps).
+Pause and resume your work profile.	Pausa y reanuda tu perfil de trabajo.
+Start Shizuku	Inicia Shizuku
+On	Activado
+This phone can't have a work profile: it needs Android 8 or newer, and work profile support from its maker.	Este teléfono no puede tener un perfil de trabajo: requiere Android 8 o superior y que el fabricante admita perfiles de trabajo.
+A work profile is a second, separate space on this phone. Apps you add to it are copies with their own accounts, data and notifications. Freeze them, or let them freeze by themselves, so they don't run at all. Give it its own PIN and it locks like Samsung's Secure Folder. Android allows one. TinyKit makes it by itself: no setup screens and no extra app inside it.	Un perfil de trabajo es un segundo espacio, aparte, en este teléfono. Las apps que le agregas son copias con sus propias cuentas, datos y notificaciones. Congélalas, o deja que se congelen solas, para que no se ejecuten. Dale su propio PIN y se bloquea como la Carpeta segura de Samsung. Android permite uno. TinyKit lo crea solo: sin pantallas de configuración y sin una app extra dentro.
+Locked	Bloqueado
+Unlock work profile	Desbloquear perfil de trabajo
+The work profile is locked. Enter its PIN to use its apps.	El perfil de trabajo está bloqueado. Escribe su PIN para usar sus apps.
+Stops every work app and silences its notifications, like the Work switch in your launcher. With a PIN of its own (see Lock) it stays locked until the PIN is entered.	Detiene cada app de trabajo y silencia sus notificaciones, como el interruptor Trabajo de tu launcher. Con un PIN propio (ver Bloqueo) queda bloqueado hasta que se escriba el PIN.
+Lock	Bloqueo
+Give the work profile its own PIN, like Samsung's Secure Folder. Pausing then locks it: only the PIN opens it again.	Dale al perfil de trabajo su propio PIN, como la Carpeta segura de Samsung. Al pausarlo se bloquea: solo el PIN lo vuelve a abrir.
+No PIN of its own yet. Add one, and pausing locks the profile.	Aún no tiene PIN propio. Agrega uno y, al pausarlo, el perfil se bloquea.
+It has a PIN of its own. Tap to change or remove it.	Tiene un PIN propio. Toca para cambiarlo o quitarlo.
+Work profile PIN	PIN del perfil de trabajo
+Lock when the screen is off	Bloquear con la pantalla apagada
+. Pauses the whole work profile. Tap to change.	. Pausa todo el perfil de trabajo. Toca para cambiar.
+Lock after the screen has been off	Bloquear después de que la pantalla esté apagada
+Lock after a restart	Bloquear tras reiniciar
+Pauses the work profile once each time the phone restarts, as soon as Shizuku is running again.	Pausa el perfil de trabajo una vez cada vez que el teléfono se reinicia, en cuanto Shizuku vuelve a funcionar.
+PIN	PIN
+Current PIN (empty if none)	PIN actual (vacío si no hay)
+New PIN (empty removes it)	PIN nuevo (vacío lo quita)
+A PIN is 4 to 16 digits. With one of its own the work profile's data is locked until the PIN is entered. If you forget it, those apps and their data can't be opened again: the only way out is to remove the work profile.	Un PIN tiene de 4 a 16 dígitos. Con uno propio, los datos del perfil de trabajo quedan bloqueados hasta que se escriba el PIN. Si lo olvidas, esas apps y sus datos no se podrán abrir de nuevo: la única salida es quitar el perfil de trabajo.
+PIN removed.	PIN quitado.
+PIN saved.	PIN guardado.
+This phone can't have a work profile.	Este teléfono no puede tener un perfil de trabajo.
+Android refused: 	Android lo rechazó: 
+no reason given.	sin motivo.
+\n\nSome phones block work profiles. Dual Apps, App Twin, Second space and a custom recovery are common causes: turn those off and try again.	\n\nAlgunos teléfonos bloquean los perfiles de trabajo. Apps duales, App Twin, Segundo espacio y una recovery personalizada son causas comunes: desactívalas e inténtalo de nuevo.
+Android didn't create the profile.	Android no creó el perfil.
+This phone didn't pause the work profile.	Este teléfono no pausó el perfil de trabajo.
+Enter the work profile's PIN on the screen that opened, to switch it back on.	Escribe el PIN del perfil de trabajo en la pantalla que se abrió para volver a activarlo.
+The work profile is locked. Open TinyKit > Apps > Work profile and unlock it with its PIN.	El perfil de trabajo está bloqueado. Abre TinyKit > Apps > Perfil de trabajo y desbloquéalo con su PIN.
+A PIN is 4 to 16 digits.	Un PIN tiene de 4 a 16 dígitos.
+That current PIN isn't right.	Ese PIN actual no es correcto.
+The profile already has a PIN. Type it in the first box to change or remove it.	El perfil ya tiene un PIN. Escríbelo en el primer cuadro para cambiarlo o quitarlo.
+That PIN isn't right.	Ese PIN no es correcto.
+Couldn't open it.	No se pudo abrir.
+Share menu pins	Apps fijadas al compartir
+Pin the apps you share to most. They show in the top row of the share menu, so you don't scroll to find them (Android 10+).	Fija las apps con las que más compartes. Salen en la fila de arriba del menú de compartir, sin tener que desplazarte (Android 10+).
+The first three apps you check show in the top row of the share menu. Up to 8: the rest are in the Pinned apps entry. Tapping one hands what you share straight to that app.	Las tres primeras apps que marques salen en la fila de arriba del menú de compartir. Hasta 8: las demás están en la entrada Apps fijadas. Al tocar una, lo que compartes va directo a esa app.
+You can pin up to 8 apps.	Puedes fijar hasta 8 apps.
+Needs Android 10 or newer.	Requiere Android 10 o posterior.
+Share with	Compartir con
+That app can't take this.	Esa app no puede recibir esto.
+Dimmed tools need Shizuku. Start it on the first tab.	Las herramientas atenuadas necesitan Shizuku. Inícialo en la primera pestaña.
+Create work profile?	¿Crear perfil de trabajo?
+Create	Crear
+Light theme	Tema claro
+Use a light background instead of OLED black.	Usa un fondo claro en lugar del negro OLED.
+Audio mixer	Mezclador de audio
+Turn one app's volume down so another stands out. Works for apps in the work profile too (Android 13+).	Baja el volumen de una app para que otra destaque. También funciona con apps del perfil de trabajo (Android 13+).
+Phone volume	Volumen del teléfono
+Media volume	Volumen multimedia
+Android caps an app at 100%. To make one app louder, raise this and turn the others down.	Android limita cada app al 100 %. Para que una suene más fuerte, sube este y baja las demás.
+Reset all volumes	Restablecer todos los volúmenes
+Playing now	Sonando ahora
+App	App
+Start Shizuku first. It is what lets TinyKit change one app's volume.	Inicia Shizuku primero. Es lo que permite a TinyKit cambiar el volumen de una app.
+TinyKit couldn't save the volumes. Is Shizuku running?	TinyKit no pudo guardar los volúmenes. ¿Shizuku está en marcha?
+The mixer didn't start.	El mezclador no se inició.
+
+Open now	Abiertas ahora
+No app is open. Open one, or start a video or a song, and it shows up here.	No hay ninguna app abierta. Abre una, o pon un vídeo o una canción, y aparece aquí.
+All apps	Todas las apps
+Volume per app	Volumen por app
+Permissions by type	Permisos por tipo
+Pick a permission, like location or camera, and see every app that asks for it and which ones have it.	Elige un permiso, como ubicación o cámara, y mira qué apps lo piden y cuáles lo tienen.
+Pick a permission to see which apps ask for it and which have it.	Elige un permiso para ver qué apps lo piden y cuáles lo tienen.
+of	de
+apps have it	apps lo tienen
+Allowed	Permitido
+Not allowed	No permitido
+Set all apps	Todas las apps
+Set the apps shown	Las apps mostradas
+Set every app shown?	¿Aplicar a todas las apps mostradas?
+The apps get this permission and your real data.	Las apps reciben este permiso y tus datos reales.
+The apps see it as granted but get nothing.	Las apps lo ven como concedido pero no reciben nada.
+The apps are denied this permission.	A las apps se les niega este permiso.
+Real puts each one back.	Real devuelve cada una a su estado normal.
+Apply	Aplicar
+allowed	permitidas
+already	ya en
+skipped	omitidas
+more	más
+All permissions	Todos los permisos
+Ask before stopping	Preguntar antes de detener
+Stop selected	Detener seleccionadas
+They close now and can start again when you open them or they're needed.	Se cierran ahora y pueden volver a iniciarse cuando las abras o se necesiten.
+Tap an app to stop it. Hold one to pick several. System processes can't be stopped.	Toca una app para detenerla. Mantén pulsada una para elegir varias. Los procesos del sistema no se pueden detener.
+CPU	CPU
+Export	Exportar
+Import	Importar
+Export networks?	¿Exportar redes?
+Saves every network with its password as plain text in Download/TinyKit. Anyone who gets the file can read the passwords, so delete it when you're done.	Guarda cada red con su contraseña como texto sin cifrar en Download/TinyKit. Quien reciba el archivo puede leer las contraseñas, así que bórralo al terminar.
+Couldn't save the file.	No se pudo guardar el archivo.
+No exported networks yet. Export first, or put a wifi-….txt file in Download/TinyKit.	Aún no hay redes exportadas. Exporta primero, o pon un archivo wifi-….txt en Download/TinyKit.
+Import which file?	¿Importar qué archivo?
+Added 	Se añadieron 
+ networks that weren't saved yet.	 redes que aún no estaban guardadas.
+This phone doesn't let TinyKit add networks.	Este teléfono no permite a TinyKit añadir redes.
+See saved passwords, share any network with a QR code, and export or import them.	Mira las contraseñas guardadas, comparte cualquier red con un código QR, y expórtalas o impórtalas.
+Starting Shizuku	Iniciando Shizuku
+Turn on Wireless debugging	Activa la depuración inalámbrica
+Tap here, then switch on Wireless debugging. It needs Wi-Fi. TinyKit carries on by itself.	Toca aquí y activa la depuración inalámbrica. Necesita Wi-Fi. TinyKit continúa solo.
+Turn on Developer options	Activa las opciones de desarrollador
+Tap here, then tap Build number 7 times. TinyKit carries on by itself.	Toca aquí y pulsa 7 veces el Número de compilación. TinyKit continúa solo.
+Enter the pairing code	Escribe el código de vinculación
+In Wireless debugging tap Pair device with pairing code, then type the six digits here.	En Depuración inalámbrica toca Vincular dispositivo con código de vinculación y escribe aquí los seis dígitos.
+Open Pair device with pairing code first, then type the digits again.	Abre primero Vincular dispositivo con código de vinculación y escribe los dígitos otra vez.
+Type the digits again.	Escribe los dígitos otra vez.
+Paired	Vinculado
+Pairing code	Código de vinculación
+The pairing code is wrong.	El código de vinculación es incorrecto.
+Pairing stopped. Is the pairing code still on screen?	La vinculación se detuvo. ¿Sigue el código en pantalla?
+Pairing failed.	Falló la vinculación.
+Wireless debugging didn't answer.	La depuración inalámbrica no respondió.
+Couldn't talk to Wireless debugging.	No se pudo hablar con la depuración inalámbrica.
+This phone doesn't know TinyKit yet. Pair it again.	Este teléfono aún no conoce a TinyKit. Vincúlalo de nuevo.
+Wireless debugging wasn't set up in time. Tap Start to try again.	La depuración inalámbrica no se configuró a tiempo. Toca Iniciar para reintentar.
+Couldn't start Shizuku: 	No se pudo iniciar Shizuku: 
+Shizuku didn't start: 	Shizuku no se inició: 
+Open TinyKit and tap Start.	Abre TinyKit y toca Iniciar.
+Shizuku didn't start. Tap Start again, or open the Shizuku app.	Shizuku no se inició. Toca Iniciar otra vez o abre la app Shizuku.
+Start uses the auth token when it's set, otherwise TinyKit starts Shizuku itself through Wireless debugging (Android 11+; the first time it asks for a pairing code), otherwise it opens Shizuku so you tap its Start button. Stop closes Shizuku fully, so a Watchdog can't start it straight back up.	Iniciar usa el token de autenticación si está definido; si no, TinyKit inicia Shizuku por sí mismo con la depuración inalámbrica (Android 11+; la primera vez pide un código de vinculación); si no, abre Shizuku para que toques su botón Iniciar. Detener cierra Shizuku del todo, así que un Watchdog no lo reinicia.
+One tap turns Shizuku on or off. It uses the auth token when it's set, otherwise TinyKit starts it through Wireless debugging.	Un toque activa o desactiva Shizuku. Usa el token de autenticación si está definido; si no, TinyKit lo inicia con la depuración inalámbrica.
+Install Shizuku	Instalar Shizuku
+The recommended version keeps running in the background.	La versión recomendada sigue funcionando en segundo plano.
+Not available: TinyKit has no way to start Shizuku by itself. Save Shizuku's auth token (Shizuku tab, for a Shizuku fork with start and stop intents), or tap Start once so TinyKit pairs with Wireless debugging (Android 11+).	No disponible: TinyKit no puede iniciar Shizuku por sí mismo. Guarda el token de autenticación (pestaña Shizuku, para un fork con intents de inicio y parada), o toca Iniciar una vez para que TinyKit se vincule con la depuración inalámbrica (Android 11+).
+Sound on	Sonido activado
+Couldn't change that app's sound.	No se pudo cambiar el sonido de esa app.
+This Android can only mute an app, not turn it down. Android 13 and newer can do both.	Este Android solo puede silenciar una app, no bajarla. Android 13 y posterior pueden hacer ambas cosas.
+Pick apps Android must never kill or delay, like Termux or messengers.	Elige las apps que Android nunca debe cerrar ni retrasar, como Termux o las de mensajería.
+This Android is older than 11, so it has no Wireless debugging, and this phone has neither root nor adb over the network switched on. On Android 10 and older one of those has to be on: root, or adb tcpip 5555 (or 50000) from a computer once (it lasts until the phone restarts).	Este Android es anterior a 11, así que no tiene depuración inalámbrica, y este teléfono no tiene ni root ni adb por red activado. En Android 10 y anteriores hace falta una de las dos cosas: root, o adb tcpip 5555 (o 50000) desde un ordenador una vez (dura hasta que se reinicie el teléfono).
+If the phone asks to allow USB debugging, choose Allow (Always allow).	Si el teléfono pide permitir la depuración USB, elige Permitir (Permitir siempre).
+Through Termux, in the background.	A través de Termux, en segundo plano.
+Termux didn't answer in time.	Termux no respondió a tiempo.
+Couldn't reach Termux: 	No se pudo contactar con Termux: 
+Termux refused.	Termux lo rechazó.
+Termux returned no result.	Termux no devolvió ningún resultado.
+Command copied. Paste it in Termux (hold, Paste) and press Enter.	Comando copiado. Pégalo en Termux (mantén pulsado, Pegar) y pulsa Enter.
+Start by itself	Iniciar solo
+After a restart, and when you open TinyKit, start Shizuku if that needs nobody (it has worked before, or the auth token is saved).	Después de reiniciar y al abrir TinyKit, inicia Shizuku si no hace falta nadie (ya funcionó antes, o el token de autenticación está guardado).
+Deep sleep	Sueño profundo
+Light	Ligero
+Moderate	Moderado
+High	Alto
+Extreme	Extremo
+Android is using it.	Android lo está usando.
+Android isn't using it yet.	Android aún no lo usa.
+Android's own timing.	Los tiempos propios de Android.
+Doze 10 minutes after the screen goes off. Doesn't change day-to-day use.	Doze 10 minutos después de apagar la pantalla. No cambia el uso diario.
+Doze after a minute, wakes every 2 hours. Notifications arrive a little later.	Doze tras un minuto, despierta cada 2 horas. Las notificaciones llegan algo más tarde.
+Doze after 30 seconds, wakes every 4 hours. Background work is delayed.	Doze tras 30 segundos, despierta cada 4 horas. El trabajo en segundo plano se retrasa.
+Doze as soon as the screen is off, wakes every 6 hours. The most battery saved, the most delayed.	Doze en cuanto se apaga la pantalla, despierta cada 6 horas. El máximo ahorro, el máximo retraso.
+Couldn't change deep sleep. Is Shizuku running?	No se pudo cambiar el sueño profundo. ¿Shizuku está en marcha?
+Your phone's Android refused some of the timings, so it uses its own for those.	El Android de tu teléfono rechazó algunos tiempos, así que usa los suyos para esos.
+This phone's Android won't let TinyKit change the Doze timings.	El Android de este teléfono no deja que TinyKit cambie los tiempos de Doze.
+Deep sleep now	Sueño profundo ahora
+Puts the phone into Doze right now, until you use it again. Turn the screen off to see it work.	Pone el teléfono en Doze ahora mismo, hasta que lo uses de nuevo. Apaga la pantalla para verlo.
+Done. Doze is on.	Hecho. Doze activado.
+Wake up	Despertar
+Takes the phone out of deep sleep.	Saca el teléfono del sueño profundo.
+Apps that ignore deep sleep	Apps que ignoran el sueño profundo
+Apps you keep alive (and the system's own) don't doze.	Las apps que mantienes vivas (y las del sistema) no entran en Doze.
+Make the phone doze sooner after the screen goes off, and wake up less often, like Comatose. Pick a profile, or doze right now.	Haz que el teléfono entre antes en Doze tras apagar la pantalla y despierte menos, como Comatose. Elige un perfil, o entra en Doze ahora.
+Running services	Servicios en ejecución
+Every service running now, with its app. Stop one, or block it for good.	Todos los servicios en ejecución, con su app. Detén uno, o bloquéalo para siempre.
+Tap a service to stop it, stop its app, or block it. Stopping can be undone by the app; blocking can't, until you unblock it.	Toca un servicio para detenerlo, detener su app o bloquearlo. La app puede reiniciar un servicio detenido; un bloqueo no, hasta que lo desbloquees.
+Search services	Buscar servicios
+Show system services	Mostrar servicios del sistema
+service running	servicio en ejecución
+services running	servicios en ejecución
+Foreground	Primer plano
+Started	Iniciado
+Bound	Enlazado
+Stop service	Detener servicio
+Stop app	Detener app
+Block service	Bloquear servicio
+Block this service?	¿Bloquear este servicio?
+The app can't start it any more, and may stop working properly. You can unblock it from this page.	La app ya no podrá iniciarlo y puede dejar de funcionar bien. Puedes desbloquearlo desde esta página.
+Block	Bloquear
+Blocked.	Bloqueado.
+Couldn't block it.	No se pudo bloquear.
+Blocked services	Servicios bloqueados
+Tap one to unblock it	Toca uno para desbloquearlo
+Unblocked.	Desbloqueado.
+Couldn't unblock it.	No se pudo desbloquear.
+That service didn't stop. It may be bound by another app.	Ese servicio no se detuvo. Puede estar enlazado por otra app.
+Secure folder	Carpeta segura
+Open Secure folder	Abrir la carpeta segura
+Your work apps behind the phone's lock screen, like Samsung's Secure Folder.	Tus apps de trabajo tras el bloqueo de pantalla, como la Carpeta segura de Samsung.
+Secure folder icon	Icono de la carpeta segura
+Show it on the home screen and in the app list.	Mostrarlo en la pantalla de inicio y en la lista de apps.
+Ask for my lock screen first	Pedir primero mi bloqueo de pantalla
+Opening the Secure folder needs your PIN, pattern or fingerprint, and it locks again when you leave it.	Abrir la carpeta segura pide tu PIN, patrón o huella, y se vuelve a bloquear al salir.
+Hide work apps from the launcher	Ocultar las apps de trabajo del launcher
+Freezes them, and again whenever the screen has been off, so they only show in the Secure folder. A tap there brings one back.	Las congela, y otra vez cada vez que la pantalla ha estado apagada, así solo aparecen en la carpeta segura. Un toque ahí trae una de vuelta.
+Add apps	Añadir apps
+Freeze (hide from the launcher)	Congelar (ocultar del launcher)
+Unlocked	Desbloqueada
+Start Shizuku first (open TinyKit).	Inicia Shizuku primero (abre TinyKit).
+There is no work profile yet. Add apps in TinyKit.	Aún no hay perfil de trabajo. Añade apps en TinyKit.
+This adds a second, separate space to your phone. Your own apps and data stay as they are. You can remove it later.\n\nSecure folder: like Samsung's. Its own icon opens the apps behind your lock screen, and they stay out of the launcher.\n\nWork profile: the plain Android one. Its apps show in the launcher with a badge.	Esto añade un espacio aparte en tu teléfono. Tus apps y datos no cambian. Puedes quitarlo después.\n\nCarpeta segura: como la de Samsung. Su propio icono abre las apps tras tu bloqueo de pantalla, y no aparecen en el launcher.\n\nPerfil de trabajo: el normal de Android. Sus apps aparecen en el launcher con una insignia.
+A second, separate space for apps, with their own accounts and data. Android allows one. Pick how you want it:	Un espacio aparte para apps, con sus propias cuentas y datos. Android permite uno. Elige cómo lo quieres:
+Like Samsung's: its own icon opens your work apps behind the lock screen, and they stay out of the launcher.	Como el de Samsung: su propio icono abre tus apps de trabajo tras el bloqueo de pantalla, y no aparecen en el launcher.
+The plain Android one: its apps show in the launcher with a badge.	El normal de Android: sus apps aparecen en el launcher con una insignia.
+Create a Secure folder?	¿Crear una carpeta segura?
+Create a work profile?	¿Crear un perfil de trabajo?
+This adds a separate space to your phone. Your own apps and data stay as they are. You can remove it later.	Esto añade un espacio aparte en tu teléfono. Tus apps y datos no cambian. Puedes quitarlo después.
+Keeping apps at the volume you set	Manteniendo las apps al volumen que elegiste
+Style	Estilo
+Tap to change.	Toca para cambiar.
+Waiting for Wi-Fi	Esperando el Wi-Fi
+Turning Wireless debugging on. It needs Wi-Fi.	Activando la depuración inalámbrica. Necesita Wi-Fi.
+Wireless debugging is on but needs Wi-Fi. TinyKit carries on by itself.	La depuración inalámbrica está activada pero necesita Wi-Fi. TinyKit sigue solo.
+No way to start Shizuku was found. This phone needs root, adb over Wi-Fi (adb tcpip 5555 or adb tcpip 50000 from a computer, once after each restart) or Wireless debugging, which it doesn't seem to have.	No se encontró ninguna forma de iniciar Shizuku. Este teléfono necesita root, adb por Wi-Fi (adb tcpip 5555 o adb tcpip 50000 desde un ordenador, una vez tras cada reinicio) o depuración inalámbrica, que no parece tener.
+Add to home screen	Añadir a la pantalla de inicio
+Some launchers don't show a new icon by themselves. This asks yours to add it.	Algunos lanzadores no muestran un icono nuevo por sí solos. Esto le pide al tuyo que lo añada.
+Secure folder is off. Touch and hold this icon, then Remove.	La carpeta segura está desactivada. Mantén pulsado este icono y elige Quitar.
+The old Secure folder icon is still on your home screen: touch and hold it, then Remove.	El icono antiguo de la carpeta segura sigue en tu pantalla de inicio: mantenlo pulsado y elige Quitar.
+Work	Trabajo
+Work folder	Carpeta de trabajo
+Open Work folder	Abrir la carpeta de trabajo
+Your work apps in one place, with no lock.	Tus apps de trabajo en un solo lugar, sin bloqueo.
+The work folder is off. Touch and hold this icon, then Remove.	La carpeta de trabajo está desactivada. Mantén pulsado este icono y elige Quitar.
+TinyFolder	TinyFolder
+Phone lock screen	Pantalla de bloqueo del teléfono
+TinyFolder password	Contraseña de TinyFolder
+Password	Contraseña
+Wrong password.	Contraseña incorrecta.
+Try again in a few seconds.	Inténtalo de nuevo en unos segundos.
+Current password	Contraseña actual
+New password (at least 4 characters)	Contraseña nueva (mínimo 4 caracteres)
+Repeat the new password	Repite la contraseña nueva
+The passwords don't match.	Las contraseñas no coinciden.
+Password saved.	Contraseña guardada.
+Set a screen lock in Android first.	Primero configura un bloqueo de pantalla en Android.
+Use phone lock screen	Usar el bloqueo del teléfono
+Only the folder is locked by this: the apps in the work profile can still be opened from the launcher while they aren't hidden. If you forget it, the phone's lock screen opens the folder.	Esto solo bloquea la carpeta: las apps del perfil de trabajo se pueden abrir desde el lanzador mientras no estén ocultas. Si la olvidas, el bloqueo del teléfono abre la carpeta.
+Nothing here yet. Tap Add apps.	Aún no hay nada. Toca Añadir apps.
+
+Root / Kernel	Root / Kernel
+Screen	Pantalla
+Idle	Inactividad
+Cell	Red móvil
+Wakelock	Wakelocks
+Estimated battery capacity	Capacidad estimada
+Last learned battery capacity	Última capacidad aprendida
+Min learned battery capacity	Capacidad mínima aprendida
+%d service running	%d servicio en ejecución
+%d services running	%d servicios en ejecución
+times	veces
+Deep	Profundo
+trimmed and compacted memory	memoria optimizada y compactada
+deleted %s of cache	se eliminaron %s de caché
+started storage maintenance	se inició el mantenimiento del almacenamiento
+closed cached apps	se cerraron aplicaciones en caché
+%s memory free now	%s de memoria libre ahora
+Send feedback	Enviar comentarios
+Ask for a feature, report a problem or say anything. It opens GitHub, ready to send.	Pide una función, informa de un problema o di lo que quieras. Abre GitHub, listo para enviar.
+Your message opens as a new issue on GitHub, in your browser. You read it, change it if you like and press Submit there. TinyKit sends nothing itself. You need a free GitHub account.	Tu mensaje se abre como un nuevo issue en GitHub, en tu navegador. Lo lees, lo cambias si quieres y pulsas Enviar allí. TinyKit no envía nada por sí mismo. Necesitas una cuenta gratuita de GitHub.
+Feature request	Solicitud de función
+Problem	Problema
+Question	Pregunta
+Anything else	Cualquier otra cosa
+Short title	Título corto
+What do you want, or what went wrong?	¿Qué quieres, o qué salió mal?
+Add my phone model, Android and TinyKit version	Añadir el modelo de mi teléfono, Android y la versión de TinyKit
+Open on GitHub	Abrir en GitHub
+Write a title and a message first.	Escribe primero un título y un mensaje.
+No browser to open GitHub.	No hay navegador para abrir GitHub.
+Banking mode	Modo bancario
+One switch for banking and payment apps that refuse to run on a phone with developer options or debugging on, or with Shizuku running. Turns them off and stops Shizuku. Turn it off and everything comes back as it was, Shizuku included.	Un solo interruptor para apps bancarias y de pago que no funcionan en un teléfono con opciones de desarrollador o depuración activas, o con Shizuku en ejecución. Las desactiva y detiene Shizuku. Desactívalo y todo vuelve como estaba, Shizuku incluido.
+Off. Nothing is changed.	Desactivado. No se cambia nada.
+On. Developer options and debugging are off, and Shizuku is stopped until you turn this off.	Activado. Las opciones de desarrollador y la depuración están desactivadas, y Shizuku está detenido hasta que lo desactives.
+On. Developer options, USB debugging and Wireless debugging are off.	Activado. Las opciones de desarrollador, la depuración USB y la depuración inalámbrica están desactivadas.
+Start Shizuku and allow TinyKit once, so Banking mode can change these settings.	Inicia Shizuku y permite a TinyKit una vez, para que el modo bancario pueda cambiar estos ajustes.
+Couldn't change the settings.	No se pudieron cambiar los ajustes.
+Couldn't put the settings back. Turn them on in Settings > Developer options.	No se pudieron restaurar los ajustes. Actívalos en Ajustes > Opciones de desarrollador.
+Banking mode is off. Start Shizuku again from the Shizuku tab.	El modo bancario está desactivado. Inicia Shizuku de nuevo desde la pestaña Shizuku.
+Banking mode is on. Turn it off (Privacy tab) to start Shizuku.	El modo bancario está activado. Desactívalo (pestaña Privacidad) para iniciar Shizuku.
+Banking mode is on. Turn it off in TinyKit first.	El modo bancario está activado. Desactívalo primero en TinyKit.
+On, but still on: 	Activado, pero siguen activos: 
+. Tap here to turn them off again.	. Toca aquí para desactivarlos de nuevo.
+Wireless debugging	Depuración inalámbrica
+Banking mode needs Shizuku once	El modo bancario necesita Shizuku una vez
+TinyKit has to be allowed to change these settings, and only Shizuku can allow it. Start Shizuku, then turn Banking mode on again. After that it works without Shizuku.	TinyKit debe tener permiso para cambiar estos ajustes, y solo Shizuku puede dárselo. Inicia Shizuku y activa de nuevo el modo bancario. Después funciona sin Shizuku.
+Not fully off	No del todo desactivado
+Banking apps work: developer options and debugging off, back as they were when you turn it off.	Las apps bancarias funcionan: opciones de desarrollador y depuración desactivadas; vuelven como estaban al desactivarlo.
+Extra dim safety	Seguridad de atenuación extra
+Extra dim is on	La atenuación extra está activada
+It turns itself off in 20 seconds unless you press Keep.	Se desactiva sola en 20 segundos si no pulsas Mantener.
+Keep	Mantener
+
+Extra dim ends by itself in 2 minutes. Allow notifications to be able to keep it.	La atenuación extra termina sola en 2 minutos. Permite las notificaciones para poder mantenerla.
+Take away	Quitar
+Every app shown gets this access. Only do this for apps you trust.	Todas las apps mostradas obtienen este acceso. Hazlo solo con apps de confianza.
+Every app shown loses this access.	Todas las apps mostradas pierden este acceso.
+That file doesn't have any Wi-Fi networks in it.	Ese archivo no tiene redes Wi-Fi.
+Couldn't read that file.	No se pudo leer ese archivo.
+Your phone put the quick panel back, so that change didn't stay.	Tu teléfono volvió a dejar el panel rápido como estaba, así que ese cambio no se quedó.
+Main profile apps	Apps del perfil principal
+Open, freeze, add a launcher shortcut to, clear or remove the apps on your phone's main profile.	Abre, congela, añade un acceso directo, borra los datos o elimina las apps del perfil principal de tu teléfono.
+Tap an app to open it, freeze it, add a launcher shortcut, clear its data or remove it. A frozen app is off and keeps its data.	Toca una app para abrirla, congelarla, añadir un acceso directo, borrar sus datos o eliminarla. Una app congelada está apagada y conserva sus datos.
+No apps found.	No se encontraron apps.
+TinyKit needs this app to work, so it is left alone here.	TinyKit necesita esta app para funcionar, así que aquí no se toca.
+Copy to main profile	Copiar al perfil principal
+Copied. It is on your main profile now, with its own empty data.	Copiada. Ya está en tu perfil principal, con sus propios datos vacíos.
+Remove from phone	Eliminar del teléfono
+Everything the app saved is deleted: accounts, files and settings. The app stays.	Se borra todo lo que la app guardó: cuentas, archivos y ajustes. La app se queda.
+The app and everything it saved are deleted from your main profile. Its copy in the work profile, if any, stays.	La app y todo lo que guardó se borran del perfil principal. Su copia en el perfil de trabajo, si hay, se queda.
+That app isn't on your phone any more.	Esa app ya no está en tu teléfono.
+Work folder icon	Icono de la carpeta de trabajo
+These switches change the app in the work profile only. The copy on your main profile is not touched.	Estos interruptores cambian la app solo en el perfil de trabajo. La copia de tu perfil principal no se toca.
+This app asks for no permissions you can change.	Esta app no pide permisos que puedas cambiar.
+Widget style	Estilo del widget
+Pick the colors and how see-through the widget is.	Elige los colores y la transparencia del widget.
+Widget colors	Colores del widget
+Widget background	Fondo del widget
+Ocean	Océano
+Mint	Menta
+Sunset	Atardecer
+Violet	Violeta
+Match phone	Igual que el teléfono
+Solid	Sólido
+Glass	Cristal
