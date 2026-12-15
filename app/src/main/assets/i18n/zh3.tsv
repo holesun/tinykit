@@ -1,0 +1,1427 @@
+# TinyKit translation: Spanish (Latin America). Format: English<TAB>Spanish. \n = new line, \t = tab.
+# Text around a fragment (spaces, newlines) is kept exactly. Untranslated lines stay in English.
+# Fix a translation by editing the right-hand side; keep the left-hand side exactly as it is.
+\n\nAndroid only lets the system pin a file-type default, so to set one, open a 	\n\nAndroid 仅允许系统固定文件类型的默认应用，因此要设置默认应用，请打开一个 
+\n\nCopied to Download/TinyKit/Recovered. The original stays in the bin.	\n\n已复制到 Download/TinyKit/Recovered。原文件保留在回收站中。
+\n\nRemoving it deletes the app and its data. TinyKit keeps no copy of the file, so an older version can't be put back.	\n\n移除它会删除该应用及其数据。TinyKit 不会保留文件副本，因此无法恢复旧版本。
+\n\nSome of these are marked Expert: other apps or features may depend on them.	\n\n其中一些被标记为“专家”：其他应用或功能可能依赖它们。
+\n\nThese are declared inside 	\n\n这些声明于 
+\nLast crash:\n	\n上次崩溃：\n
+\nRecent log:\n	\n最近日志：\n
+\nThe internet block wasn't applied: 	\n互联网拦截未生效： 
+\nThey come back as they were.	\n它们将恢复原状。
+\nVersion 	\n版本 
+  ·  Not on this phone	  ·  不在此手机上
+ (other profile)	 （其他资料）
+ Checked apps have it.	 已勾选的应用拥有此权限。
+ Couldn't turn off: 	 无法关闭： 
+ Game data copied.	 游戏数据已复制。
+ Game data couldn't be copied: 	 无法复制游戏数据： 
+ and others	 及其他
+ and others).	 及其他）。
+ and others.	 及其他。
+ app is	 应用是
+ app.	 应用。
+ app?	 应用？
+ apps are	 应用是
+ apps are still blocked; reset again.	 应用仍被拦截；请再次重置。
+ apps.	 应用。
+ apps?	 应用？
+ back.	 返回。
+ blocked.	 已拦截。
+ cached app	 缓存的应用
+ choices to Download/TinyKit.	 选项到 Download/TinyKit。
+ choices.	 选项。
+ couldn't be brought back.	 无法恢复。
+ couldn't be kept Fake and 	 无法保持为“伪造”和 
+ couldn't be reset, so the saved list was kept to try again.	 无法重置，因此保留了已保存的列表以便重试。
+ file and choose "Always". TinyKit shows the current default above.	 文件并选择“始终”。TinyKit 在上方显示当前默认项。
+ for you only and can be restored from Removed.	 仅对你生效，并可从“已移除”中恢复。
+ free of 	 不含 
+ has no app inside.	 内部没有应用。
+ in total	 总计
+ in your browser.	 在你的浏览器中。
+ is available.	 可用。
+ is blocked from the internet.	 已被禁止访问互联网。
+ isn't an app file.	 不是应用文件。
+ memory free now	 内存现已释放
+ of cache	 的缓存
+ or cut it off the internet.	 或切断其互联网访问。
+ permission choice	 权限选择
+ setting.	 设置。
+ settings to Download/TinyKit.	 设置到 Download/TinyKit。
+ settings.	 设置。
+ switched Off.	 已切换为关闭。
+ system app (	 系统应用（
+ system apps (	 系统应用（
+ used of 	 已使用，共 
+" into your tiles.\n\n	" 添加到你的快捷设置磁贴中。\n\n
+", or:\n\n1. Pull down the quick panel.\n2. Tap the edit (pencil) button.\n3. Drag "	"，或者：\n\n1. 下拉快捷面板。\n2. 点击编辑（铅笔）按钮。\n3. 拖动 "
+"Blocked" stops the service; turn it back on here any time. TinyKit never touches your Huawei ID sign-in.	"已拦截"会停止该服务；你可以随时在此重新开启。TinyKit 绝不会触碰你的华为账号登录。
+(no output)	(无输出)
+, which you didn't pick. Everything was put back.	，这不是你选择的。所有内容已恢复原状。
+. Changing it would change them too, so TinyKit won't.	。更改它也会同时更改它们，因此 TinyKit 不会这样做。
+. It can't be removed.	。无法移除。
+. TinyKit can't switch them off one by one (Android doesn't allow it from the shell).	。TinyKit 无法逐个关闭它们（Android 不允许从 shell 执行此操作）。
+. TinyKit put 	. TinyKit 将 
+0.5× (faster)	0.5×（更快）
+2× (slower)	2×（更慢）
+; TinyKit will try again.	；TinyKit 将重试。
+A language for each app needs Android 13 or newer.	为每个应用单独设置语言需要 Android 13 或更高版本。
+A newer version is already installed. Android won't install an older one over it. Turn on "Allow downgrade" in Install options, or uninstall the new one first (this deletes its data).	已安装较新版本。Android 无法在其上安装旧版本。请在安装选项中开启“允许降级”，或先卸载新版本（这将删除其数据）。
+A system app not in TinyKit's list	不在 TinyKit 列表中的系统应用
+AC charger	交流充电器
+About	关于
+Accept	接受
+Access:	访问权限：
+Ad and analytics libraries found inside your apps, most first. This is what each app declares, not proof it uses them. Tap an app to see them	在你的应用中找到的广告和分析库，按数量从多到少排列。这是每个应用声明的信息，并不证明它实际使用。点击应用查看
+Ad-block DNS	广告拦截 DNS
+Ad-blocking DNS	广告拦截 DNS
+Add	添加
+Add  ·  	添加  ·  
+Add a home screen widget that does the same speed-up in one tap, without opening TinyKit.	添加一个主屏幕小组件，无需打开 TinyKit 即可一键完成相同的加速操作。
+Add any of TinyKit's own Quick Settings tiles.	添加 TinyKit 自带的任意快捷设置磁贴。
+Add the 	添加 
+Add the widget	添加小组件
+Addresses	地址
+Advanced	高级
+Advanced reboot	高级重启
+Airplane mode	飞行模式
+Alarm	闹钟
+All	全部
+All files access	所有文件访问权限
+All sensors off	关闭所有传感器
+Allow	允许
+Allow TinyKit in Shizuku first, or set the auth token.	请先在 Shizuku 中允许 TinyKit，或设置授权令牌。
+Allow downgrade	允许降级
+Allow downgrade (install an older version over a newer one)	允许降级（在较新版本上安装较旧版本）
+Allow list mode	允许列表模式
+Allow test-only apps	允许仅测试版应用
+Allowed apps	允许的应用
+Also 	同时 
+Also show apps I installed	同时显示我安装的应用
+An app you installed	你安装的应用
+Analytics & telemetry	分析与遥测
+Android	Android
+Android 14+	Android 14+
+Android ID	Android ID
+Android ID, serial, MAC and build fingerprint.	Android ID、序列号、MAC 地址和版本指纹。
+Android had reset 	Android 重置了 
+Android needs this app. Removing it can stop the phone from starting.	Android 需要此应用。移除它可能导致手机无法启动。
+Android refused	Android 拒绝了
+Animation speed	动画速度
+App language	应用语言
+App log	应用日志
+App not installed	应用未安装
+App permissions	应用权限
+Approximate location	大致位置
+Apps	应用
+Apps installed with TinyKit's installer, newest first. Tap one to open or remove it. This list is read from Android's own records, so TinyKit stores nothing.	通过 TinyKit 安装器安装的应用，最新的在前。点击一个即可打开或移除。此列表读取自 Android 自身的记录，因此 TinyKit 不存储任何内容。
+Apps that can change brightness, ringtones and other settings.	可以更改亮度、铃声和其他设置的应用。
+Apps that can install other apps. Allow only your browser, file manager or app store.	可以安装其他应用的应用。仅允许你的浏览器、文件管理器或应用商店。
+Apps that can open 	可以打开 
+Apps that can read and change every file on your phone.	可以读取和更改手机上所有文件的应用。
+Apps that can see which apps you use and for how long.	可以查看你使用哪些应用以及使用时长的应用。
+Apps that can show things on top of other apps. Scammers abuse this, so keep it short.	可以在其他应用上层显示内容的应用。诈骗分子会滥用此权限，因此请谨慎授予。
+Apps the installer put on, newest first, with a remove button.	安装器安装的应用，最新的在前，带有移除按钮。
+Apps use 	应用使用 
+Apps you haven't opened in a long time	你很久没有打开过的应用
+Apps you haven't opened in a long time.	你很久没有打开过的应用。
+Apps: Shizuku isn't running, so nothing was changed.	应用：Shizuku 未运行，因此未作任何更改。
+Apps: brought back 	应用：已恢复 
+Apps: nothing was hidden or removed.	应用：没有隐藏或移除任何内容。
+Ask every time	每次询问
+Ask me right away next time	下次立即询问我
+Asks apps not to use the Google advertising ID for targeting.	要求应用不要将 Google 广告 ID 用于定向投放。
+Assistant	助手
+Audio	音频
+Auth token	授权令牌
+Auto-rotate	自动旋转
+Back up TinyKit setup	备份 TinyKit 设置
+Back up app as APK	将应用备份为 APK
+Back up settings now	立即备份设置
+Background limits, clipboard guard and kept-alive apps (these are Android's own settings, so this also clears limits you set in Settings)	后台限制、剪贴板保护和保活应用（这些是 Android 自身的设置，因此这也会清除你在系统设置中设定的限制）
+Backs up global, secure and system settings to Download/TinyKit. Restoring puts them back; some keys are read-only and are skipped.	将全局、安全和系统设置备份到 Download/TinyKit。恢复时会将其放回；某些键是只读的，会被跳过。
+Baseband	基带
+Battery	电池
+Battery & logs	电池与日志
+Battery Saver	省电模式
+Battery usage	电池使用情况
+Battery, memory, storage and system details.	电池、内存、存储和系统详细信息。
+Block ads with Private DNS	使用私人 DNS 拦截广告
+Block ads with Private DNS.	使用私人 DNS 拦截广告。
+Block every sensor (motion, mic, camera).	屏蔽所有传感器（运动、麦克风、摄像头）。
+Block everything except allowed apps?	阻止除允许的应用之外的所有应用？
+Block internet	拦截互联网
+Block internet per app	按应用拦截互联网
+Block new apps at once	立即拦截新应用
+Block the mic and camera for every app.	为所有应用屏蔽麦克风和摄像头。
+Blocked	已拦截
+Blocked apps	已拦截的应用
+Blocking	正在拦截
+Blocking an app's internet needs Android 14 or newer.	拦截应用的互联网需要 Android 14 或更高版本。
+Blocks ads and trackers in every app and browser (AdGuard Private DNS).	在所有应用和浏览器中拦截广告和跟踪器（AdGuard 私人 DNS）。
+Blocks every sensor for all apps — motion, microphone and camera — like the hidden developer "Sensors off" tile. Resets on reboot.	为所有应用屏蔽所有传感器——运动、麦克风和摄像头——类似隐藏的开发者选项“关闭传感器”磁贴。重启后重置。
+Bluetooth	蓝牙
+Body sensors	身体传感器
+Bootloader	引导加载程序
+Brand / model	品牌 / 型号
+Browser	浏览器
+Build	版本号
+Built in	内置
+Caffeine	咖啡因（保持唤醒）
+Calendar	日历
+Call log	通话记录
+Camera	摄像头
+Camera access	摄像头访问权限
+Can't connect to the camera	无法连接到摄像头
+Cancel	取消
+Capacity	容量
+Cast	投射
+Charge	充电
+Charge cycles	充电循环次数
+Charging	正在充电
+Charging info	充电信息
+Check for updates	检查更新
+Check for updates on start	启动时检查更新
+Check for updates?	检查更新？
+Checked apps are disabled: they leave the launcher and stop running. Uncheck to bring one back. On this phone only disabling works to hide an app.	已勾选的应用将被停用：它们会从启动器中移除并停止运行。取消勾选可恢复。在此手机上，只有停用才能隐藏应用。
+Checked apps are exempt from battery optimization and background limits, so Android doesn't kill them or delay their notifications.	已勾选的应用不受电池优化和后台限制，因此 Android 不会终止它们或延迟其通知。
+Checked apps are restricted like Settings > Battery > Restricted: no background work, alarms or wake-locks until you open them. Their notifications may arrive late, so leave messengers unchecked.	已勾选的应用会像 设置 > 电池 > 受限 一样受到限制：在你打开它们之前，不会有后台工作、闹钟或唤醒锁。它们的通知可能会延迟到达，因此请不要勾选即时通讯应用。
+Checked apps can't read what you copy, even when they're open. Android already stops apps from reading it in the background. Don't check your keyboard, or pasting suggestions stop working.	已勾选的应用无法读取你复制的内容，即使它们处于打开状态。Android 已经阻止应用在后台读取剪贴板。不要勾选你的键盘，否则粘贴建议将停止工作。
+Checked apps can't use Wi-Fi or mobile data. It takes effect at once.	已勾选的应用无法使用 Wi-Fi 或移动数据。立即生效。
+Checked apps may use Wi-Fi and mobile data. Every other app is blocked.	已勾选的应用可以使用 Wi-Fi 和移动数据。所有其他应用均被拦截。
+Checking…	正在检查…
+Choose apps	选择应用
+Choose apps to block in TinyKit first.	请先在 TinyKit 中选择要拦截的应用。
+Clean & speed	清理与加速
+Clear	清除
+Clear all app caches	清除所有应用缓存
+Clear caches	清除缓存
+Clipboard	剪贴板
+Clipboard guard	剪贴板保护
+Close	关闭
+Close app	关闭应用
+Close the app on screen.	关闭屏幕上的应用。
+Closed 	已关闭 
+Cold	冷
+Color correction	色彩校正
+Color inversion	颜色反转
+Compiles apps so they open faster. Runs in the background for about 10 minutes.	编译应用以使其打开更快。在后台运行约 10 分钟。
+Computed drain	计算的耗电量
+Connection	连接
+Contacts	联系人
+Copy it from Shizuku: Settings, where the start/stop intent parameters are listed.	从 Shizuku 中复制：设置，其中列出了启动/停止 intent 参数。
+Copy password	复制密码
+Copying game data…	正在复制游戏数据…
+Could not copy the APK.	无法复制 APK。
+Couldn't	无法
+Couldn't change Shizuku.	无法更改 Shizuku。
+Couldn't change notification channels: 	无法更改通知渠道： 
+Couldn't change the quick panel.	无法更改快捷面板。
+Couldn't change this. 	无法更改此项。 
+Couldn't do that. 	无法执行该操作。 
+Couldn't do that. Check that Shizuku is running and allowed.	无法执行该操作。请检查 Shizuku 是否正在运行并已获授权。
+Couldn't find 	找不到 
+Couldn't fix 	无法修复 
+Couldn't fully fix: 	无法完全修复： 
+Couldn't measure storage. Start Shizuku so TinyKit can turn usage access on.	无法测量存储。请启动 Shizuku，以便 TinyKit 开启使用情况访问权限。
+Couldn't open app settings.	无法打开应用设置。
+Couldn't reach GitHub. Check your internet and try again.	无法连接 GitHub。请检查网络后重试。
+Couldn't reach the internet	无法连接互联网
+Couldn't read 	无法读取 
+Couldn't read battery stats on this phone.	无法读取此手机上的电池统计信息。
+Couldn't read the size of 	无法读取以下项目的大小： 
+Couldn't read them: 	无法读取它们： 
+Couldn't read usage. Start Shizuku so TinyKit can turn it on.	无法读取使用情况。请启动 Shizuku，以便 TinyKit 开启它。
+Couldn't repair 	无法修复 
+Couldn't restore it.	无法恢复它。
+Couldn't start recording. 	无法开始录制。 
+Couldn't take a screenshot. 	无法截取屏幕截图。 
+Couldn't tell which app is in front.	无法判断哪个应用在前台。
+Couldn't toggle sensors. 	无法切换传感器。 
+Couldn't turn off the camera/microphone privacy block. Open Settings > Privacy and turn Camera access and Microphone access on.	无法关闭摄像头/麦克风隐私屏蔽。请打开 设置 > 隐私，开启摄像头访问权限和麦克风访问权限。
+Crash log	崩溃日志
+Crash reports	崩溃报告
+Crash: 	崩溃： 
+Current	当前
+Cycle 30 s to never.	在 30 秒到永不之间循环。
+Dark theme	深色主题
+Dark-theme apps that have no dark mode	为没有深色模式的应用启用深色主题
+Dark-theme apps that have no dark mode.	为没有深色模式的应用启用深色主题。
+Dark-themes apps that have no dark mode (Android's force-dark). Takes effect as each app is re-opened. Android forgets it at a restart; TinyKit puts it back once Shizuku is running.	为没有深色模式的应用启用深色主题（Android 的强制深色）。每个应用重新打开时生效。Android 在重启后会忘记；Shizuku 运行后 TinyKit 会重新应用。
+Data Saver	流量节省程序
+Date	日期
+Dead	耗尽
+Debloater	预装应用精简
+Default	默认
+Default apps	默认应用
+Deletes every app's cache, closes cached apps, frees and compacts memory and trims storage. Apps you're using stay open.	删除所有应用的缓存，关闭缓存应用，释放并压缩内存并整理存储。你正在使用的应用会保持打开。
+Developer options	开发者选项
+Device	设备
+Device IDs	设备 ID
+Device controls	设备控制
+Diagnostics & telemetry	诊断与遥测
+Dial *#06# to view	拨打 *#06# 查看
+Dim below the usual minimum.	调暗到低于通常的最低亮度。
+Disable HW overlays	停用 HW 叠加层
+Disables HiCloud sync services. Your Huawei ID sign-in stays.	停用 HiCloud 同步服务。你的华为账号登录保持不变。
+Disables Huawei's background logging and reporting apps.	停用华为的后台日志记录和报告应用。
+Discharging	正在放电
+Display	显示
+Do Not Disturb	勿扰模式
+Do you want TinyKit to check for a new version each time you open it? It asks GitHub at most once an hour and shows a popup if there is one. Nothing else is sent. You can change this later in the Info tab.	你希望每次打开 TinyKit 时都检查新版本吗？它最多每小时向 GitHub 请求一次，如果有新版本会显示弹窗。不会发送其他任何内容。你可以稍后在“信息”标签页中更改此设置。
+Do you want to send the details so it can be fixed? This opens a ready-made GitHub issue with TinyKit's version, your phone model, your Android version and the error. You can read and change it first, and nothing is sent until you post it.	你想发送详细信息以便修复吗？这会打开一个已准备好的 GitHub issue，包含 TinyKit 版本、手机型号、Android 版本和错误信息。你可以先阅读和修改，在你发布之前不会发送任何内容。
+Don't keep mobile data running while connected to Wi-Fi. Saves battery.	连接 Wi-Fi 时不要保持移动数据开启。节省电量。
+Done.	完成。
+Done: 	完成： 
+Downlink	下行
+Download	下载
+Draw over other apps	显示在其他应用上层
+Draws everything with the GPU instead of the display's overlay layers (the same as the developer option). Android forgets it at a restart; TinyKit puts it back once Shizuku is running.	使用 GPU 绘制所有内容，而不是显示叠加层（与开发者选项相同）。Android 在重启后会忘记；Shizuku 运行后 TinyKit 会重新应用。
+Edit quick panel	编辑快捷面板
+Estimated drain since the last full charge, biggest first.	自上次充满电以来的估计耗电量，耗电最多的在前。
+Ethernet	以太网
+Every app can use the internet.	所有应用都可以使用互联网。
+Every app that isn't on your allow list loses Wi-Fi and mobile data right away, including system apps like Google Play services. Pick the apps to allow next.	不在你的允许列表中的每个应用都会立即失去 Wi-Fi 和移动数据，包括 Google Play 服务等系统应用。接下来选择要允许的应用。
+Every thermal sensor	所有温度传感器
+Every thermal sensor the phone reports.	手机报告的所有温度传感器。
+Every tile is already in your panel.	所有磁贴都已在你的面板中。
+Excel sheet	Excel 工作表
+Expert	专家
+Extra dim	极暗
+Eye comfort	护眼模式
+Failed	失败
+Failed.	失败。
+Failed: 	失败： 
+Failed: …	失败：…
+Failure	失败
+Fake	伪造
+Fake and Off permissions become not allowed, so Android asks the app again. Real ones stay allowed. Anything Fake changed on apps you never picked, like the camera, is repaired. A backup is saved to Download/TinyKit first.	“伪造”和“关闭”权限变为不允许，因此 Android 会再次询问应用。“真实”权限保持允许。任何“伪造”在未选择的应用（如摄像头）上造成的更改都会被修复。首先会将备份保存到 Download/TinyKit。
+File recycle bin	文件回收站
+File types	文件类型
+Files found in every recycle bin and trash, with thumbnails. Tap one to restore it to Download/TinyKit/Recovered. Largest first.	在所有回收站和垃圾箱中找到的文件，带有缩略图。点击一个即可将其恢复到 Download/TinyKit/Recovered。最大的在前。
+Find files in every recycle bin, with thumbnails, and restore them.	在所有回收站中查找文件（带缩略图）并恢复它们。
+Fingerprint	指纹
+Finishing…	正在完成…
+Flashlight	手电筒
+Font size	字体大小
+Force dark	强制深色
+Force dark on all apps	对所有应用强制深色
+Foreground service	前台服务
+Free RAM	可用 RAM
+Free every app's cached space.	释放所有应用的缓存空间。
+Free hotspot	免费热点
+Freed 	已释放 
+Frees the space used by every app's cache.	释放所有应用缓存占用的空间。
+Frequency	频率
+Full	满
+Gallery recycle bin	图库回收站
+Gateway	网关
+Get Shizuku	获取 Shizuku
+GitHub	GitHub
+Give any app its own language (Android 13+).	为任意应用设置独立语言（Android 13+）。
+Good	良好
+Google	Google
+Grant all permissions	授予所有权限
+Grant all permissions the app asks for	授予应用请求的所有权限
+Grayscale	灰度
+Grey out the whole screen.	将整个屏幕变为灰色。
+HW overlays	HW 叠加层
+HW overlays off	HW 叠加层已关闭
+Health	健康度
+Hearing devices	助听设备
+Held 	已保持 
+HiCloud	HiCloud
+Hidden app-ops	隐藏的应用操作
+Hide apps	隐藏应用
+Hide apps from the launcher	从启动器隐藏应用
+Hide apps from the launcher by disabling them.	通过停用应用将其从启动器隐藏。
+Hide dev options	隐藏开发者选项
+Hide developer options	隐藏开发者选项
+Hide developer options from apps.	对应用隐藏开发者选项。
+Hold and drag a tile to move it, or tap two tiles to swap them. Changes show in the quick panel right away.	长按并拖动磁贴以移动它，或点击两个磁贴以交换位置。更改会立即显示在快捷面板中。
+Hotspot	热点
+Hotspot uses your normal data connection, so carriers that block it can't (works on many carriers).	热点使用你的普通数据连接，因此阻止热点的运营商无法阻止（在许多运营商上有效）。
+How long each app was on screen	每个应用在屏幕上的时长
+How long each app was on screen today, yesterday or in the last 7 days.	今天、昨天或过去 7 天内每个应用在屏幕上的时长。
+How long each app was on your screen, and how often you opened it. Read from Android's usage history, so TinyKit measures nothing itself.	每个应用在你的屏幕上停留了多久，以及你打开它的频率。读取自 Android 的使用历史记录，因此 TinyKit 自身不进行任何测量。
+Huawei	华为
+Huawei Share	华为分享
+IP addresses, Wi-Fi, DNS	IP 地址、Wi-Fi、DNS
+IP addresses, Wi-Fi, DNS and connection type.	IP 地址、Wi-Fi、DNS 和连接类型。
+Identifiers	标识符
+If TinyKit crashes, offer to send the details next time. Nothing is sent unless you tap Send, and you post the issue yourself.	如果 TinyKit 崩溃，下次提供发送详细信息的选项。除非你点击“发送”，否则不会发送任何内容，并且由你自己发布 issue。
+If the camera or microphone stopped working ("Can't connect to the camera", mic only works in calls) or an app you never changed broke, this fixes it.	如果摄像头或麦克风停止工作（“无法连接到摄像头”、麦克风仅在通话中可用），或你从未更改过的应用出现故障，此操作可修复它。
+Images	图片
+Info	信息
+Install	安装
+Install APK files	安装 APK 文件
+Install Shizuku first.	请先安装 Shizuku。
+Install failed.	安装失败。
+Install failed: 	安装失败： 
+Install options	安装选项
+Install unknown apps	安装未知应用
+Install unknown apps, draw over apps, all files access and more, per app.	按应用管理安装未知应用、显示在其他应用上层、所有文件访问权限等。
+Installed 	已安装 
+Installed (	已安装（
+Installed apps	已安装的应用
+Installed with TinyKit	通过 TinyKit 安装
+Installed.	已安装。
+Installing	正在安装
+Installing…	正在安装…
+Interface	界面
+Internet	互联网
+Internet block	互联网拦截
+Internet block: 	互联网拦截： 
+Internet block: every app can use the internet again.	互联网拦截：所有应用可以再次使用互联网。
+Internet block: nothing to reset on this Android.	互联网拦截：此 Android 版本无需重置。
+Internet block: nothing to reset.	互联网拦截：无需重置。
+Internet block: the lists were cleared, but Shizuku isn't running so Android's rules stay until you start it and reset again.	互联网拦截：列表已清除，但 Shizuku 未运行，因此 Android 的规则会保留，直到你启动它并再次重置。
+It closes now and can start again when you open it or it's needed.	它现在关闭，当你打开它或需要它时可以再次启动。
+Keep alive	保持运行
+Keep apps alive	保持应用运行
+Keep device awake	保持设备唤醒
+Keep the screen on for a while.	让屏幕保持亮起一段时间。
+Kernel	内核
+Last 7 days	过去 7 天
+Last opened 	上次打开 
+Later	稍后
+Later  ›	稍后  ›
+Launcher	启动器
+Least used	最少使用
+Let apps play audio together, or mute an app.	允许应用同时播放音频，或将某个应用静音。
+Let apps play audio together, or mute an app. These are app-op changes; nothing runs in the background.	允许应用同时播放音频，或将某个应用静音。这些是应用操作更改；后台不会运行任何内容。
+Let every app use the internet again and turn allow list mode off.	允许所有应用再次使用互联网，并关闭允许列表模式。
+Let every app use the internet for now and keep your lists. Also on the Internet block quick tile.	暂时允许所有应用使用互联网并保留你的列表。也可在“互联网拦截”快捷磁贴上操作。
+Let it play with others	允许与其他应用同时播放
+Limit ad personalisation	限制广告个性化
+Limits: Shizuku isn't running, so nothing was changed.	限制：Shizuku 未运行，因此未作任何更改。
+Limits: cleared 	限制：已清除 
+Limits: nothing was set.	限制：未设置任何内容。
+Link speed	链接速度
+Loading apps…	正在加载应用…
+Loading…	正在加载…
+Location	位置
+Longest-unused apps first. Tap one to open its settings.	最久未使用的应用在前。点击一个打开其设置。
+Made by Ali Alakbar	由 Ali Alakbar 制作
+Made by Ali Alakbar\n\nSmall Android tweaks powered by Shizuku. Free and open source (MIT).\n\n	由 Ali Alakbar 制作\n\n由 Shizuku 驱动的轻量级 Android 调整工具。免费且开源（MIT）。\n\n
+Manage	管理
+Markdown	Markdown
+Measuring…	正在测量…
+Memory	内存
+Memory & storage	内存与存储
+Memory use of everything running. Stop any app.	所有运行中项目的内存占用。停止任意应用。
+Memory: 	内存： 
+Mic & camera off	麦克风与摄像头已关闭
+Mic and camera off	麦克风与摄像头已关闭
+Microphone	麦克风
+Microphone access	麦克风访问权限
+Mixed audio	混合音频
+Mobile data	移动数据
+Mobile data off on Wi-Fi	Wi-Fi 下关闭移动数据
+Model	型号
+Modify contacts	修改联系人
+Modify system settings	修改系统设置
+Most recent first, from the system's app-ops record.	最近的在前，来自系统的应用操作记录。
+Mute audio	静音音频
+Muted	已静音
+Muted  ·  plays with others	已静音  ·  与其他应用同时播放
+Name	名称
+Needs Android 14 or newer.	需要 Android 14 或更高版本。
+Network & battery	网络与电池
+Network info	网络信息
+Networks	网络
+Never	永不
+Never opened	从未打开
+Night Light	夜间模式
+No app is blocked.	没有应用被拦截。
+No app use recorded in this time.	此时间段内没有记录到应用使用情况。
+No app was found in the picked files.	在所选文件中未找到应用。
+No apps here.	此处没有应用。
+No backups yet. Back up first.	尚无备份。请先备份。
+No browser found to open GitHub.	未找到可打开 GitHub 的浏览器。
+No crashes recorded since the phone started.\n\nAndroid clears this log on restart.	自手机启动以来没有记录到崩溃。\n\nAndroid 在重启时会清除此日志。
+No file picker found on this phone.	此手机上未找到文件选择器。
+No installed app handles this type.	没有已安装的应用处理此类型。
+No log output. The app may not be running, or this phone hides app logs.	无日志输出。应用可能未运行，或此手机隐藏了应用日志。
+No release notes for this version.	此版本没有发行说明。
+No saved networks, or this phone doesn't allow reading them.	没有已保存的网络，或此手机不允许读取它们。
+No setup backups yet. Back up first.	尚无设置备份。请先备份。
+No thanks	不用了
+No trackers found.	未找到跟踪器。
+No vibrations recorded since the phone started.	自手机启动以来没有记录到振动。
+None set	未设置
+Normal (1×)	正常（1×）
+Normal install. Tap to allow downgrades or grant permissions.	正常安装。点击以允许降级或授予权限。
+Not applied: it also changed 	未应用：它还更改了 
+Not charging	未在充电
+Not enough free storage.	可用存储空间不足。
+Not now	现在不行
+Not plugged in	未插入电源
+Not reported by this phone	此手机未报告
+Not set up	未设置
+Not set. Tap to paste it from Shizuku's settings.	未设置。点击从 Shizuku 的设置中粘贴。
+Not supported on this Android version	此 Android 版本不支持
+Nothing changed.	未作任何更改。
+Nothing found in any recycle bin or trash.	在任何回收站或垃圾箱中均未找到内容。
+Nothing needed repair. Everything TinyKit checks is normal.	无需修复。TinyKit 检查的所有内容均正常。
+Nothing recorded since the last charge, or this phone hides it.	自上次充电以来没有记录，或此手机隐藏了它。
+Nothing to show.	没有可显示的内容。
+Nothing was picked.	未选择任何内容。
+Nothing was reset because the backup couldn't be saved. 	由于无法保存备份，未重置任何内容。 
+Nothing yet. Apps you install with TinyKit from now on show up here.	暂无内容。从现在起你通过 TinyKit 安装的应用会显示在这里。
+Notification channels	通知渠道
+Notification channels need Android 8 or newer.	通知渠道需要 Android 8 或更高版本。
+Notifications	通知
+Now	现在
+Off	关闭
+Off. TinyKit never runs by itself.	关闭。TinyKit 绝不会自行运行。
+Offer to report crashes	提供崩溃报告选项
+Offline	离线
+One-handed mode	单手模式
+Only apps with internet permission	仅具有互联网权限的应用
+Open	打开
+Open Shizuku	打开 Shizuku
+Open System > Edit quick panel in TinyKit and add "	在 TinyKit 中打开 系统 > 编辑快捷面板 并添加 "
+Open network	开放网络
+Open network — no password	开放网络 — 无密码
+Open router settings	打开路由器设置
+Opens 	打开 
+Optimize apps	优化应用
+Original Shizuku	原版 Shizuku
+Other	其他
+Other things depend on it. Only remove it if you know what it does.	其他功能依赖它。仅当你了解其用途时才移除。
+Over voltage	过压
+Overheating	过热
+Package	包名
+Part of Android, not in TinyKit's list	Android 的一部分，不在 TinyKit 列表中
+Parts of the app are missing. Pick every file of the app together.	应用的部分内容缺失。请一起选择该应用的所有文件。
+Password copied	密码已复制
+Password: 	密码： 
+Pause and resume blocking apps' internet.	暂停并恢复拦截应用的互联网。
+Pause blocking	暂停拦截
+Paused	已暂停
+Paused. No app is blocked until you resume.	已暂停。在你恢复之前，没有应用被拦截。
+Permission choices (Fake, Real, Off) and any damage they caused	权限选择（伪造、真实、关闭）及其造成的任何损害
+Permissions	权限
+Permissions: 	权限： 
+Permissions: Shizuku isn't running, so nothing was changed.	权限：Shizuku 未运行，因此未作任何更改。
+Permissions: reset 	权限：已重置 
+Phone	电话
+Phone info	手机信息
+Physical activity	身体活动
+Pick a backup file and apply it.	选择备份文件并应用。
+Pick a setup file and apply it.	选择设置文件并应用。
+Pick an app to change its permissions and app-ops.	选择应用以更改其权限和应用操作。
+Pick an app to choose which kinds of notification it may show.	选择应用以决定它可以显示哪些类型的通知。
+Pick an app to give it its own language. It only takes effect for languages the app has.	选择应用以设置其独立语言。仅对该应用已有的语言生效。
+Pick an app to see its recent log output.	选择应用以查看其最近日志输出。
+Pick apps that can't read what you copy, like passwords and codes.	选择无法读取你复制内容（如密码和验证码）的应用。
+Pick apps that can't run or wake the phone in the background.	选择无法在后台运行或唤醒手机的应用。
+Pick the app to use as the default 	选择要用作默认的应用 
+Pick the apps that may use the internet. Everything else is blocked.	选择可以使用互联网的应用。其他所有应用均被拦截。
+Pick the apps to cut off.	选择要切断访问的应用。
+Plain text	纯文本
+Play normally (take focus)	正常播放（获取焦点）
+Plays with others	与其他应用同时播放
+Power	功率
+Power saving	省电
+Power source	电源
+Power, current, voltage and battery health.	功率、电流、电压和电池健康度。
+Precise location	精确位置
+Preparing the report…	正在准备报告…
+Privacy	隐私
+Private DNS	私人 DNS
+Problem: 	问题： 
+Processor	处理器
+Public IP	公网 IP
+Put the camera/microphone permission back to normal on 	将以下应用的摄像头/麦克风权限恢复正常： 
+Put the tiles back the way they were before you used this.	将磁贴恢复到你使用此功能之前的状态。
+Puts what TinyKit changed back to Android's defaults. TinyKit can't know what a setting was before it changed it, so this is Android's default, not a custom value you had earlier. A backup is saved to Download/TinyKit first.\n\nNot touched: developer options, USB debugging, screen timeout, notification channels and special access.	将 TinyKit 更改的内容恢复为 Android 默认值。TinyKit 无法知道设置更改前的值，因此这是 Android 的默认值，而不是你之前的自定义值。首先会将备份保存到 Download/TinyKit。\n\n不会改动：开发者选项、USB 调试、屏幕超时、通知渠道和特殊访问权限。
+QR scanner	二维码扫描器
+Quick Settings	快捷设置
+Quick panel	快捷面板
+Quick toggles	快捷开关
+Read app usage	读取应用使用情况
+Read clipboard	读取剪贴板
+Read contacts	读取联系人
+Read storage	读取存储空间
+Reading apps…	正在读取应用…
+Reading current state…	正在读取当前状态…
+Reading files…	正在读取文件…
+Reading permissions…	正在读取权限…
+Reading saved networks…	正在读取已保存的网络…
+Reading usage…	正在读取使用情况…
+Reading…	正在读取…
+Real	真实
+Reboot	重启
+Reboot to bootloader	重启到引导加载程序
+Reboot to recovery	重启到恢复模式
+Reboot, recovery, bootloader or a soft (userspace) reboot.	重启、恢复模式、引导加载程序或软重启（用户空间重启）。
+Recent access	最近访问
+Recent vibrations	最近振动
+Recent vibrations and what asked for them.	最近振动及请求它们的来源。
+Recent vibrations, most recent first.	最近振动，最近的在前。
+Recommended	推荐
+Recommended versions that keep running in the background.	推荐可在后台持续运行的版本。
+Record the screen to Movies.	将屏幕录制到 Movies 目录。
+Recording saved to Movies	录制已保存到 Movies
+Recording…	正在录制…
+Recover deleted files	恢复已删除的文件
+Recover files	恢复文件
+Recovered fragments	已恢复的片段
+Refresh	刷新
+Remove	移除
+Remove 	移除 
+Remove apps your phone came with, for you only. Nothing is deleted from the system: bring any app back from Removed, and a factory reset restores all of them. Hold an app to read about it.	仅为你移除手机预装的应用。不会从系统中删除任何内容：可从“已移除”中恢复任意应用，恢复出厂设置会还原所有应用。长按应用可阅读相关说明。
+Remove apps your phone came with, with a safety rating for each. Bring any of them back later.	移除手机预装的应用，每个都有安全评级。之后可恢复其中任意一个。
+Removed 	已移除 
+Removed apps	已移除的应用
+Removed.	已移除。
+Removing 	正在移除 
+Removing it can switch off a feature you may use. Read the description first.	移除它可能会关闭你可能正在使用的功能。请先阅读说明。
+Reorder, add and remove tiles	重新排序、添加和移除磁贴
+Reorder, add and remove tiles with one tap each.	每次点击即可重新排序、添加和移除磁贴。
+Repair permissions	修复权限
+Repaired permissions that Fake had left changed on 	已修复“伪造”在以下应用上遗留更改的权限： 
+Report a problem	报告问题
+Reset	重置
+Reset everything TinyKit changed	重置 TinyKit 更改的所有内容
+Reset everything TinyKit changed?	重置 TinyKit 更改的所有内容？
+Reset permission changes	重置权限更改
+Reset permission changes?	重置权限更改？
+Restarts Android without a full reboot. Needs Android 11+; otherwise it reboots normally.	无需完全重启即可重启 Android。需要 Android 11+；否则会正常重启。
+Restore	恢复
+Restore 	恢复 
+Restore TinyKit setup	恢复 TinyKit 设置
+Restore original layout	恢复原始布局
+Restore settings	恢复设置
+Restore settings?	恢复设置？
+Restore this file?	恢复此文件？
+Restore which backup?	恢复哪个备份？
+Restore which setup?	恢复哪个设置？
+Restored 	已恢复 
+Restored to Download/TinyKit/Recovered	已恢复到 Download/TinyKit/Recovered
+Restoring 	正在恢复 
+Roles	角色
+Router	路由器
+Run	运行
+Run a command	运行命令
+Run a shell command as the shell user through Shizuku.	通过 Shizuku 以 shell 用户身份运行 shell 命令。
+Run in background	在后台运行
+Run in the background	在后台运行
+Running & background	运行与后台
+Running apps	正在运行的应用
+Running…	正在运行…
+Runs as the shell (adb) user through Shizuku. Output and exit code show below.	通过 Shizuku 以 shell (adb) 用户身份运行。输出和退出代码显示在下方。
+Runs storage maintenance and TRIM to keep storage fast.	运行存储维护和 TRIM 以保持存储快速。
+Safe to remove. Nothing else depends on it.	可安全移除。没有其他内容依赖它。
+Safety	安全
+Save	保存
+Save a screenshot.	保存屏幕截图。
+Save all settings to a file.	将所有设置保存到文件。
+Save all system settings to a file and put them back.	将所有系统设置保存到文件并恢复它们。
+Save any app's APK	保存任意应用的 APK
+Save any app's APK to Download/TinyKit.	将任意应用的 APK 保存到 Download/TinyKit。
+Save these choices to Download/TinyKit.	将这些选项保存到 Download/TinyKit。
+Saved 	已保存 
+Saved Wi-Fi	已保存的 Wi-Fi
+Saved Wi-Fi networks	已保存的 Wi-Fi 网络
+Saved to 	已保存到 
+Saves your choices in TinyKit: blocked and allowed apps, the clipboard guard, stopped background apps, kept-alive and hidden apps, special access, removed system apps. Restoring puts all of it back, for example after a factory reset.	将你的选择保存在 TinyKit 中：已拦截和允许的应用、剪贴板保护、已停止的后台应用、保持运行和隐藏的应用、特殊访问权限、已移除的系统应用。恢复时会全部还原，例如在恢复出厂设置之后。
+Saving 	正在保存 
+Saving a backup, then resetting…	正在保存备份，然后重置…
+Scanning apps…	正在扫描应用…
+Screen record	屏幕录制
+Screen recorder	屏幕录制器
+Screen time	屏幕使用时间
+Screen timeout	屏幕超时
+Screenshot	屏幕截图
+Screenshot saved to Pictures/Screenshots	屏幕截图已保存到 Pictures/Screenshots
+Search all settings & tools	搜索所有设置和工具
+Search apps	搜索应用
+Search networks	搜索网络
+Searching…	正在搜索…
+Security patch	安全补丁
+See an app's log output (Huawei hides most of it).	查看应用的日志输出（华为隐藏了大部分）。
+See which ad and analytics libraries each app carries.	查看每个应用包含哪些广告和分析库。
+See why an app crashed or closed by itself.	查看应用为何崩溃或自行关闭。
+Send	发送
+Sensors	传感器
+Sensors off	关闭传感器
+Serial	序列号
+Set 	设置 
+Set any app's permissions to Real, Fake (looks granted, gets nothing) or Off.	将任意应用的权限设置为真实、伪造（看似已授予，实际无权限）或关闭。
+Set the default launcher, browser, phone and more.	设置默认启动器、浏览器、电话等。
+Set. Start and Stop go straight to Shizuku.	已设置。启动和停止会直接转到 Shizuku。
+Settings backup & restore	设置备份与恢复
+Shizuku	Shizuku
+Shizuku (thedjchi's fork, recommended): its Watchdog restarts Shizuku if Android kills it	Shizuku（thedjchi 的分支，推荐）：如果 Android 终止它，其 Watchdog 会重启 Shizuku
+Shizuku auth token	Shizuku 授权令牌
+Shizuku is not available.	Shizuku 不可用。
+Shizuku is not installed	Shizuku 未安装
+Shizuku is not running	Shizuku 未运行
+Shizuku is running. Allow TinyKit to use it.	Shizuku 正在运行。请允许 TinyKit 使用它。
+Shizuku isn't ready yet. Open Shizuku, make sure it is running, then try again.	Shizuku 尚未就绪。请打开 Shizuku，确保其正在运行，然后重试。
+Shizuku tile	Shizuku 磁贴
+Shizuku, which TinyKit needs	TinyKit 所需的 Shizuku
+Show	显示
+Show system apps	显示系统应用
+Shows web pages inside apps	在应用内显示网页
+Signal	信号
+Silence one kind of notification from an app, not all of them (Android 8+).	将应用的某类通知静音，而非全部（Android 8+）。
+Silent	静音
+Silent, hidden	静音，隐藏
+Size	大小
+Soft reboot	软重启
+Something not working? Opens a ready-made GitHub issue that you read and post yourself.	有功能不正常？打开一个已准备好的 GitHub issue，由你阅读并发布。
+Sort	排序
+Sound	声音
+Sound and pop-up	声音和弹窗
+Special access	特殊访问权限
+Speed up phone	加速手机
+Speed-up widget	加速小组件
+Speeding up…	正在加速…
+Start	启动
+Start Shizuku and allow TinyKit first.	请先启动 Shizuku 并允许 TinyKit。
+Start Shizuku first	请先启动 Shizuku
+Start Shizuku first.	请先启动 Shizuku。
+Start Shizuku once so TinyKit can change this.	启动一次 Shizuku，以便 TinyKit 更改此项。
+Started. Android finishes it in the background.	已启动。Android 会在后台完成。
+Started. It keeps running if you close TinyKit.	已启动。即使你关闭 TinyKit，它也会继续运行。
+Starting…	正在启动…
+Status	状态
+Stop	停止
+Stop 	停止 
+Stop background activity	停止后台活动
+Stop background apps.	停止后台应用。
+Stop background scanning	停止后台扫描
+Stopping…	正在停止…
+Stops Huawei usage analytics and app analytics.	停止华为使用情况分析和应用分析。
+Storage	存储
+Storage by app	按应用统计存储
+Storage by app needs Android 8 or newer.	按应用统计存储需要 Android 8 或更高版本。
+Success	成功
+Switched the camera app back on: 	已重新开启相机应用： 
+Switches: Shizuku isn't running; nothing to check.	开关：Shizuku 未运行；无需检查。
+Switches: nothing was on.	开关：没有任何开启项。
+Switches: turned off 	开关：已关闭 
+System	系统
+System default	系统默认
+Tap Real, Fake or Off for each permission. Fake shows the app the permission as granted while it actually gets nothing.	点击每个权限的“真实”、“伪造”或“关闭”。“伪造”会向应用显示权限已授予，但实际上不提供任何权限。
+Tap Start in Shizuku. TinyKit connects by itself once it's running.	在 Shizuku 中点击“启动”。运行后 TinyKit 会自动连接。
+Tap a default to change it. Some phones only allow certain apps for a role.	点击默认项以更改。某些手机仅允许特定应用担任某个角色。
+Tap a network to see its password and a QR code to share it.	点击网络以查看其密码和用于分享的二维码。
+Tap a tile to add it to the end of your panel.	点击磁贴将其添加到面板末尾。
+Tap a tile to add it to your quick panel. On Android 13+ that's one tap; on older phones TinyKit shows where to drag it.	点击磁贴将其添加到快捷面板。在 Android 13+ 上只需点击一次；在较旧手机上 TinyKit 会显示拖动位置。
+Tap an app to save its APK to Download/TinyKit.	点击应用将其 APK 保存到 Download/TinyKit。
+Tap another tile to swap them, use the buttons below, or tap it again to let go.	点击另一个磁贴以交换位置，使用下方按钮，或再次点击以释放。
+Tap to send the crash details so it can be fixed.	点击发送崩溃详情以便修复。
+Tap to speed up	点击加速
+Technology	技术
+Temperature	温度
+Temperatures	温度
+Test-only apps	仅测试版应用
+That file	该文件
+That file has nothing TinyKit can restore.	该文件中没有 TinyKit 可恢复的内容。
+That isn't a valid app file.	这不是有效的应用文件。
+The Debloater needs Android 8 or newer, so removed apps can be restored.	预装应用精简需要 Android 8 或更高版本，以便恢复已移除的应用。
+The app and its data are deleted.	应用及其数据将被删除。
+The app that opens each kind of file. Tap to see every app that can open it (Android needs root to pin a file-type default directly).	打开每种文件类型的应用。点击查看所有可以打开它的应用（Android 需要 root 才能直接固定文件类型的默认应用）。
+The changes in version 	版本变更：
+The installed version was signed with a different key, so this can't update it. Uninstall the installed one first (this deletes its data).	已安装版本使用不同的密钥签名，因此无法更新它。请先卸载已安装的版本（这将删除其数据）。
+The phone will restart into that mode now.	手机现在将重启进入该模式。
+The phone will restart now.	手机现在将重启。
+These are the permissions Android hides on separate screens. Pick one to see only the apps that ask for it, and allow or take it away.	这些是 Android 在单独界面中隐藏的权限。选择一个以仅查看请求它的应用，并允许或撤销。
+This Android doesn't support blocking apps: 	此 Android 不支持拦截应用： 
+This app blocks screenshots. Android doesn't let any app get past that without root.	此应用禁止截屏。没有 root，Android 不允许任何应用绕过此限制。
+This app hasn't created any notification channels yet.	此应用尚未创建任何通知渠道。
+This app isn't built for this phone's processor.	此应用不是为此手机的处理器构建的。
+This app needs a newer version of Android.	此应用需要更新版本的 Android。
+This app requests no sensitive permissions.	此应用未请求任何敏感权限。
+This app shares its permissions with 	此应用与以下应用共享权限： 
+This is a system process and can't be stopped.	这是系统进程，无法停止。
+This is only used by Block internet per app, which needs Android 14 or newer.	这仅用于“按应用拦截互联网”，需要 Android 14 或更高版本。
+This is part of Android itself, so it can't be blocked on its own.	这是 Android 本身的一部分，因此无法单独拦截。
+This is part of Android itself. Changing its permissions can break the phone, so TinyKit won't.	这是 Android 本身的一部分。更改其权限可能导致手机故障，因此 TinyKit 不会这样做。
+This is your phone's camera app. Making its camera or microphone Fake or Off stops it from opening, so TinyKit won't.	这是你手机的相机应用。将其摄像头或麦克风设为“伪造”或“关闭”会导致其无法打开，因此 TinyKit 不会这样做。
+This phone didn't accept the change.	此手机未接受该更改。
+This phone doesn't expose thermal zones.	此手机未提供热区信息。
+This phone doesn't let apps change the quick panel.	此手机不允许应用更改快捷面板。
+This phone doesn't record recent access, or nothing recent.	此手机不记录最近访问，或最近没有访问。
+This phone has no screenrecord command. Use its built-in screen recorder.	此手机没有 screenrecord 命令。请使用其内置屏幕录制器。
+This writes the saved settings back. Read-only keys are skipped. Some changes may need a restart.	这会写回已保存的设置。只读键会被跳过。某些更改可能需要重启。
+Those files are for different apps. Pick one app's files at a time.	这些文件属于不同的应用。请一次选择一个应用的文件。
+Thread: 	线程： 
+Thumbnail cache	缩略图缓存
+Tick = the app may show this kind of notification. Untick to block just that kind. Some system channels can't be blocked.	勾选 = 应用可以显示此类通知。取消勾选以仅拦截该类型。某些系统渠道无法拦截。
+Time:	时间：
+TinyKit	TinyKit
+TinyKit 	TinyKit 
+TinyKit needs usage access. Start Shizuku once and reopen this page, or allow it in Settings > Apps > Special access.	TinyKit 需要使用情况访问权限。启动一次 Shizuku 并重新打开此页面，或在 设置 > 应用 > 特殊访问权限 中允许。
+TinyKit setup	TinyKit 设置
+TinyKit stopped	TinyKit 已停止
+TinyKit stopped last time	TinyKit 上次已停止
+TinyKit tiles	TinyKit 磁贴
+TinyKit, the app you are using	TinyKit，你正在使用的应用
+TinyKit: 	TinyKit： 
+Title: choice	标题：选项
+Today	今天
+Tools	工具
+Total on screen: 	屏幕总时长： 
+Touch and hold an empty spot on your home screen, tap Widgets, then drag TinyKit's "Speed up" widget onto the screen.	长按主屏幕上的空白处，点击“小组件”，然后将 TinyKit 的“加速”小组件拖到屏幕上。
+Trackers in apps	应用中的跟踪器
+Tracking	跟踪
+Trash	垃圾箱
+Trim storage	整理存储
+Turn Shizuku on and off from the quick panel with one tap.	通过快捷面板一键开启和关闭 Shizuku。
+Turn Shizuku on and off.	开启和关闭 Shizuku。
+Turn USB debugging on or off.	开启或关闭 USB 调试。
+Turn developer options on or off.	开启或关闭开发者选项。
+Turn off Huawei and Google analytics, ad tracking and HiCloud.	关闭华为和 Google 分析、广告跟踪和 HiCloud。
+Turn off hardware overlays (developer option).	关闭硬件叠加层（开发者选项）。
+Turn on	开启
+Turned off the sensor block that was cutting the camera and microphone for every app.	已关闭对所有应用切断摄像头和麦克风的传感器屏蔽。
+Type	类型
+USB debugging	USB 调试
+Unavailable	不可用
+Unblock all apps	取消拦截所有应用
+Undo TinyKit's changes and go back to Android's defaults. Saves a backup first.	撤销 TinyKit 的更改并恢复为 Android 默认值。会先保存备份。
+Undo every Real, Fake and Off choice TinyKit made and fix any problems it caused.	撤销 TinyKit 所做的所有“真实”、“伪造”和“关闭”选择，并修复其造成的任何问题。
+Unknown	未知
+Unknown command	未知命令
+Unknown package	未知包名
+Unmute audio	取消静音
+Unsafe	不安全
+Unused apps	未使用的应用
+Update available	有可用更新
+Updated 	已更新 
+Uplink	上行
+Uptime	运行时间
+Usage access	使用情况访问权限
+User Experience Programme	用户体验计划
+Vibrate	振动
+Vibration	振动
+Vibration log	振动日志
+Video	视频
+View	查看
+Voltage	电压
+Wake-ups	唤醒次数
+Wallet	钱包
+Web page (HTML)	网页（HTML）
+What has held the phone awake since the last charge, longest first.	自上次充电以来使手机保持唤醒的项目，时间最长的在前。
+What has kept the phone awake.	使手机保持唤醒的项目。
+What's new	新功能
+What's new in 	新功能于 
+When you open TinyKit, ask GitHub for a new version and show a popup if there is one.	打开 TinyKit 时，向 GitHub 询问新版本，如果有则显示弹窗。
+Which apps have drained the most since the last charge.	自上次充电以来耗电最多的应用。
+Which apps take the most space	哪些应用占用空间最多
+Which apps take the most space.	哪些应用占用空间最多。
+Who used the camera, mic, location, contacts or clipboard lately.	最近谁使用了摄像头、麦克风、位置、联系人或剪贴板。
+Wi-Fi MAC	Wi-Fi MAC
+Wi-Fi and Bluetooth stop scanning	Wi-Fi 和蓝牙停止扫描
+Wi-Fi and Bluetooth stop scanning for nearby devices while they're off.	Wi-Fi 和蓝牙在关闭时停止扫描附近设备。
+Wi-Fi password	Wi-Fi 密码
+Wireless	无线
+Word document	Word 文档
+Work apps	工作应用
+Working	正在处理
+Working…	正在处理…
+Write clipboard	写入剪贴板
+Write storage	写入存储空间
+Writing part 	正在写入部分 
+Yesterday	昨天
+You have the latest version (	你使用的是最新版本（
+You have version 	你的版本是 
+Your home screen	你的主屏幕
+Your keyboard	你的键盘
+Your messages app	你的短信应用
+Your panel  ·  	你的面板  ·  
+Your phone app	你的电话应用
+ZIP archive	ZIP 压缩包
+allowed: 	允许： 
+blocked: 	已拦截： 
+couldn't write the file.	无法写入文件。
+send this?	发送此内容？
+AR Emoji stickers	AR Emoji 贴纸
+AR Zone	AR 区域
+Access to storage	存储访问权限
+Ads in system apps	系统应用中的广告
+Amazon app, installed by the maker	Amazon 应用，由制造商安装
+Android extras: suggestions and sharing	Android 附加功能：建议和分享
+Android system	Android 系统
+Augmented reality support	增强现实支持
+Backs up your wallpaper	备份你的壁纸
+Backup	备份
+Bixby Vision	Bixby Vision
+Bug reports	错误报告
+Calculator	计算器
+Call manager	通话管理器
+Caller ID and yellow pages	来电显示和黄页
+Calls and mobile network	通话和移动网络
+Carrier settings	运营商设置
+Carrier setup	运营商设置
+Certificates and keys	证书和密钥
+Cleaner	清理器
+Clock and alarms	时钟和闹钟
+Customization Service	自定义服务
+Device Health Services: battery tips	设备健康服务：电池提示
+Device Personalization Services	设备个性化服务
+Device care	设备维护
+Digital Wellbeing	数字健康
+Dynamic system updates	动态系统更新
+Email app	电子邮件应用
+Emergency alerts	紧急警报
+Emergency information	紧急信息
+Exchange email accounts	Exchange 电子邮件账户
+Facebook, installed by the maker	Facebook，由制造商安装
+File picker used by every app	所有应用使用的文件选择器
+Files by Google	Files by Google
+Find My Mobile	查找我的手机
+Finder search	Finder 搜索
+First-time phone setup	首次手机设置
+Galaxy Themes	Galaxy 主题
+Galaxy Watch setup	Galaxy Watch 设置
+Gallery	图库
+Game Launcher	游戏启动器
+Game Tools	游戏工具
+Game services	游戏服务
+GetApps store	GetApps 商店
+Google Assistant	Google 助理
+Google Calendar	Google 日历
+Google Docs, Sheets and Slides	Google 文档、表格和幻灯片
+Google News	Google 新闻
+Google Play Books	Google Play 图书
+Google Play Music	Google Play 音乐
+Google Play Store	Google Play 商店
+Google Play services: sign-in, push notifications, maps, location	Google Play 服务：登录、推送通知、地图、位置
+Google Wallet and tap to pay	Google 钱包和碰一碰支付
+Google app and Assistant	Google 应用和助理
+Google services framework	Google 服务框架
+Hidden Android game	隐藏的 Android 游戏
+Home screen	主屏幕
+Installs and removes apps	安装和移除应用
+Keyboards and input devices	键盘和输入设备
+Link to Windows	链接到 Windows
+Live wallpaper picker	动态壁纸选择器
+Mi Browser	Mi 浏览器
+Mi Music	Mi 音乐
+Mi Video	Mi 视频
+Microsoft Office	Microsoft Office
+Mobile network switching	移动网络切换
+Modes and Routines	模式和日常程序
+NFC tag reader	NFC 标签读取器
+NFC, tap to pay and tags	NFC、碰一碰支付和标签
+Needed by Chrome and WebView	Chrome 和 WebView 需要
+Netflix setup	Netflix 设置
+Network connection checks	网络连接检查
+Old browser bookmarks	旧浏览器书签
+Old search box	旧搜索框
+One-time setup after an update	更新后的一次性设置
+Opens saved web pages	打开已保存的网页
+Pairing with watches and accessories	与手表和配件配对
+Permission screens	权限界面
+Printing	打印
+Proxy auto-config	代理自动配置
+Proxy settings	代理设置
+Quick apps	快捷应用
+SIM card menu from your carrier	运营商 SIM 卡菜单
+SIM setup prompts	SIM 设置提示
+Samsung Email	Samsung Email
+Samsung Kids	Samsung Kids
+Samsung Knox security	Samsung Knox 安全
+Samsung tips	Samsung 提示
+Screen savers	屏幕保护程序
+Secure element, used for payments	安全元件，用于支付
+Security app	安全应用
+Sending and receiving MMS	发送和接收彩信
+Sends feedback to Google	向 Google 发送反馈
+Sends usage data	发送使用数据
+Services and feedback	服务和反馈
+Setup for the maker's apps	制造商应用设置
+Sound effects	音效
+Speech for TalkBack and reading aloud	TalkBack 语音和朗读
+Status bar, quick panel and lock screen	状态栏、快捷面板和锁屏
+Storage clean-up	存储清理
+Stores contacts, media, settings and downloads	存储联系人、媒体、设置和下载内容
+Suggests print plug-ins	建议打印插件
+Syncs contacts and calendar	同步联系人和日历
+System tracing for developers	面向开发者的系统跟踪
+TalkBack screen reader	TalkBack 屏幕阅读器
+The shell Shizuku and adb use	Shizuku 和 adb 使用的 shell
+Tips	提示
+Transferring files to a computer	将文件传输到电脑
+VPN permission prompt	VPN 权限提示
+Verifies app links	验证应用链接
+WAP push messages	WAP 推送消息
+Wallpaper carousel	壁纸轮播
+Weather	天气
+Wi-Fi hotspot sign-up	Wi-Fi 热点注册
+Wi-Fi sign-in pages	Wi-Fi 登录页面
+Work profiles and device setup	工作资料和设备设置
+Work setup	工作设置
+Xiaomi push services	小米推送服务
+ is out (you have 	 已发布（你当前是 
+just now	刚刚
+under a minute	不到一分钟
+not installed	未安装
+your device policy blocks this	你的设备策略阻止了此操作
+this phone doesn't allow it	此手机不允许
+\nIt disappears	\n它会消失
+\nThey disappear	\n它们会消失
+. In use right now	. 正在使用中
+‹  Earlier	‹  更早
+eBook (EPUB)	电子书（EPUB）
+kept alive	保持运行
+camera and microphone block	摄像头和麦克风屏蔽
+not allowed	不允许
+# Shut Up
+Shut Up	静默
+Some apps refuse to work, or nag you, when Developer options or USB or Wireless debugging are on. Choose those apps here. While one of them is on screen, TinyKit turns the three settings off, and it turns back on whatever was on the moment you leave the app. Android can't hide a setting from one app only, so every app sees it off during that time. An app that checks in its first moments, before TinyKit notices it, or that remembers an earlier check, can still see it.	有些应用在开发者选项、USB 调试或无线调试开启时会拒绝工作或不断打扰你。在此选择这些应用。当其中某个应用在屏幕上时，TinyKit 会关闭这三项设置，并在你离开该应用的那一刻重新开启之前开启的内容。Android 无法只对某个应用隐藏设置，因此在此期间所有应用都会看到它已关闭。如果某个应用在 TinyKit 注意到它之前的最初时刻进行检查，或记住了之前的检查结果，仍可能看到它开启。
+No app chosen yet.	尚未选择应用。
+ app chosen.	 个应用已选择。
+ apps chosen.	 个应用已选择。
+Running. Hidden right now, because a chosen app is open.	正在运行。当前已隐藏，因为某个已选应用已打开。
+Running. Nothing is hidden until you open a chosen app.	正在运行。在你打开已选应用之前不会隐藏任何内容。
+Off. TinyKit changes nothing and runs nothing.	关闭。TinyKit 不更改任何内容，也不运行任何内容。
+Shut Up apps	静默应用
+Checked apps see Developer options, USB debugging and Wireless debugging as off while they are open.	已勾选的应用在打开时会将开发者选项、USB 调试和无线调试视为关闭。
+Stop Shizuku while they're open	在它们打开时停止 Shizuku
+Some apps notice Shizuku running. With this on, TinyKit stops Shizuku while a chosen app is open and starts it again about 15 seconds after you leave. Turning USB or Wireless debugging off can end Shizuku too, so TinyKit also starts it again after that. It only does this when it can start Shizuku by itself.	有些应用会注意到 Shizuku 正在运行。开启此项后，TinyKit 会在已选应用打开时停止 Shizuku，并在你离开约 15 秒后再次启动它。关闭 USB 或无线调试也可能结束 Shizuku，因此 TinyKit 也会在此后再次启动它。只有在它能自行启动 Shizuku 时才会这样做。
+TinyKit can start Shizuku again by itself.	TinyKit 可以自行再次启动 Shizuku。
+TinyKit has no way to start Shizuku by itself yet. See the note below.	TinyKit 目前还无法自行启动 Shizuku。请参阅下方说明。
+# 1.15.0: one background service, reorganised tabs, search over every row
+New apps	新应用
+TinyKit is running in the background	TinyKit 正在后台运行
+Start Shizuku and allow TinyKit once, so Shut Up can change these settings and see which app is open without it.	启动 Shizuku 并允许 TinyKit 一次，以便静默可以更改这些设置并在没有它的情况下查看哪个应用已打开。
+Paused, because Run in the background is off. Tap here to turn it back on.	已暂停，因为“在后台运行”已关闭。点击此处重新开启。
+On. Choose at least one app above.	开启。请至少在上方选择一个应用。
+Watches which app is open (a couple of times a second, only while the screen is on) with a quiet notification. It uses very little battery. Turning it on also turns on Run in the background (Info tab), which it needs.	通过安静的通知监视当前打开的应用（每秒几次，仅在屏幕开启时）。耗电很少。开启它也会开启其所需的“在后台运行”（信息标签页）。
+Every app sees Developer options as off. adb and Shizuku keep working.	所有应用都会将开发者选项视为关闭。adb 和 Shizuku 继续工作。
+Only the apps you choose see developer options, USB debugging and Wireless debugging as off.	只有你选择的应用会将开发者选项、USB 调试和无线调试视为关闭。
+Cut chosen apps off Wi-Fi and mobile data.	切断所选应用的 Wi-Fi 和移动数据。
+Network	网络
+Install & remove	安装和移除
+Undo	撤销
+Running now for: 	当前运行时长： 
+new apps	新应用
+On. Nothing needs it right now, so nothing is running.	开启。当前没有任何内容需要它，因此没有运行任何内容。
+Blocked apps can't use Wi-Fi or mobile data. Android itself enforces it, so TinyKit runs nothing in the background unless you turn on "Run in the background" below, and the block comes back by itself after a restart as soon as Shizuku is running again.	已拦截的应用无法使用 Wi-Fi 或移动数据。Android 自身会强制执行，因此除非你开启下方的“在后台运行”，TinyKit 不会在后台运行任何内容，并且重启后一旦 Shizuku 再次运行，拦截会自动恢复。
+Block every app except the ones you allow. Apps you install later are blocked when you next open TinyKit, or at once with "Run in the background" below. Allow Google Play services if you want push notifications.	拦截除你允许的应用之外的所有应用。你之后安装的应用会在下次打开 TinyKit 时被拦截，或通过下方的“在后台运行”立即拦截。如果你需要推送通知，请允许 Google Play 服务。
+Blocks a new app the moment you install it, with a quiet notification. This is the same switch as in the Info tab, shared with Shut Up. It uses almost no battery or memory.	在你安装新应用的那一刻将其拦截，并显示安静的通知。这与“信息”标签页中的开关相同，与静默共享。它几乎不耗电或内存。
+Running. New apps are blocked the moment they are installed.	正在运行。新应用在安装的那一刻即被拦截。
+On. Nothing to watch until you block an app or turn on allow list mode.	开启。在你拦截应用或开启允许列表模式之前，无需监视任何内容。
+Off. Apps you install are blocked the next time you open TinyKit.	关闭。你安装的应用会在下次打开 TinyKit 时被拦截。
+Nothing found.	未找到任何内容。
+This app isn't installed any more.	此应用已不再安装。
+Choosing default apps here needs Android 10 or newer. Use Settings > Apps > Default apps instead.	在此选择默认应用需要 Android 10 或更高版本。请改用 设置 > 应用 > 默认应用。
+Restore this setup?	恢复此设置？
+Recording, for up to 3 minutes. Tap the tile again to stop.	正在录制，最长 3 分钟。再次点击磁贴停止。
+Couldn't start recording. This screen may be protected, or another recording is running.	无法开始录制。此屏幕可能受保护，或另一个录制正在运行。
+Internet block (allow list mode, blocked and allowed apps, pause)	互联网拦截（允许列表模式、已拦截和允许的应用、暂停）
+Hidden apps and removed system apps (brought back, including apps you switched off in Settings)	隐藏的应用和已移除的系统应用（已恢复，包括你在设置中关闭的应用）
+Force dark, HW overlays, sensors off, Shut Up, Run in the background, and the Quick toggles that are on	强制深色、HW 叠加层、关闭传感器、静默、在后台运行，以及已开启的快捷开关
+ will be blocked from the internet when you resume blocking.	 在恢复拦截时将被禁止访问互联网。
+Shizuku is running	Shizuku 正在运行
+Waiting: start Shizuku once so TinyKit can give itself the access Shut Up needs.	等待中：启动一次 Shizuku，以便 TinyKit 为自己授予静默所需的访问权限。
+Stopping Shizuku…	正在停止 Shizuku…
+Starting Shizuku…	正在启动 Shizuku…
+Shizuku didn't start. Check the auth token matches the one in Shizuku's settings.	Shizuku 未启动。请检查授权令牌是否与 Shizuku 设置中的一致。
+Shizuku didn't stop. Check the auth token matches the one in Shizuku's settings.	Shizuku 未停止。请检查授权令牌是否与 Shizuku 设置中的一致。
+Shizuku didn't stop. Try again, or stop it in the Shizuku app.	Shizuku 未停止。请重试，或在 Shizuku 应用中停止它。
+Shizuku didn't start	Shizuku 未启动
+Shizuku didn't stop	Shizuku 未停止
+Work profile	工作资料
+A separate space for apps, with their own data and accounts. Freeze them when you don't need them.	为应用提供的独立空间，拥有自己的数据和账户。不需要时可以冻结它们。
+Create work profile	创建工作资料
+Takes a few seconds.	需要几秒钟。
+Creating…	正在创建…
+This phone allows only one work profile, and it already has one.	此手机只允许一个工作资料，且已经有一个。
+Add or remove apps	添加或移除应用
+Choose which apps have a copy in the work profile.	选择哪些应用在工作资料中拥有副本。
+Checked apps have a copy in the work profile. Check one to add it. Uncheck it to remove that copy and its data from the work profile.	已勾选的应用在工作资料中有副本。勾选一个以添加。取消勾选以从工作资料中移除该副本及其数据。
+Freeze	冻结
+Freeze all	全部冻结
+Turns every work app off: it can't run, wake the phone or show in the launcher, and keeps its data.	关闭所有工作应用：它们无法运行、唤醒手机或在启动器中显示，并保留其数据。
+Unfreeze all	全部解冻
+Turns them all back on.	将它们全部重新开启。
+Profile	资料
+Remove work profile	移除工作资料
+Deletes the profile, every app in it and all their data.	删除该资料、其中的每个应用及其所有数据。
+Remove the work profile?	移除工作资料？
+Every app in it and all their data are deleted for good. Your main profile is not touched.	其中的每个应用及其所有数据都会被永久删除。你的主资料不受影响。
+Freezing…	正在冻结…
+Unfreezing…	正在解冻…
+Nothing to change.	无需更改。
+Froze 	已冻结 
+Unfroze 	已解冻 
+Frozen	已冻结
+No apps in the work profile yet.	工作资料中还没有应用。
+Unfreeze and open	解冻并打开
+Unfreeze	解冻
+Remove from work profile	从工作资料中移除
+Its copy in the work profile and that copy's data are deleted. The app on your main profile stays.	它在工作资料中的副本及该副本的数据会被删除。主资料中的应用保留。
+Lets TinyKit keep a small service running, with a quiet notification, for the tools that need it: Shut Up, blocking a new app's internet the moment it is installed, and freezing work apps when the screen is off. It only runs while one of them is in use, and uses almost no battery or memory. Off: TinyKit never runs by itself.	允许 TinyKit 为需要它的工具保持一个小型服务运行，并显示安静的通知：静默、在新应用安装时立即拦截其互联网，以及屏幕关闭时冻结工作应用。它仅在其中一个工具使用时运行，几乎不耗电或内存。关闭：TinyKit 绝不会自行运行。
+Running	正在运行
+app	应用
+apps	应用
+frozen	已冻结
+Pause work profile	暂停工作资料
+Open, freeze, add a launcher shortcut to, or remove the apps in the work profile.	打开、冻结、添加启动器快捷方式，或移除工作资料中的应用。
+Install APK in the work profile	在工作资料中安装 APK
+Install .apk, .apks, .xapk and .apkm files into the work profile only.	仅将 .apk、.apks、.xapk 和 .apkm 文件安装到工作资料中。
+Freeze when the screen is off	屏幕关闭时冻结
+No app chosen yet. Open Work apps, tap an app and choose Auto-freeze.	尚未选择应用。打开“工作应用”，点击一个应用并选择“自动冻结”。
+. Tap to change the wait.	. 点击更改等待时间。
+Right away	立即
+After 1 minute	1 分钟后
+After 5 minutes	5 分钟后
+After 15 minutes	15 分钟后
+Freeze after the screen has been off	屏幕关闭后冻结
+Run in the background is on now. Auto-freeze and auto-lock need it.	“在后台运行”现已开启。自动冻结和自动锁定需要它。
+Tap an app to open it, freeze it, set it to freeze by itself, or add a launcher shortcut. A frozen app is off and keeps its data.	点击应用以打开、冻结、设为自动冻结，或添加启动器快捷方式。已冻结的应用处于关闭状态并保留其数据。
+No match. Tick Show system apps to see more.	无匹配。勾选“显示系统应用”以查看更多。
+Auto-freeze	自动冻结
+Stop auto-freezing	停止自动冻结
+Auto-freeze when the screen is off	屏幕关闭时自动冻结
+Add launcher shortcut	添加启动器快捷方式
+Clear data	清除数据
+Clear data of 	清除以下应用的数据： 
+Everything the app saved in the work profile is deleted: accounts, files and settings. The app stays.	应用在工作资料中保存的所有内容都会被删除：账户、文件和设置。应用保留。
+work	工作
+work profile	工作资料
+This phone doesn't let TinyKit pause the work profile.	此手机不允许 TinyKit 暂停工作资料。
+There is no work profile.	没有工作资料。
+That app isn't in the work profile any more.	该应用已不在工作资料中。
+Needs Android 8 or newer.	需要 Android 8 或更高版本。
+Your launcher can't add shortcuts.	你的启动器无法添加快捷方式。
+Your launcher didn't add it.	你的启动器未添加它。
+Create the work profile in TinyKit first (Apps tab).	请先在 TinyKit 中创建工作资料（应用标签页）。
+Pause and resume your work profile.	暂停并恢复你的工作资料。
+Start Shizuku	启动 Shizuku
+On	开启
+This phone can't have a work profile: it needs Android 8 or newer, and work profile support from its maker.	此手机无法拥有工作资料：需要 Android 8 或更高版本，且制造商支持工作资料。
+A work profile is a second, separate space on this phone. Apps you add to it are copies with their own accounts, data and notifications. Freeze them, or let them freeze by themselves, so they don't run at all. Give it its own PIN and it locks like Samsung's Secure Folder. Android allows one. TinyKit makes it by itself: no setup screens and no extra app inside it.	工作资料是此手机上的第二个独立空间。你添加的应用是拥有自己账户、数据和通知的副本。冻结它们，或让它们自动冻结，使其完全不运行。为它设置独立 PIN 后，它会像三星的安全文件夹一样锁定。Android 只允许一个。TinyKit 会自行创建：没有设置界面，内部也没有额外应用。
+Locked	已锁定
+Unlock work profile	解锁工作资料
+The work profile is locked. Enter its PIN to use its apps.	工作资料已锁定。输入其 PIN 以使用其中的应用。
+Stops every work app and silences its notifications, like the Work switch in your launcher. With a PIN of its own (see Lock) it stays locked until the PIN is entered.	停止所有工作应用并静音其通知，类似启动器中的“工作”开关。设置独立 PIN 后（见“锁定”），它会保持锁定，直到输入 PIN。
+Lock	锁定
+Give the work profile its own PIN, like Samsung's Secure Folder. Pausing then locks it: only the PIN opens it again.	为工作资料设置独立 PIN，类似三星的安全文件夹。暂停后它会锁定：只有 PIN 才能再次打开。
+No PIN of its own yet. Add one, and pausing locks the profile.	尚无独立 PIN。添加一个后，暂停会锁定资料。
+It has a PIN of its own. Tap to change or remove it.	它已有独立 PIN。点击更改或移除。
+Work profile PIN	工作资料 PIN
+Lock when the screen is off	屏幕关闭时锁定
+. Pauses the whole work profile. Tap to change.	. 暂停整个工作资料。点击更改。
+Lock after the screen has been off	屏幕关闭后锁定
+Lock after a restart	重启后锁定
+Pauses the work profile once each time the phone restarts, as soon as Shizuku is running again.	每次手机重启后，一旦 Shizuku 再次运行，就暂停工作资料一次。
+PIN	PIN
+Current PIN (empty if none)	当前 PIN（没有则留空）
+New PIN (empty removes it)	新 PIN（留空则移除）
+A PIN is 4 to 16 digits. With one of its own the work profile's data is locked until the PIN is entered. If you forget it, those apps and their data can't be opened again: the only way out is to remove the work profile.	PIN 为 4 到 16 位数字。设置独立 PIN 后，工作资料的数据会锁定，直到输入 PIN。如果忘记 PIN，这些应用及其数据将无法再次打开：唯一的办法是移除工作资料。
+PIN removed.	PIN 已移除。
+PIN saved.	PIN 已保存。
+This phone can't have a work profile.	此手机无法拥有工作资料。
+Android refused: 	Android 拒绝了： 
+no reason given.	未给出原因。
+\n\nSome phones block work profiles. Dual Apps, App Twin, Second space and a custom recovery are common causes: turn those off and try again.	\n\n有些手机会阻止工作资料。双应用、App Twin、第二空间和自定义 recovery 是常见原因：请关闭它们后重试。
+Android didn't create the profile.	Android 未创建资料。
+This phone didn't pause the work profile.	此手机未暂停工作资料。
+Enter the work profile's PIN on the screen that opened, to switch it back on.	在打开的界面中输入工作资料的 PIN，以重新开启。
+The work profile is locked. Open TinyKit > Apps > Work profile and unlock it with its PIN.	工作资料已锁定。打开 TinyKit > 应用 > 工作资料，并用其 PIN 解锁。
+A PIN is 4 to 16 digits.	PIN 为 4 到 16 位数字。
+That current PIN isn't right.	当前 PIN 不正确。
+The profile already has a PIN. Type it in the first box to change or remove it.	该资料已有 PIN。请在第一个框中输入它以更改或移除。
+That PIN isn't right.	PIN 不正确。
+Couldn't open it.	无法打开。
+Share menu pins	分享菜单固定项
+Pin the apps you share to most. They show in the top row of the share menu, so you don't scroll to find them (Android 10+).	固定你最常分享到的应用。它们会显示在分享菜单顶行，无需滚动查找（Android 10+）。
+The first three apps you check show in the top row of the share menu. Up to 8: the rest are in the Pinned apps entry. Tapping one hands what you share straight to that app.	你勾选的前三个应用会显示在分享菜单顶行。最多 8 个：其余在“已固定应用”条目中。点击一个即可将分享内容直接交给该应用。
+You can pin up to 8 apps.	最多可固定 8 个应用。
+Needs Android 10 or newer.	需要 Android 10 或更高版本。
+Share with	分享到
+That app can't take this.	该应用无法接收此内容。
+Dimmed tools need Shizuku. Start it on the first tab.	灰显的工具需要 Shizuku。请在第一个标签页启动它。
+Create work profile?	创建工作资料？
+Create	创建
+Light theme	浅色主题
+Use a light background instead of OLED black.	使用浅色背景而不是 OLED 黑色。
+Audio mixer	音频混音器
+Turn one app's volume down so another stands out. Works for apps in the work profile too (Android 13+).	降低一个应用的音量，让另一个更突出。也适用于工作资料中的应用（Android 13+）。
+Phone volume	手机音量
+Media volume	媒体音量
+Android caps an app at 100%. To make one app louder, raise this and turn the others down.	Android 将单个应用限制在 100%。要让某个应用更响，请提高此值并降低其他应用。
+Reset all volumes	重置所有音量
+Playing now	正在播放
+App	应用
+Start Shizuku first. It is what lets TinyKit change one app's volume.	请先启动 Shizuku。它让 TinyKit 能够更改单个应用的音量。
+TinyKit couldn't save the volumes. Is Shizuku running?	TinyKit 无法保存音量。Shizuku 正在运行吗？
+The mixer didn't start.	混音器未启动。
+
+Open now	当前打开
+No app is open. Open one, or start a video or a song, and it shows up here.	没有应用打开。打开一个应用，或播放视频或歌曲，它就会显示在这里。
+All apps	所有应用
+Volume per app	按应用调节音量
+Permissions by type	按类型查看权限
+Pick a permission, like location or camera, and see every app that asks for it and which ones have it.	选择一个权限（如位置或摄像头），查看哪些应用请求它以及哪些拥有它。
+Pick a permission to see which apps ask for it and which have it.	选择一个权限以查看哪些应用请求它以及哪些拥有它。
+of	共
+apps have it	个应用拥有它
+Allowed	已允许
+Not allowed	未允许
+Set all apps	设置所有应用
+Set the apps shown	设置显示的应用
+Set every app shown?	设置所有显示的应用？
+The apps get this permission and your real data.	这些应用获得此权限和你的真实数据。
+The apps see it as granted but get nothing.	这些应用看到权限已授予，但实际什么也得不到。
+The apps are denied this permission.	这些应用被拒绝此权限。
+Real puts each one back.	“真实”会将每个应用恢复原状。
+Apply	应用
+allowed	已允许
+already	已
+skipped	已跳过
+more	更多
+All permissions	所有权限
+Ask before stopping	停止前询问
+Stop selected	停止所选
+They close now and can start again when you open them or they're needed.	它们现在关闭，当你打开它们或需要它们时可以再次启动。
+Tap an app to stop it. Hold one to pick several. System processes can't be stopped.	点击应用以停止它。长按一个可选择多个。系统进程无法停止。
+CPU	CPU
+Export	导出
+Import	导入
+Export networks?	导出网络？
+Saves every network with its password as plain text in Download/TinyKit. Anyone who gets the file can read the passwords, so delete it when you're done.	将每个网络及其密码以明文保存到 Download/TinyKit。任何拿到文件的人都能读取密码，因此完成后请删除。
+Couldn't save the file.	无法保存文件。
+No exported networks yet. Export first, or put a wifi-….txt file in Download/TinyKit.	尚无导出的网络。请先导出，或将 wifi-….txt 文件放入 Download/TinyKit。
+Import which file?	导入哪个文件？
+Added 	已添加 
+ networks that weren't saved yet.	 个尚未保存的网络。
+This phone doesn't let TinyKit add networks.	此手机不允许 TinyKit 添加网络。
+See saved passwords, share any network with a QR code, and export or import them.	查看已保存的密码，通过二维码分享任意网络，并导出或导入它们。
+Starting Shizuku	正在启动 Shizuku
+Turn on Wireless debugging	开启无线调试
+Tap here, then switch on Wireless debugging. It needs Wi-Fi. TinyKit carries on by itself.	点击此处，然后开启无线调试。它需要 Wi-Fi。TinyKit 会自动继续。
+Turn on Developer options	开启开发者选项
+Tap here, then tap Build number 7 times. TinyKit carries on by itself.	点击此处，然后点击“版本号”7 次。TinyKit 会自动继续。
+Enter the pairing code	输入配对码
+In Wireless debugging tap Pair device with pairing code, then type the six digits here.	在无线调试中点击“使用配对码配对设备”，然后在此输入六位数字。
+Open Pair device with pairing code first, then type the digits again.	请先打开“使用配对码配对设备”，然后再次输入数字。
+Type the digits again.	再次输入数字。
+Paired	已配对
+Pairing code	配对码
+The pairing code is wrong.	配对码错误。
+Pairing stopped. Is the pairing code still on screen?	配对已停止。配对码还在屏幕上吗？
+Pairing failed.	配对失败。
+Wireless debugging didn't answer.	无线调试未响应。
+Couldn't talk to Wireless debugging.	无法与无线调试通信。
+This phone doesn't know TinyKit yet. Pair it again.	此手机尚不认识 TinyKit。请重新配对。
+Wireless debugging wasn't set up in time. Tap Start to try again.	无线调试未及时设置。点击“启动”重试。
+Couldn't start Shizuku: 	无法启动 Shizuku： 
+Shizuku didn't start: 	Shizuku 未启动： 
+Open TinyKit and tap Start.	打开 TinyKit 并点击“启动”。
+Shizuku didn't start. Tap Start again, or open the Shizuku app.	Shizuku 未启动。请再次点击“启动”，或打开 Shizuku 应用。
+Start uses the auth token when it's set, otherwise TinyKit starts Shizuku itself through Wireless debugging (Android 11+; the first time it asks for a pairing code), otherwise it opens Shizuku so you tap its Start button. Stop closes Shizuku fully, so a Watchdog can't start it straight back up.	“启动”在设置了授权令牌时使用它；否则 TinyKit 会通过无线调试自行启动 Shizuku（Android 11+；首次会要求配对码）；否则会打开 Shizuku，让你点击其“启动”按钮。“停止”会完全关闭 Shizuku，因此 Watchdog 无法立即将其重新启动。
+One tap turns Shizuku on or off. It uses the auth token when it's set, otherwise TinyKit starts it through Wireless debugging.	一键开启或关闭 Shizuku。设置了授权令牌时使用它；否则 TinyKit 会通过无线调试启动它。
+Install Shizuku	安装 Shizuku
+The recommended version keeps running in the background.	推荐版本可在后台持续运行。
+Not available: TinyKit has no way to start Shizuku by itself. Save Shizuku's auth token (Shizuku tab, for a Shizuku fork with start and stop intents), or tap Start once so TinyKit pairs with Wireless debugging (Android 11+).	不可用：TinyKit 无法自行启动 Shizuku。请保存 Shizuku 的授权令牌（Shizuku 标签页，适用于带启动和停止 intent 的 Shizuku 分支），或点击一次“启动”，让 TinyKit 与无线调试配对（Android 11+）。
+Sound on	声音开启
+Couldn't change that app's sound.	无法更改该应用的声音。
+This Android can only mute an app, not turn it down. Android 13 and newer can do both.	此 Android 只能将应用静音，不能降低音量。Android 13 及更高版本两者都支持。
+Pick apps Android must never kill or delay, like Termux or messengers.	选择 Android 绝不能终止或延迟的应用，例如 Termux 或即时通讯应用。
+This Android is older than 11, so it has no Wireless debugging, and this phone has neither root nor adb over the network switched on. On Android 10 and older one of those has to be on: root, or adb tcpip 5555 (or 50000) from a computer once (it lasts until the phone restarts).	此 Android 低于 11，因此没有无线调试，并且此手机既未开启 root，也未开启网络 adb。在 Android 10 及更早版本中，必须开启其中一项：root，或从电脑执行一次 adb tcpip 5555（或 50000）（持续到手机重启）。
+If the phone asks to allow USB debugging, choose Allow (Always allow).	如果手机询问是否允许 USB 调试，请选择“允许（始终允许）”。
+Through Termux, in the background.	通过 Termux，在后台运行。
+Termux didn't answer in time.	Termux 未及时响应。
+Couldn't reach Termux: 	无法连接 Termux： 
+Termux refused.	Termux 拒绝了。
+Termux returned no result.	Termux 未返回结果。
+Command copied. Paste it in Termux (hold, Paste) and press Enter.	命令已复制。将其粘贴到 Termux（长按，粘贴）并按 Enter。
+Start by itself	自行启动
+After a restart, and when you open TinyKit, start Shizuku if that needs nobody (it has worked before, or the auth token is saved).	重启后以及打开 TinyKit 时，如果无需人工操作（之前成功过，或已保存授权令牌），则启动 Shizuku。
+Deep sleep	深度睡眠
+Light	轻度
+Moderate	中度
+High	高度
+Extreme	极致
+Android is using it.	Android 正在使用它。
+Android isn't using it yet.	Android 尚未使用它。
+Android's own timing.	Android 自身的时间设置。
+Doze 10 minutes after the screen goes off. Doesn't change day-to-day use.	屏幕关闭 10 分钟后进入 Doze。不改变日常使用。
+Doze after a minute, wakes every 2 hours. Notifications arrive a little later.	1 分钟后进入 Doze，每 2 小时唤醒一次。通知会稍晚到达。
+Doze after 30 seconds, wakes every 4 hours. Background work is delayed.	30 秒后进入 Doze，每 4 小时唤醒一次。后台工作会延迟。
+Doze as soon as the screen is off, wakes every 6 hours. The most battery saved, the most delayed.	屏幕一关闭就进入 Doze，每 6 小时唤醒一次。最省电，延迟最多。
+Couldn't change deep sleep. Is Shizuku running?	无法更改深度睡眠。Shizuku 正在运行吗？
+Your phone's Android refused some of the timings, so it uses its own for those.	你手机的 Android 拒绝了部分时间设置，因此对这些使用它自己的设置。
+This phone's Android won't let TinyKit change the Doze timings.	此手机的 Android 不允许 TinyKit 更改 Doze 时间设置。
+Deep sleep now	立即深度睡眠
+Puts the phone into Doze right now, until you use it again. Turn the screen off to see it work.	立即让手机进入 Doze，直到你再次使用它。关闭屏幕即可看到效果。
+Done. Doze is on.	完成。Doze 已开启。
+Wake up	唤醒
+Takes the phone out of deep sleep.	让手机退出深度睡眠。
+Apps that ignore deep sleep	忽略深度睡眠的应用
+Apps you keep alive (and the system's own) don't doze.	你保持运行的应用（以及系统自身的应用）不会进入 Doze。
+Make the phone doze sooner after the screen goes off, and wake up less often, like Comatose. Pick a profile, or doze right now.	让手机在屏幕关闭后更快进入 Doze，并减少唤醒频率，类似 Comatose。选择一个配置，或立即进入 Doze。
+Running services	正在运行的服务
+Every service running now, with its app. Stop one, or block it for good.	当前正在运行的每个服务及其应用。停止一个，或永久拦截它。
+Tap a service to stop it, stop its app, or block it. Stopping can be undone by the app; blocking can't, until you unblock it.	点击服务以停止它、停止其应用或拦截它。停止后应用可以重新启动；拦截则不能，直到你取消拦截。
+Search services	搜索服务
+Show system services	显示系统服务
+service running	个服务正在运行
+services running	个服务正在运行
+Foreground	前台
+Started	已启动
+Bound	已绑定
+Stop service	停止服务
+Stop app	停止应用
+Block service	拦截服务
+Block this service?	拦截此服务？
+The app can't start it any more, and may stop working properly. You can unblock it from this page.	应用无法再启动它，且可能无法正常工作。你可以从此页面取消拦截。
+Block	拦截
+Blocked.	已拦截。
+Couldn't block it.	无法拦截。
+Blocked services	已拦截的服务
+Tap one to unblock it	点击一个以取消拦截
+Unblocked.	已取消拦截。
+Couldn't unblock it.	无法取消拦截。
+That service didn't stop. It may be bound by another app.	该服务未停止。它可能被另一个应用绑定。
+Secure folder	安全文件夹
+Open Secure folder	打开安全文件夹
+Your work apps behind the phone's lock screen, like Samsung's Secure Folder.	你的工作应用位于手机锁屏之后，类似三星的安全文件夹。
+Secure folder icon	安全文件夹图标
+Show it on the home screen and in the app list.	在主屏幕和应用列表中显示它。
+Ask for my lock screen first	先要求我的锁屏
+Opening the Secure folder needs your PIN, pattern or fingerprint, and it locks again when you leave it.	打开安全文件夹需要你的 PIN、图案或指纹，离开后会再次锁定。
+Hide work apps from the launcher	从启动器隐藏工作应用
+Freezes them, and again whenever the screen has been off, so they only show in the Secure folder. A tap there brings one back.	冻结它们，并在每次屏幕关闭后再次冻结，因此它们只显示在安全文件夹中。在那里点击一个即可恢复。
+Add apps	添加应用
+Freeze (hide from the launcher)	冻结（从启动器隐藏）
+Unlocked	已解锁
+Start Shizuku first (open TinyKit).	请先启动 Shizuku（打开 TinyKit）。
+There is no work profile yet. Add apps in TinyKit.	尚无工作资料。请在 TinyKit 中添加应用。
+This adds a second, separate space to your phone. Your own apps and data stay as they are. You can remove it later.\n\nSecure folder: like Samsung's. Its own icon opens the apps behind your lock screen, and they stay out of the launcher.\n\nWork profile: the plain Android one. Its apps show in the launcher with a badge.	这会在你的手机中添加第二个独立空间。你自己的应用和数据保持不变。之后可以移除。\n\n安全文件夹：类似三星的。其独立图标可打开锁屏之后的应用，且它们不会出现在启动器中。\n\n工作资料：Android 原生方式。其应用在启动器中显示并带有徽标。
+A second, separate space for apps, with their own accounts and data. Android allows one. Pick how you want it:	为应用提供的第二个独立空间，拥有自己的账户和数据。Android 只允许一个。选择你想要的方式：
+Like Samsung's: its own icon opens your work apps behind the lock screen, and they stay out of the launcher.	类似三星的：其独立图标可打开锁屏之后的工作应用，且它们不会出现在启动器中。
+The plain Android one: its apps show in the launcher with a badge.	Android 原生方式：其应用在启动器中显示并带有徽标。
+Create a Secure folder?	创建安全文件夹？
+Create a work profile?	创建工作资料？
+This adds a separate space to your phone. Your own apps and data stay as they are. You can remove it later.	这会在你的手机中添加一个独立空间。你自己的应用和数据保持不变。之后可以移除。
+Keeping apps at the volume you set	正在将应用保持在你设置的音量
+Style	样式
+Tap to change.	点击更改。
+Waiting for Wi-Fi	正在等待 Wi-Fi
+Turning Wireless debugging on. It needs Wi-Fi.	正在开启无线调试。它需要 Wi-Fi。
+Wireless debugging is on but needs Wi-Fi. TinyKit carries on by itself.	无线调试已开启但需要 Wi-Fi。TinyKit 会自动继续。
+No way to start Shizuku was found. This phone needs root, adb over Wi-Fi (adb tcpip 5555 or adb tcpip 50000 from a computer, once after each restart) or Wireless debugging, which it doesn't seem to have.	未找到启动 Shizuku 的方法。此手机需要 root、通过 Wi-Fi 的 adb（每次重启后从电脑执行一次 adb tcpip 5555 或 adb tcpip 50000），或无线调试，而它似乎没有。
+Add to home screen	添加到主屏幕
+Some launchers don't show a new icon by themselves. This asks yours to add it.	有些启动器不会自行显示新图标。这会请求你的启动器添加它。
+Secure folder is off. Touch and hold this icon, then Remove.	安全文件夹已关闭。长按此图标，然后选择“移除”。
+The old Secure folder icon is still on your home screen: touch and hold it, then Remove.	旧的安全文件夹图标仍在你的主屏幕上：长按它，然后选择“移除”。
+Work	工作
+Work folder	工作文件夹
+Open Work folder	打开工作文件夹
+Your work apps in one place, with no lock.	你的工作应用集中在一处，无锁定。
+The work folder is off. Touch and hold this icon, then Remove.	工作文件夹已关闭。长按此图标，然后选择“移除”。
+TinyFolder	TinyFolder
+Phone lock screen	手机锁屏
+TinyFolder password	TinyFolder 密码
+Password	密码
+Wrong password.	密码错误。
+Try again in a few seconds.	请在几秒后重试。
+Current password	当前密码
+New password (at least 4 characters)	新密码（至少 4 个字符）
+Repeat the new password	重复新密码
+The passwords don't match.	密码不匹配。
+Password saved.	密码已保存。
+Set a screen lock in Android first.	请先在 Android 中设置屏幕锁定。
+Use phone lock screen	使用手机锁屏
+Only the folder is locked by this: the apps in the work profile can still be opened from the launcher while they aren't hidden. If you forget it, the phone's lock screen opens the folder.	这只会锁定文件夹：工作资料中的应用在未隐藏时仍可从启动器打开。如果忘记密码，手机锁屏可以打开文件夹。
+Nothing here yet. Tap Add apps.	此处还没有内容。点击“添加应用”。
+
+Root / Kernel	Root / Kernel
+Screen	屏幕
+Idle	空闲
+Cell	蜂窝网络
+Wakelock	唤醒锁
+Estimated battery capacity	估计电池容量
+Last learned battery capacity	上次学习到的电池容量
+Min learned battery capacity	最小学习到的电池容量
+%d service running	%d 个服务正在运行
+%d services running	%d 个服务正在运行
+times	次
+Deep	深度
+trimmed and compacted memory	已整理并压缩内存
+deleted %s of cache	已删除 %s 缓存
+started storage maintenance	已启动存储维护
+closed cached apps	已关闭缓存应用
+%s memory free now	%s 内存现已释放
+Send feedback	发送反馈
+Ask for a feature, report a problem or say anything. It opens GitHub, ready to send.	请求功能、报告问题或说任何话。它会打开 GitHub，准备好发送。
+Your message opens as a new issue on GitHub, in your browser. You read it, change it if you like and press Submit there. TinyKit sends nothing itself. You need a free GitHub account.	你的消息会在浏览器中作为新的 GitHub issue 打开。你可以阅读、按需修改，并在那里点击提交。TinyKit 自身不发送任何内容。你需要一个免费的 GitHub 账户。
+Feature request	功能请求
+Problem	问题
+Question	问题
+Anything else	其他内容
+Short title	简短标题
+What do you want, or what went wrong?	你想要什么，或出了什么问题？
+Add my phone model, Android and TinyKit version	添加我的手机型号、Android 和 TinyKit 版本
+Open on GitHub	在 GitHub 上打开
+Write a title and a message first.	请先填写标题和消息。
+No browser to open GitHub.	没有可打开 GitHub 的浏览器。
+Banking mode	银行模式
+One switch for banking and payment apps that refuse to run on a phone with developer options or debugging on, or with Shizuku running. Turns them off and stops Shizuku. Turn it off and everything comes back as it was, Shizuku included.	一个开关，适用于在开启开发者选项或调试、或 Shizuku 运行时拒绝运行的银行和支付应用。它会关闭这些设置并停止 Shizuku。关闭此开关后，一切恢复原状，包括 Shizuku。
+Off. Nothing is changed.	关闭。未更改任何内容。
+On. Developer options and debugging are off, and Shizuku is stopped until you turn this off.	开启。开发者选项和调试已关闭，Shizuku 已停止，直到你关闭此开关。
+On. Developer options, USB debugging and Wireless debugging are off.	开启。开发者选项、USB 调试和无线调试已关闭。
+Start Shizuku and allow TinyKit once, so Banking mode can change these settings.	启动 Shizuku 并允许 TinyKit 一次，以便银行模式可以更改这些设置。
+Couldn't change the settings.	无法更改设置。
+Couldn't put the settings back. Turn them on in Settings > Developer options.	无法恢复设置。请在 设置 > 开发者选项 中开启它们。
+Banking mode is off. Start Shizuku again from the Shizuku tab.	银行模式已关闭。请从 Shizuku 标签页再次启动 Shizuku。
+Banking mode is on. Turn it off (Privacy tab) to start Shizuku.	银行模式已开启。请关闭它（隐私标签页）以启动 Shizuku。
+Banking mode is on. Turn it off in TinyKit first.	银行模式已开启。请先在 TinyKit 中关闭它。
+On, but still on: 	已开启，但仍处于开启状态： 
+. Tap here to turn them off again.	. 点击此处再次关闭它们。
+Wireless debugging	无线调试
+Banking mode needs Shizuku once	银行模式需要 Shizuku 一次
+TinyKit has to be allowed to change these settings, and only Shizuku can allow it. Start Shizuku, then turn Banking mode on again. After that it works without Shizuku.	TinyKit 必须获准更改这些设置，而只有 Shizuku 能授予该权限。启动 Shizuku，然后再次开启银行模式。之后它无需 Shizuku 即可工作。
+Not fully off	未完全关闭
+Banking apps work: developer options and debugging off, back as they were when you turn it off.	银行应用可以工作：开发者选项和调试已关闭，关闭银行模式后恢复原状。
+Extra dim safety	极暗安全
+Extra dim is on	极暗已开启
+It turns itself off in 20 seconds unless you press Keep.	除非你按“保持”，否则它会在 20 秒后自动关闭。
+Keep	保持
+
+Extra dim ends by itself in 2 minutes. Allow notifications to be able to keep it.	极暗会在 2 分钟后自动结束。允许通知才能保持它。
+Take away	移除
+Every app shown gets this access. Only do this for apps you trust.	所有显示的应用都会获得此访问权限。仅对你信任的应用这样做。
+Every app shown loses this access.	所有显示的应用都会失去此访问权限。
+That file doesn't have any Wi-Fi networks in it.	该文件中没有任何 Wi-Fi 网络。
+Couldn't read that file.	无法读取该文件。
+Your phone put the quick panel back, so that change didn't stay.	你的手机恢复了快捷面板，因此该更改未保留。
+Main profile apps	主资料应用
+Open, freeze, add a launcher shortcut to, clear or remove the apps on your phone's main profile.	打开、冻结、添加启动器快捷方式、清除数据或移除手机主资料中的应用。
+Tap an app to open it, freeze it, add a launcher shortcut, clear its data or remove it. A frozen app is off and keeps its data.	点击应用以打开、冻结、添加启动器快捷方式、清除其数据或移除它。已冻结的应用处于关闭状态并保留其数据。
+No apps found.	未找到应用。
+TinyKit needs this app to work, so it is left alone here.	TinyKit 需要此应用才能工作，因此此处不会改动它。
+Copy to main profile	复制到主资料
+Copied. It is on your main profile now, with its own empty data.	已复制。它现在位于你的主资料中，拥有自己的空数据。
+Remove from phone	从手机中移除
+Everything the app saved is deleted: accounts, files and settings. The app stays.	应用保存的所有内容都会被删除：账户、文件和设置。应用保留。
+The app and everything it saved are deleted from your main profile. Its copy in the work profile, if any, stays.	应用及其保存的所有内容会从你的主资料中删除。它在工作资料中的副本（如果有）保留。
+That app isn't on your phone any more.	该应用已不在你的手机上。
+Work folder icon	工作文件夹图标
+These switches change the app in the work profile only. The copy on your main profile is not touched.	这些开关仅更改工作资料中的应用。主资料中的副本不受影响。
+This app asks for no permissions you can change.	此应用未请求你可以更改的权限。
+Widget style	小组件样式
+Pick the colors and how see-through the widget is.	选择小组件的颜色和透明度。
+Widget colors	小组件颜色
+Widget background	小组件背景
+Ocean	海洋
+Mint	薄荷
+Sunset	日落
+Violet	紫罗兰
+Match phone	与手机一致
+Solid	纯色
+Glass	玻璃
